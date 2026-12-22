@@ -4,7 +4,13 @@
 
 [Пошаговая установка и первая обработка](docs/INSTALLATION.md). [История предыдущих выпусков](docs/HISTORY.md).
 
-Исходники: [KonstantinGanzew/beauty-studio-ai](https://github.com/KonstantinGanzew/beauty-studio-ai). В Git не включены Python-окружение, фотографии, обучающие наборы, веса моделей, временные результаты и установщики. Упоминаемые ниже файлы `dist/` — отдельно подготовленные локальные артефакты; их наличие в GitHub Releases не предполагается.
+Готовый предварительный выпуск: [0.44.0 prototype.1](https://github.com/KonstantinGanzew/beauty-studio-ai/releases/tag/v0.44.0-prototype.1).
+
+- [Установщик Windows — 552 MB](https://github.com/KonstantinGanzew/beauty-studio-ai/releases/download/v0.44.0-prototype.1/BeautyStudioAI-0.44.0-Setup-r1.exe): Python и базовые модели включены, установка без интернета.
+- [Исходники продукта — ZIP](https://github.com/KonstantinGanzew/beauty-studio-ai/releases/download/v0.44.0-prototype.1/BeautyStudioAI-0.44.0-source.zip) и [исходники установщика — ZIP](https://github.com/KonstantinGanzew/beauty-studio-ai/releases/download/v0.44.0-prototype.1/BeautyStudioAI-0.44.0-installer-r1-source.zip).
+- [Контрольные суммы SHA-256](https://github.com/KonstantinGanzew/beauty-studio-ai/releases/download/v0.44.0-prototype.1/SHA256SUMS.txt).
+
+Исходники: [KonstantinGanzew/beauty-studio-ai](https://github.com/KonstantinGanzew/beauty-studio-ai). В Git не включены Python-окружение, фотографии, обучающие наборы, веса моделей, временные результаты и установщики. Готовые файлы версии 0.44 размещены отдельно в Releases; упоминаемые ниже дополнительные пакеты прежних исследований остаются локальными артефактами.
 
 Для установки из чистого клона на Windows откройте PowerShell:
 
