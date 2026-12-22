@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "kind": "deepfspis-research-assets",
+  "checked_on": "2026-12-22",
+  "source_revision": "f59d9d8baca876544abb157524db9fa5b628abd3",
+  "license": "MIT; Copyright (c) 2022 Mingjia Li",
+  "assets": [
+    {
+      "source_path": "LICENSE",
+      "filename": "LICENSE",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/LICENSE",
+      "bytes": 1067,
+      "sha256": "f97b01ddf2cca7b67314118ca3104429424461f91db36e88a82034898e9a42fa"
+    },
+    {
+      "source_path": "README.md",
+      "filename": "README.md",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/README.md",
+      "bytes": 1807,
+      "sha256": "1add3d8c16b3683d552c3b5b18a9c48ca645082991ac21917f6b557a6b43dc05"
+    },
+    {
+      "source_path": "batch_inference.py",
+      "filename": "batch_inference.py",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/batch_inference.py",
+      "bytes": 3315,
+      "sha256": "a75bc3240816c5564c2bf2725bf3f1cbf8d915ebde91372cd9e96b47ff880956"
+    },
+    {
+      "source_path": "models/__init__.py",
+      "filename": "models-__init__.py",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/models/__init__.py",
+      "bytes": 781,
+      "sha256": "691df9fc7b4c1c2a6f66b6e6948ee81260a7d526f7971248b90a05961fc163e3"
+    },
+    {
+      "source_path": "models/adjuster.py",
+      "filename": "models-adjuster.py",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/models/adjuster.py",
+      "bytes": 5185,
+      "sha256": "4b584599a07b3ec7d44909a34d302bd7fa0f3dd75e603a2ffdea33245e3d09ec"
+    },
+    {
+      "source_path": "models/smoother.py",
+      "filename": "models-smoother.py",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/models/smoother.py",
+      "bytes": 8939,
+      "sha256": "ff7b752dade3371e69678f2fdfeaeb1dcf9bcc5751b35946445d483c64a5c4e2"
+    },
+    {
+      "source_path": "checkpoints/adjuster.pth",
+      "filename": "checkpoints-adjuster.pth",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/checkpoints/adjuster.pth",
+      "bytes": 1915655,
+      "sha256": "39296bb607007ffb3da8f85395a3fb6441dd02579d9ae295520ee5e71f95c008"
+    },
+    {
+      "source_path": "checkpoints/smoother.pth",
+      "filename": "checkpoints-smoother.pth",
+      "url": "https://raw.githubusercontent.com/lime-j/DeepFSPIS/f59d9d8baca876544abb157524db9fa5b628abd3/checkpoints/smoother.pth",
+      "bytes": 6649835,
+      "sha256": "9cb54cc0a9af01fceb86fcb877c0cae9c87860fb53192cc61c37bcd94dab7235"
+    }
+  ],
+  "training_performed": false,
+  "production_enabled": false
+}

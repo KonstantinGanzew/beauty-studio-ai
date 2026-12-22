@@ -1,0 +1,1641 @@
+{
+  "format_version": 1,
+  "kind": "partial-eye-vessel-annotations",
+  "annotation_source": "Assistant visual inspection of native-resolution source crops; no expert verification.",
+  "status": "draft",
+  "expert_verified": false,
+  "independent_test": false,
+  "scope": "Visible thin vascular lines versus explicitly retained regions; no medical diagnosis or disease labels.",
+  "unknown_label": 255,
+  "negative_label": 0,
+  "vessel_label": 1,
+  "license_note": "Photo-derived coordinates retain the linked source attribution/share-alike terms per row. Public-domain source coordinates are dedicated to the public domain. Software licensing is separate.",
+  "patches": [
+    {
+      "id": "rnbc-0",
+      "source_id": "rnbc",
+      "bounds": [
+        350,
+        500,
+        606,
+        756
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              28,
+              245
+            ],
+            [
+              51,
+              236
+            ],
+            [
+              75,
+              230
+            ],
+            [
+              94,
+              222
+            ],
+            [
+              113,
+              218
+            ],
+            [
+              136,
+              211
+            ],
+            [
+              143,
+              202
+            ],
+            [
+              145,
+              192
+            ],
+            [
+              141,
+              180
+            ],
+            [
+              141,
+              168
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              4,
+              137
+            ],
+            [
+              24,
+              138
+            ],
+            [
+              42,
+              136
+            ],
+            [
+              58,
+              134
+            ],
+            [
+              61,
+              125
+            ],
+            [
+              65,
+              115
+            ],
+            [
+              70,
+              105
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              6,
+              56
+            ],
+            [
+              17,
+              59
+            ],
+            [
+              29,
+              55
+            ],
+            [
+              42,
+              48
+            ],
+            [
+              53,
+              39
+            ],
+            [
+              58,
+              29
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            85,
+            80
+          ],
+          [
+            99,
+            80
+          ],
+          [
+            99,
+            94
+          ],
+          [
+            85,
+            94
+          ]
+        ],
+        [
+          [
+            166,
+            80
+          ],
+          [
+            179,
+            80
+          ],
+          [
+            179,
+            93
+          ],
+          [
+            166,
+            93
+          ]
+        ],
+        [
+          [
+            172,
+            171
+          ],
+          [
+            182,
+            171
+          ],
+          [
+            182,
+            182
+          ],
+          [
+            172,
+            182
+          ]
+        ],
+        [
+          [
+            82,
+            155
+          ],
+          [
+            93,
+            155
+          ],
+          [
+            93,
+            164
+          ],
+          [
+            82,
+            164
+          ]
+        ]
+      ],
+      "source_original_sha256": "89d1a74ce28e59a4de95999f14b3d15f1c99f5af9e8953c1b4a525fe77a2f86d",
+      "source_image_sha256": "978418b97692c0474305d353e80e739574073487efc2e3b9c6e6fef36c26ee46",
+      "split": "train",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Rnbc",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brown_human_eye.jpg"
+    },
+    {
+      "id": "rnbc-1",
+      "source_id": "rnbc",
+      "bounds": [
+        1150,
+        580,
+        1406,
+        836
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              51,
+              72
+            ],
+            [
+              63,
+              78
+            ],
+            [
+              74,
+              87
+            ],
+            [
+              86,
+              96
+            ],
+            [
+              106,
+              104
+            ],
+            [
+              128,
+              115
+            ],
+            [
+              142,
+              122
+            ],
+            [
+              149,
+              137
+            ],
+            [
+              165,
+              145
+            ],
+            [
+              178,
+              141
+            ],
+            [
+              192,
+              129
+            ],
+            [
+              208,
+              121
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              56,
+              49
+            ],
+            [
+              77,
+              49
+            ],
+            [
+              93,
+              49
+            ],
+            [
+              110,
+              51
+            ],
+            [
+              127,
+              47
+            ],
+            [
+              140,
+              42
+            ],
+            [
+              145,
+              43
+            ],
+            [
+              150,
+              39
+            ],
+            [
+              163,
+              35
+            ],
+            [
+              179,
+              29
+            ],
+            [
+              198,
+              23
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              47,
+              144
+            ],
+            [
+              61,
+              159
+            ],
+            [
+              70,
+              162
+            ],
+            [
+              76,
+              171
+            ],
+            [
+              83,
+              168
+            ],
+            [
+              93,
+              158
+            ],
+            [
+              103,
+              158
+            ],
+            [
+              116,
+              170
+            ],
+            [
+              129,
+              180
+            ],
+            [
+              145,
+              192
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            88,
+            18
+          ],
+          [
+            101,
+            18
+          ],
+          [
+            101,
+            31
+          ],
+          [
+            88,
+            31
+          ]
+        ],
+        [
+          [
+            171,
+            64
+          ],
+          [
+            182,
+            64
+          ],
+          [
+            182,
+            75
+          ],
+          [
+            171,
+            75
+          ]
+        ],
+        [
+          [
+            87,
+            111
+          ],
+          [
+            96,
+            111
+          ],
+          [
+            96,
+            118
+          ],
+          [
+            87,
+            118
+          ]
+        ],
+        [
+          [
+            201,
+            76
+          ],
+          [
+            211,
+            76
+          ],
+          [
+            211,
+            85
+          ],
+          [
+            201,
+            85
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            180
+          ],
+          [
+            0,
+            180
+          ]
+        ]
+      ],
+      "source_original_sha256": "89d1a74ce28e59a4de95999f14b3d15f1c99f5af9e8953c1b4a525fe77a2f86d",
+      "source_image_sha256": "978418b97692c0474305d353e80e739574073487efc2e3b9c6e6fef36c26ee46",
+      "split": "train",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Rnbc",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brown_human_eye.jpg"
+    },
+    {
+      "id": "rnbc-2",
+      "source_id": "rnbc",
+      "bounds": [
+        720,
+        500,
+        976,
+        756
+      ],
+      "positive_strokes": [],
+      "negative_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            255,
+            0
+          ],
+          [
+            255,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ]
+      ],
+      "source_original_sha256": "89d1a74ce28e59a4de95999f14b3d15f1c99f5af9e8953c1b4a525fe77a2f86d",
+      "source_image_sha256": "978418b97692c0474305d353e80e739574073487efc2e3b9c6e6fef36c26ee46",
+      "split": "train",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Rnbc",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brown_human_eye.jpg"
+    },
+    {
+      "id": "rotfloleb-0",
+      "source_id": "rotfloleb",
+      "bounds": [
+        1140,
+        580,
+        1396,
+        836
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              60,
+              30
+            ],
+            [
+              76,
+              34
+            ],
+            [
+              82,
+              45
+            ],
+            [
+              100,
+              51
+            ],
+            [
+              108,
+              56
+            ],
+            [
+              113,
+              65
+            ],
+            [
+              110,
+              74
+            ],
+            [
+              116,
+              81
+            ],
+            [
+              129,
+              88
+            ],
+            [
+              142,
+              86
+            ],
+            [
+              150,
+              80
+            ],
+            [
+              159,
+              80
+            ],
+            [
+              163,
+              91
+            ],
+            [
+              167,
+              108
+            ],
+            [
+              172,
+              125
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              82,
+              110
+            ],
+            [
+              96,
+              108
+            ],
+            [
+              106,
+              114
+            ],
+            [
+              115,
+              124
+            ],
+            [
+              125,
+              129
+            ],
+            [
+              137,
+              125
+            ],
+            [
+              148,
+              130
+            ],
+            [
+              164,
+              129
+            ],
+            [
+              177,
+              128
+            ],
+            [
+              186,
+              135
+            ],
+            [
+              204,
+              143
+            ],
+            [
+              215,
+              156
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              55,
+              153
+            ],
+            [
+              60,
+              151
+            ],
+            [
+              65,
+              137
+            ],
+            [
+              71,
+              124
+            ],
+            [
+              81,
+              120
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            173,
+            49
+          ],
+          [
+            181,
+            49
+          ],
+          [
+            181,
+            57
+          ],
+          [
+            173,
+            57
+          ]
+        ],
+        [
+          [
+            209,
+            90
+          ],
+          [
+            218,
+            90
+          ],
+          [
+            218,
+            98
+          ],
+          [
+            209,
+            98
+          ]
+        ],
+        [
+          [
+            105,
+            161
+          ],
+          [
+            113,
+            161
+          ],
+          [
+            113,
+            168
+          ],
+          [
+            105,
+            168
+          ]
+        ],
+        [
+          [
+            45,
+            64
+          ],
+          [
+            52,
+            64
+          ],
+          [
+            52,
+            71
+          ],
+          [
+            45,
+            71
+          ]
+        ]
+      ],
+      "source_original_sha256": "a026742d8baa30feed3d22e7bfb4fbf60664c7bfbe0073a67ab44b6090ac1a80",
+      "source_image_sha256": "4a88f945b368f54866247d7a76116aa49d418eaeaa4de97516b9d44f3cc0ab39",
+      "split": "train",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "ROTFLOLEB",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg"
+    },
+    {
+      "id": "rotfloleb-1",
+      "source_id": "rotfloleb",
+      "bounds": [
+        280,
+        500,
+        536,
+        756
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              67,
+              62
+            ],
+            [
+              78,
+              54
+            ],
+            [
+              91,
+              52
+            ],
+            [
+              108,
+              52
+            ],
+            [
+              125,
+              52
+            ],
+            [
+              140,
+              46
+            ],
+            [
+              144,
+              34
+            ],
+            [
+              136,
+              23
+            ],
+            [
+              124,
+              17
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            210,
+            40
+          ],
+          [
+            250,
+            40
+          ],
+          [
+            250,
+            215
+          ],
+          [
+            210,
+            215
+          ]
+        ],
+        [
+          [
+            94,
+            77
+          ],
+          [
+            114,
+            77
+          ],
+          [
+            114,
+            89
+          ],
+          [
+            94,
+            89
+          ]
+        ],
+        [
+          [
+            88,
+            121
+          ],
+          [
+            106,
+            121
+          ],
+          [
+            106,
+            132
+          ],
+          [
+            88,
+            132
+          ]
+        ],
+        [
+          [
+            113,
+            162
+          ],
+          [
+            130,
+            162
+          ],
+          [
+            130,
+            176
+          ],
+          [
+            113,
+            176
+          ]
+        ]
+      ],
+      "source_original_sha256": "a026742d8baa30feed3d22e7bfb4fbf60664c7bfbe0073a67ab44b6090ac1a80",
+      "source_image_sha256": "4a88f945b368f54866247d7a76116aa49d418eaeaa4de97516b9d44f3cc0ab39",
+      "split": "train",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "ROTFLOLEB",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg"
+    },
+    {
+      "id": "rotfloleb-2",
+      "source_id": "rotfloleb",
+      "bounds": [
+        700,
+        400,
+        956,
+        656
+      ],
+      "positive_strokes": [],
+      "negative_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            255,
+            0
+          ],
+          [
+            255,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ]
+      ],
+      "source_original_sha256": "a026742d8baa30feed3d22e7bfb4fbf60664c7bfbe0073a67ab44b6090ac1a80",
+      "source_image_sha256": "4a88f945b368f54866247d7a76116aa49d418eaeaa4de97516b9d44f3cc0ab39",
+      "split": "train",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "ROTFLOLEB",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg"
+    },
+    {
+      "id": "dzenanz-0",
+      "source_id": "dzenanz",
+      "bounds": [
+        690,
+        690,
+        914,
+        914
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              7,
+              125
+            ],
+            [
+              25,
+              121
+            ],
+            [
+              42,
+              115
+            ],
+            [
+              58,
+              108
+            ],
+            [
+              76,
+              109
+            ],
+            [
+              97,
+              110
+            ],
+            [
+              119,
+              107
+            ],
+            [
+              139,
+              102
+            ],
+            [
+              146,
+              93
+            ],
+            [
+              149,
+              84
+            ],
+            [
+              161,
+              76
+            ],
+            [
+              168,
+              69
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              59,
+              113
+            ],
+            [
+              69,
+              131
+            ],
+            [
+              82,
+              141
+            ],
+            [
+              96,
+              150
+            ],
+            [
+              109,
+              162
+            ],
+            [
+              124,
+              175
+            ],
+            [
+              143,
+              175
+            ],
+            [
+              152,
+              164
+            ],
+            [
+              167,
+              160
+            ],
+            [
+              183,
+              157
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              116,
+              111
+            ],
+            [
+              120,
+              122
+            ],
+            [
+              133,
+              129
+            ],
+            [
+              144,
+              136
+            ],
+            [
+              155,
+              142
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            109,
+            65
+          ],
+          [
+            123,
+            65
+          ],
+          [
+            123,
+            78
+          ],
+          [
+            109,
+            78
+          ]
+        ],
+        [
+          [
+            49,
+            147
+          ],
+          [
+            62,
+            147
+          ],
+          [
+            62,
+            161
+          ],
+          [
+            49,
+            161
+          ]
+        ],
+        [
+          [
+            173,
+            179
+          ],
+          [
+            187,
+            179
+          ],
+          [
+            187,
+            190
+          ],
+          [
+            173,
+            190
+          ]
+        ],
+        [
+          [
+            144,
+            29
+          ],
+          [
+            157,
+            29
+          ],
+          [
+            157,
+            42
+          ],
+          [
+            144,
+            42
+          ]
+        ]
+      ],
+      "source_original_sha256": "70c098e3f054a86f9585ee769c85c102bb3173947e0f9d3726f198c6ef6a9f80",
+      "source_image_sha256": "24af52900a4a30e0ca2ba68d750f5a3536412218cdbddea2236a5f8c0728085f",
+      "split": "train",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg",
+      "author": "Dzenanz",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg"
+    },
+    {
+      "id": "dzenanz-1",
+      "source_id": "dzenanz",
+      "bounds": [
+        1190,
+        690,
+        1414,
+        914
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              9,
+              160
+            ],
+            [
+              25,
+              151
+            ],
+            [
+              37,
+              137
+            ],
+            [
+              48,
+              129
+            ],
+            [
+              56,
+              126
+            ],
+            [
+              64,
+              129
+            ],
+            [
+              73,
+              140
+            ],
+            [
+              86,
+              140
+            ],
+            [
+              95,
+              134
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            85
+          ],
+          [
+            0,
+            85
+          ]
+        ],
+        [
+          [
+            65,
+            86
+          ],
+          [
+            74,
+            86
+          ],
+          [
+            74,
+            95
+          ],
+          [
+            65,
+            95
+          ]
+        ],
+        [
+          [
+            124,
+            137
+          ],
+          [
+            135,
+            137
+          ],
+          [
+            135,
+            147
+          ],
+          [
+            124,
+            147
+          ]
+        ],
+        [
+          [
+            128,
+            206
+          ],
+          [
+            150,
+            206
+          ],
+          [
+            150,
+            219
+          ],
+          [
+            128,
+            219
+          ]
+        ]
+      ],
+      "source_original_sha256": "70c098e3f054a86f9585ee769c85c102bb3173947e0f9d3726f198c6ef6a9f80",
+      "source_image_sha256": "24af52900a4a30e0ca2ba68d750f5a3536412218cdbddea2236a5f8c0728085f",
+      "split": "train",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg",
+      "author": "Dzenanz",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg",
+      "review_note": "Ambiguous diffuse nasal red band omitted from positive supervision."
+    },
+    {
+      "id": "dzenanz-2",
+      "source_id": "dzenanz",
+      "bounds": [
+        960,
+        680,
+        1184,
+        904
+      ],
+      "positive_strokes": [],
+      "negative_polygons": [
+        [
+          [
+            40,
+            20
+          ],
+          [
+            190,
+            20
+          ],
+          [
+            190,
+            160
+          ],
+          [
+            40,
+            160
+          ]
+        ]
+      ],
+      "source_original_sha256": "70c098e3f054a86f9585ee769c85c102bb3173947e0f9d3726f198c6ef6a9f80",
+      "source_image_sha256": "24af52900a4a30e0ca2ba68d750f5a3536412218cdbddea2236a5f8c0728085f",
+      "split": "train",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg",
+      "author": "Dzenanz",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg",
+      "review_note": "Only interior iris is retained; uncertain crop corners remain unknown."
+    },
+    {
+      "id": "ard0-0",
+      "source_id": "ard0",
+      "bounds": [
+        975,
+        425,
+        1200,
+        650
+      ],
+      "positive_strokes": [
+        {
+          "points": [
+            [
+              106,
+              68
+            ],
+            [
+              115,
+              60
+            ],
+            [
+              126,
+              58
+            ],
+            [
+              135,
+              65
+            ],
+            [
+              144,
+              69
+            ],
+            [
+              151,
+              77
+            ],
+            [
+              163,
+              76
+            ],
+            [
+              170,
+              70
+            ],
+            [
+              184,
+              69
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              190,
+              130
+            ],
+            [
+              176,
+              122
+            ],
+            [
+              167,
+              122
+            ],
+            [
+              158,
+              128
+            ],
+            [
+              149,
+              128
+            ],
+            [
+              143,
+              122
+            ],
+            [
+              136,
+              121
+            ],
+            [
+              127,
+              127
+            ],
+            [
+              117,
+              132
+            ],
+            [
+              107,
+              135
+            ],
+            [
+              99,
+              141
+            ],
+            [
+              88,
+              145
+            ],
+            [
+              84,
+              154
+            ],
+            [
+              84,
+              169
+            ],
+            [
+              81,
+              181
+            ],
+            [
+              81,
+              192
+            ]
+          ],
+          "radius": 1
+        },
+        {
+          "points": [
+            [
+              37,
+              173
+            ],
+            [
+              47,
+              173
+            ],
+            [
+              53,
+              178
+            ],
+            [
+              66,
+              176
+            ],
+            [
+              72,
+              184
+            ],
+            [
+              79,
+              185
+            ]
+          ],
+          "radius": 1
+        }
+      ],
+      "negative_polygons": [
+        [
+          [
+            37,
+            77
+          ],
+          [
+            48,
+            77
+          ],
+          [
+            48,
+            88
+          ],
+          [
+            37,
+            88
+          ]
+        ],
+        [
+          [
+            66,
+            101
+          ],
+          [
+            77,
+            101
+          ],
+          [
+            77,
+            112
+          ],
+          [
+            66,
+            112
+          ]
+        ],
+        [
+          [
+            99,
+            89
+          ],
+          [
+            109,
+            89
+          ],
+          [
+            109,
+            99
+          ],
+          [
+            99,
+            99
+          ]
+        ],
+        [
+          [
+            113,
+            153
+          ],
+          [
+            124,
+            153
+          ],
+          [
+            124,
+            165
+          ],
+          [
+            113,
+            165
+          ]
+        ],
+        [
+          [
+            13,
+            206
+          ],
+          [
+            34,
+            206
+          ],
+          [
+            34,
+            220
+          ],
+          [
+            13,
+            220
+          ]
+        ]
+      ],
+      "source_original_sha256": "8b3181a5cf6a7b5ff20a551a992dc64283d4381af9161d1f3e892f5bfb44883a",
+      "source_image_sha256": "e346503cdbe6fa682e7baa0d39adc2204f6fb863eea21babb5510dd8ad7c68b8",
+      "split": "val",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eye_close.jpg",
+      "author": "Ard0 / Ardo191",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eye_close.jpg"
+    },
+    {
+      "id": "ard0-1",
+      "source_id": "ard0",
+      "bounds": [
+        350,
+        480,
+        575,
+        705
+      ],
+      "positive_strokes": [],
+      "negative_polygons": [
+        [
+          [
+            155,
+            0
+          ],
+          [
+            224,
+            0
+          ],
+          [
+            224,
+            80
+          ],
+          [
+            155,
+            80
+          ]
+        ]
+      ],
+      "source_original_sha256": "8b3181a5cf6a7b5ff20a551a992dc64283d4381af9161d1f3e892f5bfb44883a",
+      "source_image_sha256": "e346503cdbe6fa682e7baa0d39adc2204f6fb863eea21babb5510dd8ad7c68b8",
+      "split": "val",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eye_close.jpg",
+      "author": "Ard0 / Ardo191",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eye_close.jpg"
+    },
+    {
+      "id": "ard0-2",
+      "source_id": "ard0",
+      "bounds": [
+        650,
+        400,
+        875,
+        625
+      ],
+      "positive_strokes": [],
+      "negative_polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            224,
+            0
+          ],
+          [
+            224,
+            224
+          ],
+          [
+            0,
+            224
+          ]
+        ]
+      ],
+      "source_original_sha256": "8b3181a5cf6a7b5ff20a551a992dc64283d4381af9161d1f3e892f5bfb44883a",
+      "source_image_sha256": "e346503cdbe6fa682e7baa0d39adc2204f6fb863eea21babb5510dd8ad7c68b8",
+      "split": "val",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eye_close.jpg",
+      "author": "Ard0 / Ardo191",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eye_close.jpg"
+    }
+  ],
+  "assistant_visual_review": {
+    "date": "2026-12-22",
+    "method": "Inspect source crops and partial-label overlays before any optimizer step.",
+    "expert_review": false,
+    "status": "non-expert draft retained"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "completed": true,
+  "failed_evaluation_plan_sha256": "dd397135489dd6358c72f6fbab7c96d5cdd703f94bcb41a60c4ad71e5ca697fc",
+  "checkpoint_sha256": "31d6e0b4655abead15328c5cf82f52e4ada4d74c7f667ee365a2aa05ea7e90f1",
+  "failure": "Initial evaluation assertion: original CUDA TF32 scores versus ONNX exceeded 0.001; no complete report was produced by v1.",
+  "groups": 576,
+  "comparisons": [
+    {
+      "name": "torch-cpu",
+      "torch_cpu_score_max_abs": 0.0,
+      "changed_component_choices_from_torch_cpu": 0
+    },
+    {
+      "name": "torch-cuda-tf32",
+      "torch_cpu_score_max_abs": 0.011915922164916992,
+      "changed_component_choices_from_torch_cpu": 1
+    },
+    {
+      "name": "torch-cuda-fp32",
+      "torch_cpu_score_max_abs": 1.0967254638671875e-05,
+      "changed_component_choices_from_torch_cpu": 0
+    },
+    {
+      "name": "onnx-cpu",
+      "torch_cpu_score_max_abs": 1.33514404296875e-05,
+      "changed_component_choices_from_torch_cpu": 0
+    },
+    {
+      "name": "onnx-dml",
+      "torch_cpu_score_max_abs": 3.62396240234375e-05,
+      "changed_component_choices_from_torch_cpu": 0
+    }
+  ],
+  "cpu_dml_score_max_abs": 3.3855438232421875e-05,
+  "profiles": [
+    {
+      "path": "onnx-dml_2026-12-22_10-46-50.json",
+      "sha256": "1f32c2a63378f334a4394c20f6f34278195cee519e5cddc5d1fc0b605de5da7f"
+    }
+  ],
+  "provider_kernel_events": {
+    "DmlExecutionProvider": 16128,
+    "CPUExecutionProvider": 1152
+  },
+  "code_sha256": "ca610a4478c69c96b217514bcb785bf517c9168356ca945e6e3c791e51f2e665",
+  "production_enabled": false,
+  "report_sha256": "8544d0fa469904212a3d11fb80e6ae78bbda977e89d19a8236ff3b12fb6f647a"
+}

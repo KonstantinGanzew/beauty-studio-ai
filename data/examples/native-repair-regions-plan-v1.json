@@ -1,0 +1,21 @@
+{
+  "protocol": "native-repair-regions-v1",
+  "parent_plan_sha256": "95ea3d69256e71aafd7cbff44cf2803220d93887db528da10b8a9899e62c5528",
+  "parent_summary_sha256": "f6626f0d37aecb4f1d1a2e0c5d44ac9699e4f0ee7623e33f32cee85cdb80beca",
+  "model_card_sha256": "8237f2477a6d5c04301fa7cdb955bc25263b375a29300caf189e485cbed1e082",
+  "context": 128,
+  "case_count": 192,
+  "component_max_side": 64,
+  "device": "dml",
+  "method": "Input-mask connected components, native 128 window centered on each component bounding box. All hidden pixels zeroed before any reflection padding. Apply each result only to its component.",
+  "development_followup": true,
+  "new_training_steps": 0,
+  "quality_based_case_selection": false,
+  "reason": "Training used 128 context, initial inference 512. Test context mismatch separately from texture loss.",
+  "production_enabled": false,
+  "code_sha256": {
+    "training/repair_regions.py": "bc5c03dc182a70bea870ed8f25c9e6cd10204ce224dc0a63c020859f5bb85c09",
+    "training/repair_candidate.py": "e432f06ad5b4b81f4dd351545b7c9161876911a30f17e6d49b968246ec690e4b",
+    "scripts/evaluate_repair_regions.py": "ddfcc60e2df9e4c3a94a84923d0acfb84131f03d2c383baf8c3c6a7395f4a02b"
+  }
+}

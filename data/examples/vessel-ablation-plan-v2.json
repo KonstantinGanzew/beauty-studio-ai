@@ -1,0 +1,32 @@
+{
+  "protocol": "vessel-fixed-data-ablation-v2",
+  "frozen_before_execution": true,
+  "changes": [
+    "per-crop equal weighting with top-quarter explicit negative mining",
+    "RGB plus local RGB residual analysis features at windows 3, 7, 15"
+  ],
+  "annotation_change": false,
+  "reserved_source_loaded": false,
+  "selection": "Same mean-patch balanced partial validation loss as v1, step zero eligible.",
+  "runs": [
+    [
+      "raw",
+      "patch-hard",
+      "runs/vessel-raw-hard-v2"
+    ],
+    [
+      "contrast",
+      "batch",
+      "runs/vessel-contrast-batch-v2"
+    ],
+    [
+      "contrast",
+      "patch-hard",
+      "runs/vessel-contrast-hard-v2"
+    ]
+  ],
+  "steps": 1000,
+  "batch": 8,
+  "seed": 42,
+  "learning_rate": 0.001
+}

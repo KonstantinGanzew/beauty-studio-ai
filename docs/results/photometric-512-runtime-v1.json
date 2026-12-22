@@ -1,0 +1,99 @@
+{
+  "protocol": "photometric-512-runtime-v1",
+  "models": [
+    {
+      "run": "photometric-skin-tone-512-local-v4",
+      "module": "skin_tone",
+      "architecture": "retouch-field-local-contrast-v4",
+      "model_sha256": "5badb459c5b06bfa1d54223570e991f4d5193266c87f58826e6267e466af3238",
+      "model_bytes": 3744424,
+      "training_epoch": 1,
+      "torch_onnx_max_absolute_error": 3.236345946788788e-08,
+      "runtime_verification": {
+        "model_sha256": "5badb459c5b06bfa1d54223570e991f4d5193266c87f58826e6267e466af3238",
+        "module": "skin_tone",
+        "equivalence": [
+          {
+            "seed": 14,
+            "maximum_absolute_difference": 1.2619420886039734e-07
+          },
+          {
+            "seed": 2026,
+            "maximum_absolute_difference": 1.1781230568885803e-07
+          }
+        ],
+        "profile_node_events_by_provider": {
+          "DmlExecutionProvider": 92
+        },
+        "fallback_check": "passed: simulated GPU execution failure recovered exact CPU output",
+        "input": "Two seeded synthetic float32 RGB+mask tiles; no quality or throughput claim.",
+        "production_enabled": false
+      }
+    },
+    {
+      "run": "photometric-dodge-burn-512-local-v4",
+      "module": "dodge_burn",
+      "architecture": "retouch-field-local-contrast-v4",
+      "model_sha256": "20fb90e4ba11a63cd609a662a012582554a95e58d7aead263da38cf53e950dfd",
+      "model_bytes": 3744164,
+      "training_epoch": 7,
+      "torch_onnx_max_absolute_error": 4.190951585769653e-09,
+      "runtime_verification": {
+        "model_sha256": "20fb90e4ba11a63cd609a662a012582554a95e58d7aead263da38cf53e950dfd",
+        "module": "dodge_burn",
+        "equivalence": [
+          {
+            "seed": 14,
+            "maximum_absolute_difference": 2.7939677238464355e-09
+          },
+          {
+            "seed": 2026,
+            "maximum_absolute_difference": 2.7939677238464355e-09
+          }
+        ],
+        "profile_node_events_by_provider": {
+          "DmlExecutionProvider": 92
+        },
+        "fallback_check": "passed: simulated GPU execution failure recovered exact CPU output",
+        "input": "Two seeded synthetic float32 RGB+mask tiles; no quality or throughput claim.",
+        "production_enabled": false
+      }
+    }
+  ],
+  "source_provenance_by_run": {
+    "photometric-skin-tone-512-pyramid-v1": {
+      "snapshot": "0.17.0 sources loaded at process start",
+      "files_sha256": {
+        "training/paired.py": "66dac22d24b7d4ce3fcf262717b3c67d5cece9ab527b43c779239ae823ac9c97",
+        "training/field_network.py": "77b384550646c1043a7e16426aa8263d2e1f4f96f71dafc44f445473f271b5e4",
+        "training/field_inference.py": "d590f397d97e29ab3f08b75a29f0ac70baf8ab9bc973b17560f0f5cdb0a0e82e",
+        "training/paired_data.py": "0b4a73a30ea1549d9cdc9635ad26451b65656d2b9521b2236dcb8f7e744dadfe",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa"
+      }
+    },
+    "photometric-skin-tone-512-local-v4": {
+      "snapshot": "local-contrast-v4 working sources",
+      "files_sha256": {
+        "training/paired.py": "4502c65fe1c96d78a575706cfb4f4eea91d12f7c3ce75de1550a90eee6e7e05e",
+        "training/field_network.py": "749bfc5da7379921589f0037043ecb4057501df0e374b2cae80c2667d8b29442",
+        "training/field_inference.py": "adb53ca51599a6d1980991525970978f21eac954ad6e4ac612588e6409bd34dd",
+        "training/paired_data.py": "0b4a73a30ea1549d9cdc9635ad26451b65656d2b9521b2236dcb8f7e744dadfe",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa"
+      }
+    },
+    "photometric-dodge-burn-512-local-v4": {
+      "snapshot": "local-contrast-v4 working sources",
+      "files_sha256": {
+        "training/paired.py": "4502c65fe1c96d78a575706cfb4f4eea91d12f7c3ce75de1550a90eee6e7e05e",
+        "training/field_network.py": "749bfc5da7379921589f0037043ecb4057501df0e374b2cae80c2667d8b29442",
+        "training/field_inference.py": "adb53ca51599a6d1980991525970978f21eac954ad6e4ac612588e6409bd34dd",
+        "training/paired_data.py": "0b4a73a30ea1549d9cdc9635ad26451b65656d2b9521b2236dcb8f7e744dadfe",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa"
+      }
+    }
+  },
+  "production_enabled": false,
+  "professional_quality_evaluated": false,
+  "test_inference_used": false,
+  "limitation": "Seeded numerical equivalence and simulated GPU execution failure; no quality or throughput claim."
+}

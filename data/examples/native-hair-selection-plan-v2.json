@@ -1,0 +1,12 @@
+{
+  "protocol": "native-hair-selection-v2",
+  "change": "Separate dilated model reconstruction mask from compositing support; apply only where refined alpha >= 0.02 inside the same proposed repair regions. Keep prior proposal thresholds and six controlled fixtures unchanged.",
+  "controls": "same six synthetic cases, no training or new photos",
+  "risks": "Alpha below 0.02 remains untouched; wrong alpha and intentional curls remain unresolved.",
+  "previous_source_hashes": {
+    "training/trimap_matting.py": "c0fceac832c706563562b48669b688474b7c9fbe9ae4242e29c6123cd9405294",
+    "scripts/review_native_hair.py": "4fcef3470630f1401311b8b28976538de305768ece2848d06230cc358e527a90",
+    "scripts/benchmark_native_hair.py": "4be71637e9265c258f656355394ba0d4f8b087a0dd228a9c9885b6dc68701e35",
+    "scripts/summarize_native_hair.py": "802bb1b5d03070bbb6816a331d5b765d533a711b8a4ce89d50fdb234acae9819"
+  }
+}

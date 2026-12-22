@@ -1,0 +1,136 @@
+{
+  "protocol": "marigold-intrinsic-controls-v1",
+  "catalog_sha256": "43397f8bdaff725b9a7d6d52ecc6ce11d5120570b3f3a5e8183e8b2056139823",
+  "previous_face_plan_sha256": "be65d49b942d77ba6084480ac20dd678a745b2c7e71bbb01a23100c70a5d244a",
+  "samples": [
+    {
+      "id": "first-rgb8",
+      "directory": ".artifacts/intrinsic-controls-v1/first-rgb8",
+      "source": {
+        "id": "first-rgb8",
+        "original": ".artifacts/photometric-highres/validation/source.png",
+        "original_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+        "directory": ".artifacts/retouchformer-face-scale-sources-v1/first-rgb8",
+        "origin_xy": [
+          2184,
+          414
+        ],
+        "side": 1376,
+        "face_bounds_xyxy": [
+          2411.55,
+          600.62,
+          3332.82,
+          1603.9
+        ],
+        "files_sha256": {
+          "source.png": "c5313815d862b63ef8c40c9c51fd54517e96e3f89858009766115db381841a55",
+          "mask.png": "6b3c5ede42e468738999c93068634894900cd1cfd48d949caf531c9586c689fc",
+          "protected.png": "3383d5cc02cdf9b07049404a4818e0eae1e341e43c82bae06ef03f2709f479a4"
+        },
+        "mask_provenance": ".artifacts/retouchformer-full8-v1",
+        "limitation": "Existing unretouched NASA engineering portrait; no expert clean target."
+      },
+      "mask_sha256": "bfb2471976bf0b03c1a50d988be108bdf7f6eac3fbbce422cab295e6f2d55383",
+      "variants": [
+        {
+          "id": "identity",
+          "image": "identity.png",
+          "field": "identity-field.npy",
+          "image_sha256": "583c66c46d24ec351c6de7a5df0c628daa4aeec78bd6423e75e6ae1ca50f1baf",
+          "field_sha256": "2f54f8fae8f2415ea53666d90cfefdd0cd15fdc1fe2eab4dd851ae98ddca35e0"
+        },
+        {
+          "id": "neutral-shadow",
+          "image": "neutral-shadow.png",
+          "field": "neutral-shadow-field.npy",
+          "image_sha256": "7573358144b9f098410314778ee7a0dfedcf0831a6bd76eba9dfd305289a03bf",
+          "field_sha256": "f76a6409b6bc4d19c572873352fde7cd15078d68b5e579de8452f6229f149f1a"
+        },
+        {
+          "id": "red-chroma",
+          "image": "red-chroma.png",
+          "field": "red-chroma-field.npy",
+          "image_sha256": "40dc99d97eeabb9a161e1f5162b4d2ac29220263e3b2f97c488aae5a6bf8421f",
+          "field_sha256": "397e7de21493e8d020f726f059b54927a470a9fd6a8a4d91feb907226d9146a0"
+        }
+      ]
+    },
+    {
+      "id": "second-rgb8",
+      "directory": ".artifacts/intrinsic-controls-v1/second-rgb8",
+      "source": {
+        "id": "second-rgb8",
+        "original": ".artifacts/segmentation-fixtures/NHQ202009150002/source.png",
+        "original_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+        "directory": ".artifacts/retouchformer-face-scale-sources-v1/second-rgb8",
+        "origin_xy": [
+          2064,
+          222
+        ],
+        "side": 1408,
+        "face_bounds_xyxy": [
+          2320.87,
+          413.04,
+          3217.0,
+          1440.18
+        ],
+        "files_sha256": {
+          "source.png": "3c76780c59354c1d3cf9cc614f3668e5045c2daafa48662ae01db127ad2b079c",
+          "mask.png": "e440678c97225f4b31c84b72ac8a42a3e153882654df826fdad863427b6c4855",
+          "protected.png": "1cd2f0a18cb7620c5f3e9806900d750cf66db430ddf8d3e57dea7c8da544476f"
+        },
+        "mask_provenance": ".artifacts/retouchformer-second-full8-v1",
+        "limitation": "Existing unretouched NASA engineering portrait; no expert clean target."
+      },
+      "mask_sha256": "7ea45b65764bf5b8df6686cd5bf78b1a0b79aafe22ceb00d01ce7e906d0a958b",
+      "variants": [
+        {
+          "id": "identity",
+          "image": "identity.png",
+          "field": "identity-field.npy",
+          "image_sha256": "98b3c2145baac8a8fe08aeb0d48415b32d6a3169db6acc3fa7686e9c724dde13",
+          "field_sha256": "2f54f8fae8f2415ea53666d90cfefdd0cd15fdc1fe2eab4dd851ae98ddca35e0"
+        },
+        {
+          "id": "neutral-shadow",
+          "image": "neutral-shadow.png",
+          "field": "neutral-shadow-field.npy",
+          "image_sha256": "6154c4f7425df46010ad91ec6a9fee1a3b7fdae412ca2ace828073e2262a050d",
+          "field_sha256": "5f74b10179d9f5056097360116ae9116dab67190543ad9ab19dbe6449f3f68c1"
+        },
+        {
+          "id": "red-chroma",
+          "image": "red-chroma.png",
+          "field": "red-chroma-field.npy",
+          "image_sha256": "b5778fdb5b9f2ecdc726e15a14d86a7d7f2f8e3901ee176849beee18f5c15b08",
+          "field_sha256": "8beac4f991dc4bfe3881d704dee9eac48423057640dd70500b27fce8daa08db3"
+        }
+      ]
+    }
+  ],
+  "resolution": 768,
+  "steps": 4,
+  "ensemble_size": 1,
+  "seed": 42,
+  "dtype": "RGB16 encoding of resized RGB8 engineering photographs; not RAW",
+  "scope": "Diagnostic paired response of pretrained intrinsic decomposition; no retouch output.",
+  "expected_response": {
+    "neutral-shadow": "shading",
+    "red-chroma": "albedo"
+  },
+  "diagnostic_gates": {
+    "target_relative_mae_max": 0.5,
+    "target_projection_range": [
+      0.5,
+      1.5
+    ],
+    "other_component_relative_response_max": 0.5
+  },
+  "ambiguity": "Single-image color/light separation is underdetermined. The interventions are known pixel gains, not independently measured physical albedo or lighting.",
+  "gauge": "Subtract per-channel median log2 response on unchanged skin; record offsets.",
+  "repeat": "Repeat first identity with same seed on CUDA; separate RGB16 256-pixel CPU/fallback diagnostic.",
+  "training_allowed": false,
+  "reserved_test_inference_allowed": false,
+  "production_enabled": false,
+  "professional_quality_claim_allowed": false
+}

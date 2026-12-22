@@ -1,0 +1,125 @@
+{
+  "completed": true,
+  "build": {
+    "version": "0.43.0",
+    "revision": 3,
+    "installer": "dist/BeautyStudioAI-0.43.0-Setup-r3.exe",
+    "installer_sha256": "957b13725fb1b12ac22a7ddf756627f67d1ef763ca5d5288a2f710e32da2d74d",
+    "bytes": 549911975,
+    "payload_files": 19059,
+    "payload_bytes": 976305004,
+    "payload_manifest_sha256": "a883624d7a89aaab9842ef37384d1bc6d0aff6f1bc39cb013867d8531b3ed7a6",
+    "source_sha256": "c17f8082958dff92dc21b4bf7cfe0c874add632d5281a8240d92aa736d8dd02c",
+    "compiler_archive_sha256": "ba63dffc4410ee89193e1cb5a41989991bd77c61068da17e3156d136b7b0b3d8",
+    "compiler_version": "3.13",
+    "digitally_signed": false,
+    "research_data_included": false,
+    "optional_research_models_included": false
+  },
+  "lifecycle": {
+    "installer_sha256": "957b13725fb1b12ac22a7ddf756627f67d1ef763ca5d5288a2f710e32da2d74d",
+    "isolated_cep_fixture": true,
+    "actual_photoshop_used": false,
+    "previous_panel": {
+      "a-custom.txt": "303825871ee52ad2e26f124e269a5d69061bdab231f2d63e8e9ec33398f133b5",
+      "index.html": "22dd9943ad494eb741b66061146217fc76cb5b9a83ba80e0206b08b7021c84e3",
+      "installed-config.json": "043066a5d8730ba13ddf4ee958949a8f3fa9c6306ec30a21d412272fc0f64356",
+      "css/panel.css": "56c8b2fa66a02d6abb8cc3f150286f62d4817cea5647943ac185c4848572b091",
+      "CSXS/manifest.xml": "ae18172e49e046daf29fd5b67e32f297901e176ee2a205702b631a65d16a0809",
+      "js/bridge.js": "92c2392800f9a215ceed05440deb5e7c6b837757aa68246127639e01d8cc7e2f",
+      "js/panel.js": "d41cb0ce812a3343a492b4c5dcc50e89f0aefb7ce56148b7cfe46dc3899a5d79",
+      "jsx/host.jsx": "d025d872d7e46f2940855ba671a67959b7835a5532fd77c88c2ff21cecc83dc4"
+    },
+    "installed_files_verified": 19059,
+    "install_seconds": 69.76499999999942,
+    "uninstaller_sha256": "392bb941f5032a4c68a2b9f23c3b4fd4998568eede0e40b9cb6c5993ddf4dbd2",
+    "locked_panel_failure": {
+      "exit_code": 1,
+      "earlier_file_restored": true,
+      "locked_file_unchanged": true,
+      "owner_and_backups_retained": true
+    },
+    "locked_completion_record": {
+      "exit_code": 1,
+      "all_previous_panel_files_restored": true,
+      "pending_state_retained": true
+    },
+    "retry_exit_code": 0,
+    "previous_panel_restored": true,
+    "registry_values_restored": true,
+    "unknown_and_modified_files_preserved": true,
+    "installation_metadata_removed": true,
+    "without_panel_lifecycle_passed": true,
+    "actual_user_panel_unchanged": true,
+    "actual_service_connection_unchanged": true,
+    "registry_values_restored_at_end": true,
+    "completed": true,
+    "photoshop_2021_runtime_verified": false,
+    "fresh_vm_tested": false,
+    "installer_gui_visually_reviewed": false,
+    "model_inference_repeated": false
+  },
+  "tests": [
+    {
+      "path": ".artifacts/pytest-installer-r3-v2.xml",
+      "sha256": "d567a94510e845498fabc0a333d1fc67799be8f1844cb04617c034310dc41f24",
+      "tests": 21,
+      "seconds": 21.796
+    },
+    {
+      "path": ".artifacts/pytest-installer-r3-boundaries-v1.xml",
+      "sha256": "b525df78979412f05686b9351d1d8c534debd06c1059a5b77c677188f5782764",
+      "tests": 2,
+      "seconds": 1.163
+    }
+  ],
+  "test_cases_passed": 23,
+  "pe": {
+    "file_version": "0.43.0.3",
+    "signature": "NotSigned"
+  },
+  "r2_failure_reproduced": {
+    "completed": true,
+    "r2_helper_sha256": "8c379893ffea32c0902daddab8697e3b14e9c6412ade1d9339bfc3f5da48e19b",
+    "first_exit_code": 1,
+    "retry_exit_code": 0,
+    "before": {
+      "a-blocked-old.txt": "303825871ee52ad2e26f124e269a5d69061bdab231f2d63e8e9ec33398f133b5",
+      "a.js": "e865f6452c902ffe1f983c235997a61a4f7c1915fed4bb761529288094088532",
+      "b.js": "dff37fb0f01f8d1ecb64a3d2431977c36f5929deb8167289b450f7a7742ede92",
+      "installed-config.json": "0a1b4f6acb9fd31392186653a09c65b4b3a1f6dd24d4e4ace73dcb22569aadba",
+      "user-photo.psd": "65df65e031a2f128e68dff34fc4713a19840a35b46c50d28f25496adfeb0c5ae"
+    },
+    "after": {
+      "a-blocked-old.txt": "303825871ee52ad2e26f124e269a5d69061bdab231f2d63e8e9ec33398f133b5",
+      "user-photo.psd": "65df65e031a2f128e68dff34fc4713a19840a35b46c50d28f25496adfeb0c5ae"
+    },
+    "previous_panel_not_restored": true,
+    "backup_removed_on_retry": true,
+    "actual_user_panel_touched": false,
+    "unknown_photo_preserved": true
+  },
+  "product_unchanged": true,
+  "product_health": {
+    "version": "0.43.0",
+    "current_session_job_states": {},
+    "busy": false,
+    "capabilities": {
+      "skin_mask": true,
+      "heal": "selection",
+      "auto_heal": false,
+      "face_protection": true,
+      "skin_refinement": true,
+      "white_teeth": true,
+      "detailed_face_skin": true,
+      "portrait_volumes": "experimental-face",
+      "heal_proposals": true
+    }
+  },
+  "photoshop_2021_runtime_verified": false,
+  "professional_all_modules_quality_verified": false,
+  "sources": {
+    "build_report_sha256": "3497c2763ce850a9d1d5d96e0a7964074f7ab9bd278019b80aa8595ad0f358df",
+    "lifecycle_report_sha256": "72fba515647102c6c0501a666908711844b393da25429ffad77c84740bec7102"
+  }
+}

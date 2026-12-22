@@ -1,0 +1,176 @@
+{
+  "gallery_report_sha256": "f1f1850b3721c8f9dc06dbd0b07660e2b6d4fe47230fb925eb28863d0928441a",
+  "pages": [
+    {
+      "path": "index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "099174bf6d7d1fa72378ad45a0a9c31a/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "0c6952df9b0d9a6474bfc3950c6525ba/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "2420834f34b324159596dbd312687b4c/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "247df93be683a0e89b48b1ad811918f0/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "33f935f4c8136227b016b768c7279012/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "3467051326b484159c0a24fdfc280e72/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "36054e1726696e9ed172e2c46e0bca4a/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "43b17cd21db0d0593f61dac5b777bcad/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "4996468db52f9c6cee8f47c285370c13/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "55eda212c91e05200120af62217449a7/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "5a255c7f30f3b500ea7d4299a59d5c73/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "5ab4e9a9eb530b2584e607b891672d50/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "5dbc8f7b8d1c2157204229bdefc67e99/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "60078937ebeae924fa25da0aff02dd7e/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "612c602720c86b1390913d3972cc1e1d/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "6b2aaf2274c974d3109101801f79d581/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "81f6aacafba37000912e40ad99a511bd/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "90a47d580610a5efa1e74fd45e082406/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "90be849f01ef0c07837b74487176e6cb/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "9156345a63afcdc81272ecb02efd6e0a/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "ab905803c6e05d6b986447d97a1657c0/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "b133b5977cea7693198dfb1bb145cdec/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "b8be01b045eb11cea7bac598ca8a6fdc/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "c09576f2dcfb492e14763604bfd986e4/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "c576cc3206eb701277290f38099296df/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "c63aad37f45eb629619a3b32315980e0/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "cbce75ffe58ccc2f8d41525c72f69bbe/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "d497a09addaf610f48ec8c576f702f5d/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "dbed30e5492f649fc1c374d620b60826/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "e54e1ad4591ff63f2ca32e80f7d1e001/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "f3b2ce558e48a3b32b797a346c4f00de/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    },
+    {
+      "path": "ffc60bbd0a83bdbdb6e8a607d6d876f0/index.html",
+      "images_loaded": 32,
+      "local_links": 35
+    }
+  ],
+  "pages_loaded": 33,
+  "images_loaded": 1056,
+  "javascript_errors": [],
+  "external_requests": [],
+  "professional_quality_verified": false,
+  "code_sha256": "1d0db17b010cbf87fc46d057990a2f88ffd9a2498bfbd0e4055b65433f77e1e9"
+}

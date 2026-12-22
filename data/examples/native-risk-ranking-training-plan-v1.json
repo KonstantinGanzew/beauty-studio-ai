@@ -1,0 +1,50 @@
+{
+  "protocol": "native-risk-ranking-training-v1",
+  "control_plan_sha256": "e3af3592fe0517a7dda166baf36837c097934dbc72f53903115013323198634d",
+  "control_report_sha256": "410517d1fe3274b974003a0f84be5be23f8fda7277c2cc8dc1e51d5d1516b91a",
+  "control_review_sha256": "3f225a0177cf5e92b2c83f30ae71edf141d9967551c4f7e179041ab8f96d4d64",
+  "parent_checkpoint_sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428",
+  "initial_steps": 13000,
+  "additional_steps": 1000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "risk": false
+  },
+  "batch_groups": 16,
+  "sampled_candidates_max": 32,
+  "sampling": "Train with every valid candidate in each of 16 groups. The old 32-candidate sampling call is still consumed solely to reproduce group/augmentation RNGs and verify control subsets; it does not restrict training inputs.",
+  "reference_sampling_sequence_sha256": "aeb7111d6bfccf41472c89f6e9f317320e66337f04ff7061ffe9745f0524ebd3",
+  "architecture": "native-skin-donor-ranker-focused-48-v1",
+  "architecture_change": "None. Same focused 24865-parameter model and parent optimizer/RNG states.",
+  "loss": "Equal group mean of sum softmax(predicted_scores / 1) * (detached reconstruction_cost - minimum_cost). No target softmax or entropy regularizer. Costs remain training-only labels.",
+  "hypothesis": "Directly optimizing expected reconstruction regret may improve hard donor choice more than matching a broad soft target. Expected risk is a differentiable proxy, not the actual discontinuous argmax objective.",
+  "new_branch_seed": 20261222,
+  "optimizer": "Restore both parent AdamW groups unchanged: lr .0003, weight decay .0001. No new parameter group.",
+  "prediction_temperature": 1.0,
+  "gradient_clip": 1.0,
+  "threads": 2,
+  "inference_chunk": 384,
+  "precision": "Float32, cuDNN/matmul TF32 disabled, deterministic algorithms.",
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "control_reuse": "Full-candidate soft-label cross entropy from native-full-ranking-v1, steps 0/500/1000. Require identical initial scores, all sampled-reference and actual full-input batch bytes at 1/500/1000, group/augmentation sequence and final RNG states. Do not retrain the control.",
+  "budget": "Exactly 1000 additional steps; no automatic extension from development results.",
+  "code_sha256": {
+    "training/risk_ranking.py": "273948c9b2acd72c8d2ee590d077f435069e6730824a1b76586a948fe2e80e15",
+    "training/train_risk_ranker.py": "f21093dd6bd173c9f0dbbbb3a522092552616becdf6c8bef40b2d37241576cdb"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "limitations": [
+    "Same repeatedly used development cohort; not an independent final quality test.",
+    "Synthetic reconstruction costs, not professional beauty after images.",
+    "Argmax quality and texture gates remain separate; reducing expected cost alone is not success.",
+    "New loss changes gradient scale; clipping and restored AdamW settings remain identical to control."
+  ]
+}

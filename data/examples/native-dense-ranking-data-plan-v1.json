@@ -1,0 +1,29 @@
+{
+  "protocol": "native-dense-ranking-data-v1",
+  "dense_plan_sha256": "fb960cee80bd9eab3a025e8d9c25ae3ffdc85e941ffb22005ba2b507b236a6f8",
+  "dense_summary_sha256": "1a329abebdac0f34595b03c7fe71c42acd757c622c54fc5a190d8c09b7c849a2",
+  "source_manifest_sha256": "47e814709bdc0d048d997291ce4e0efdc65347b6819a3ed503124c38b74f5ebc",
+  "old_manifest_sha256": "83812c7ccca392bdd2a261d5ccea257510e7d9863c8e9ef4bd216bbac23e2a37",
+  "training": "Reuse precisely the 3069 old training groups and their frozen centres, 512 people. Preserve the three old rejected groups as exclusions; no replacements.",
+  "validation": "Same 576 components in 192 development cases, 32 people. Validate candidates and labels against the frozen dense diagnostic.",
+  "input": "Source-only uint8 N,9,48,48. No hidden target pixels in model inputs.",
+  "labels": "Separate float32 reconstruction costs and boolean texture-feasible labels from the hidden reference, never inference inputs. Feasible: energy ratio 0.85..1.15; flat target requires exact zero energy.",
+  "source_dataset": {
+    "id": "easyportrait-photometric-v1",
+    "source": "https://github.com/hukenovs/easyportrait",
+    "revision": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+    "authors": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+    "license": "EasyPortrait public license with attribution and conditions reserved (custom)",
+    "changes": "Subset selection only; original photo and annotation bytes retained.",
+    "purpose": "Local synthetic photometric pretraining and separate validation/test controls.",
+    "rights_note": "Custom license is not CC BY-SA. Retain attribution, terms and change notices; personal rights and trademarks are not granted. No claim of cleared commercial deployment."
+  },
+  "code_sha256": {
+    "scripts/prepare_dense_training.py": "0169006a41d0ecc20bcbf47eb56eaaf856be09c66ba35a8c6accb934bfeaac25",
+    "training/dense_transport.py": "43c3b03f68b5975386464883ecf76cd4389dcd57978ceb73c573a95609a1bac0",
+    "training/repair_data.py": "1ed5d420dae352af4f1904c3c0b9ef5cd381ac27fab0d93f41ed77c76658cc93"
+  },
+  "production_enabled": false,
+  "professional_targets": false,
+  "reserved_test_images_opened": false
+}

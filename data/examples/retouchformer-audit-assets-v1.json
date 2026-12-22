@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "kind": "retouchformer-reference-audit",
+  "checked_on": "2026-12-22",
+  "repository": "https://github.com/Davidcoach/RetouchFormer_AAAI_24",
+  "repository_revision": "1a40a2eb594cadb33de2ca812d020f62e496df3c",
+  "model_revision": "9d5594ae243253658000151ffd8f5914d24cd39a",
+  "authors": [
+    "Wen Xue",
+    "Lianxin Xie",
+    "Le Jiang",
+    "Tianyi Chen",
+    "Chen Liu",
+    "Si Wu",
+    "Hau-San Wong"
+  ],
+  "weight_license": "MIT declaration in the pinned publisher card",
+  "reference_code_redistribution_permission_confirmed": false,
+  "reference_code_and_weights_in_source_archive": false,
+  "training_photos_downloaded": false,
+  "production_enabled": false,
+  "assets": [
+    {
+      "path": "reference/model/RetouchFormer.py",
+      "bytes": 11318,
+      "sha256": "97c0ddaefa6bfc087c5deb6e820c48e5d3b8cceae3ddd6a1e91a9a719f03e9c7",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/model/RetouchFormer.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/model/gpen_model.py",
+      "bytes": 16446,
+      "sha256": "b9ba49bf39e66d88f2708aace7964698b15736e9df945a32054e9ee915151b4e",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/model/gpen_model.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/model/network_vrt_pair_qkv.py",
+      "bytes": 47502,
+      "sha256": "d22ccf9d27161400a4f948e00fec87946e158cf4d7bb4424d74e917463864e71",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/model/network_vrt_pair_qkv.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/model/modules/soft_mask_generation.py",
+      "bytes": 55970,
+      "sha256": "4eacf21efce91dd988982a2b2d4688140bc476b10891db496093dad8e6f90534",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/model/modules/soft_mask_generation.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/model/modules/spectral_norm.py",
+      "bytes": 12357,
+      "sha256": "1ce8754d2e8fe34b3898a1f9e40c8b2e196da1596e468f0cd8167cace625028f",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/model/modules/spectral_norm.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/op/__init__.py",
+      "bytes": 89,
+      "sha256": "d3bdebb6b1ea35ab8e7dd14af32919f11ae630ab9154d4c84f839397b98b2bf6",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/op/__init__.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/op/fused_act.py",
+      "bytes": 3081,
+      "sha256": "393edefb610b59c441972cd7e5c65e9c7b8e04353e1bd0b254d18954ce6c55cd",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/op/fused_act.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/op/upfirdn2d.py",
+      "bytes": 5807,
+      "sha256": "f0eff6837f4d1419bcf56a3ee906b57960eb4bee94fb4f6b12b8fa8f0a1580a8",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/op/upfirdn2d.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/core/dataset.py",
+      "bytes": 5192,
+      "sha256": "9b22318d2472b01c843fddfbfdccf4950c36416cf1b3fbf7a49b6ece9dbb0d6f",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/core/dataset.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/img_retouching.py",
+      "bytes": 1831,
+      "sha256": "465dc33d40605491ff3c509c3367d6fbce410627d3af54563e15243565d080fc",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/img_retouching.py",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "reference/requirements.txt",
+      "bytes": 3420,
+      "sha256": "b2b17dd0a68b7cceac78c66ecc418c2573f85d313f7ad58714d22ec461f326ca",
+      "url": "https://raw.githubusercontent.com/Davidcoach/RetouchFormer_AAAI_24/1a40a2eb594cadb33de2ca812d020f62e496df3c/requirements.txt",
+      "kind": "reference-source-not-redistributed"
+    },
+    {
+      "path": "gen_best.pth",
+      "bytes": 690249970,
+      "sha256": "b377844b8109cbc936274e34e07db38624d8d84cbb7e6becfdbcea98f4c27805",
+      "url": "https://huggingface.co/Davidscut/RetouchFormer/resolve/9d5594ae243253658000151ffd8f5914d24cd39a/gen_best.pth",
+      "kind": "published-weights"
+    },
+    {
+      "path": "model-card.md",
+      "bytes": 1401,
+      "sha256": "d47f029f25bff38d9ff720eb3c8ef2142cf8267c6dbe96087973c9800c9ed4d5",
+      "url": "https://huggingface.co/Davidscut/RetouchFormer/resolve/9d5594ae243253658000151ffd8f5914d24cd39a/README.md",
+      "kind": "publisher-card"
+    }
+  ]
+}

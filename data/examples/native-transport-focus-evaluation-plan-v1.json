@@ -1,0 +1,50 @@
+{
+  "protocol": "native-transport-focus-evaluation-v1",
+  "training_plan_sha256": "74676968b8b39155b8720759f1ec8b8afc34a32dc2d378eeaa9ed78b59d2cc6d",
+  "training_report_sha256": "1cbf748447654ff334cfa50ea20c6358a2d743daaeb8f61f4464030730f3333b",
+  "selections": [
+    {
+      "name": "continuation-005500",
+      "variant": "continuation",
+      "architecture": "native-skin-donor-ranker-48-v1",
+      "step": 5500,
+      "selectors": [
+        "best_step"
+      ],
+      "checkpoint": "checkpoint-005500.pt",
+      "checkpoint_sha256": "f6086d3662c6ed6e5d33ab18f555538e47e31090bfc2ea125d2719eff22f6ed3"
+    },
+    {
+      "name": "focused-005500",
+      "variant": "focused",
+      "architecture": "native-skin-donor-ranker-focused-48-v1",
+      "step": 5500,
+      "selectors": [
+        "best_step"
+      ],
+      "checkpoint": "checkpoint-005500.pt",
+      "checkpoint_sha256": "75a827458a1456b388a67828bd437a3baaf9f57a67126ce087ef36b30e4cc615"
+    }
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "runtime_score_max_abs": 0.001,
+  "runtimes": [
+    "torch-cuda-fp32",
+    "onnx-cpu",
+    "onnx-dml"
+  ],
+  "secondary_diagnostics": "Per-case maximum and 95th percentile absolute hidden RGB8 channel error; fixed review of worst MAE regressions against LaMa. These do not replace the original radius gates.",
+  "code_sha256": {
+    "scripts/evaluate_focused_transport.py": "e21d2433f4f82cd2fde2e214a4eb9f243862e6607bcc566ea470d0497f4b594a",
+    "training/transport_focus_candidate.py": "6185f2ff4febd6f0793f5307e343d2108ed9ae04ae2ba0b994b44619e30af74c",
+    "training/transport_candidate.py": "55d7308c50e7ccc63dc1f04fc567ecb22419b26d3f5ff4c1eb209c00dcb7b66e"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

@@ -1,0 +1,37 @@
+{
+  "protocol": "native-detail-ranking-review-v1",
+  "training_plan_sha256": "abf0ab7acc9f284023657460840a0433b59497145af8623f421c0cfde996a24b",
+  "training_report_sha256": "1fe9931bd8200cb6b03e5329d0c46d89baf8b0cf10cb2a81414762267429a1d3",
+  "selections": [
+    {
+      "name": "detail-001000",
+      "variant": "detail",
+      "step": 1000,
+      "checkpoint": "checkpoint-001000.pt",
+      "checkpoint_sha256": "3a567bdeca32df6a51636980de1eaf1389675dccf07f04c1e9fd04a0fa33d754"
+    }
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "runtime_score_max_abs": 0.001,
+  "known_failure": [
+    "d88e1c52-3d6b-4514-8aa9-e9d18dc35858-0",
+    12,
+    1
+  ],
+  "ablation": "Remove only the new branch from each selected trained checkpoint; keep its trained shared weights unchanged. Score every candidate and measure all 192 cases. Diagnostic only; do not choose a deployment variant from this ablation.",
+  "review_rule": "Always review final trained step and any distinct nonzero best/quality-selected step. Initial step is verified against the frozen parent, not re-rendered as a new learned result. All 192 cases, actual full CPU/CUDA choices; top three MAE regressions versus LaMa per selected state, first small case and known bright insertion. Visual review is post-selection on development data.",
+  "export_policy": "No deployment export for a model failing quality gates. Passing models require separate CPU/DirectML export validation before any product integration.",
+  "code_sha256": {
+    "scripts/review_native_detail_ranker.py": "bab61561ab0e8cb97202b960bf6c02a584407d75a660db2f19eb0ab863063d8a",
+    "training/native_detail_ranker.py": "6aeeef9750078d2109607c0050b99265fd2a3ea07132928f4e8e386bb9b3fa75",
+    "training/transport_batching.py": "cf9d4d7a89b1ac364ad91d69ce652bd751e7a25e537dd3d12ec0763d9ca36d8f"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

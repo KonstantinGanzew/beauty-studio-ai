@@ -1,0 +1,36 @@
+{
+  "pages_loaded": 66,
+  "images_loaded": 1560,
+  "verified_images_and_metrics": 768,
+  "independently_verified_candidate_costs_and_texture": 109438,
+  "sparse_no_texture_feasible_components": 23,
+  "dense_no_texture_feasible_components": 4,
+  "worst_cases": [
+    {
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 6,
+      "component": 0,
+      "case_mae_delta_rgb8": 1.568338249754179,
+      "component_mae_delta_rgb8": 3.2831858407079646
+    },
+    {
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 12,
+      "component": 0,
+      "case_mae_delta_rgb8": 2.4668682287729906,
+      "component_mae_delta_rgb8": 3.743008314436885
+    },
+    {
+      "id": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0",
+      "radius": 12,
+      "component": 2,
+      "case_mae_delta_rgb8": 2.4280675233056184,
+      "component_mae_delta_rgb8": 2.8873771730914592
+    }
+  ],
+  "summary_sha256": "1a329abebdac0f34595b03c7fe71c42acd757c622c54fc5a190d8c09b7c849a2",
+  "external_requests": [],
+  "javascript_errors": [],
+  "code_sha256": "331bebb387ef3a970e2e46d6a43ab57f40d082f2430bafe7898656ffc9309386",
+  "professional_quality_verified": false
+}

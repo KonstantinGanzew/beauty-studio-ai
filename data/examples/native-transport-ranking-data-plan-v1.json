@@ -1,0 +1,31 @@
+{
+  "protocol": "native-transport-ranking-data-v1",
+  "parent_plan_sha256": "35bb381cb8c0e5b0c0ec481719b60187a5a358ec08d90e2fec4b2732c5526a14",
+  "composition_report_sha256": "78bd11edb5ddb614bb8c0c82c0737f8acc8d51d97bb626fbd5afd2c7fbc9b739",
+  "source_manifest_sha256": "47e814709bdc0d048d997291ce4e0efdc65347b6819a3ed503124c38b74f5ebc",
+  "seed": 20261223,
+  "training": "All 1024 existing native 256 crops from 512 train subjects. One independently sampled hole per crop/radius 3,6,12. Explicitly record unavailable donor groups.",
+  "validation": "All prior 192 masks on 64 native 512 crops from 32 development subjects; three components per mask, no new test access.",
+  "features": "uint8 N,9,48,48: visible target RGB, composed candidate RGB, component mask, target-known mask, donor-known mask. All RGB is source-only; labels stored separately.",
+  "label": "RGB8 reconstruction MAE plus 0.2 boundary/interior gradient error, one cost per candidate.",
+  "minimum_train_group_fraction": 0.9,
+  "minimum_train_subjects": 500,
+  "source_dataset": {
+    "id": "easyportrait-photometric-v1",
+    "source": "https://github.com/hukenovs/easyportrait",
+    "revision": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+    "authors": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+    "license": "EasyPortrait public license with attribution and conditions reserved (custom)",
+    "changes": "Subset selection only; original photo and annotation bytes retained.",
+    "purpose": "Local synthetic photometric pretraining and separate validation/test controls.",
+    "rights_note": "Custom license is not CC BY-SA. Retain attribution, terms and change notices; personal rights and trademarks are not granted. No claim of cleared commercial deployment."
+  },
+  "code_sha256": {
+    "scripts/prepare_transport_training.py": "bb6ea3e7a1d6e8e7ebadbf45b425e3fda3fd1678a1d01736670bdb601cc46ac9",
+    "training/repair_data.py": "1ed5d420dae352af4f1904c3c0b9ef5cd381ac27fab0d93f41ed77c76658cc93",
+    "training/transport_ranker.py": "4a6b5ad49b20e1487bd7c0375c1c00ced378e57128b8920e0b297932cb618c59"
+  },
+  "production_enabled": false,
+  "professional_targets": false,
+  "reserved_test_images_opened": false
+}

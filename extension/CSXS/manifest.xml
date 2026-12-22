@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.beautystudio.ai"
+    ExtensionBundleVersion="0.44.0" ExtensionBundleName="BEAUTY STUDIO AI">
+  <ExtensionList><Extension Id="com.beautystudio.ai.panel" Version="0.44.0"/></ExtensionList>
+  <ExecutionEnvironment>
+    <HostList><Host Name="PHXS" Version="[22.0,26.9]"/><Host Name="PHSP" Version="[22.0,26.9]"/></HostList>
+    <LocaleList><Locale Code="All"/></LocaleList>
+    <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="10.0"/></RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList><Extension Id="com.beautystudio.ai.panel"><DispatchInfo>
+    <Resources>
+      <MainPath>./index.html</MainPath>
+      <ScriptPath>./jsx/host.jsx</ScriptPath>
+      <CEFCommandLine><Parameter>--enable-nodejs</Parameter><Parameter>--mixed-context</Parameter></CEFCommandLine>
+    </Resources>
+    <Lifecycle><AutoVisible>true</AutoVisible></Lifecycle>
+    <UI><Type>Panel</Type><Menu>BEAUTY STUDIO AI</Menu>
+      <Geometry><Size><Width>380</Width><Height>780</Height></Size>
+        <MinSize><Width>320</Width><Height>480</Height></MinSize></Geometry>
+    </UI>
+  </DispatchInfo></Extension></DispatchInfoList>
+</ExtensionManifest>

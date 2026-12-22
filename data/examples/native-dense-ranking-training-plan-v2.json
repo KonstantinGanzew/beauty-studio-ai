@@ -1,0 +1,58 @@
+{
+  "protocol": "native-dense-ranking-training-v2",
+  "architecture": "native-skin-donor-ranker-focused-48-v1",
+  "compact_plan_sha256": "dcb2929c3bece85d54ccd6350c5eba8678ee147730a69c1bbee67e09b169d69e",
+  "compact_manifest_sha256": "2883ee57d7bb73596ed07e149683cb28360c010c4fc6bc5f0f49050310f3dfc1",
+  "compact_payload_bytes": 564372420,
+  "original_payload_bytes": 12756455424,
+  "interrupted_report_sha256": "0c08590661d39a08d7cd7f506667fe760b98857871ab26238570a4cf4c3aeae4",
+  "initial_reference_scores_sha256": "4618c9f5ef77982cb2e45cb0e5437c5ef173c918abba3a6d6592e7e2b8f2455c",
+  "original_training_plan_sha256": "5083bfdba1ddd7e6cfa27f7f16f8409fee3d4367ef8953f7c897497efb1d6851",
+  "acceleration": "Lossless compact RAM representation only. Restart both matched variants from the same parent; reproduce original initial scores. No changes to inputs, labels, sampling, training budget or gates.",
+  "data_plan_sha256": "df8d5c192c90596e6238e1fec7906053c74b870a46cef059eda62981181a7741",
+  "data_manifest_sha256": "1ae1b14433fd558d63d3f8ce21c4b9233db36bfdf06af1f2c5d4d94012843bb8",
+  "parent_checkpoint_sha256": "75a827458a1456b388a67828bd437a3baaf9f57a67126ce087ef36b30e4cc615",
+  "dense_summary_sha256": "1a329abebdac0f34595b03c7fe71c42acd757c622c54fc5a190d8c09b7c849a2",
+  "initial_steps": 11000,
+  "additional_steps": 3000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "cost": false,
+    "texture": true
+  },
+  "batch_groups": 16,
+  "sampled_candidates_max": 32,
+  "sampling": "Same training-only subset for both variants: minimum-cost candidate, minimum-cost texture-feasible candidate if any, random distinct others up to 32; original order retained. All candidates used for development inference.",
+  "loss": "Equal group-weight soft-label cross entropy, softmax(-cost / 1). Texture variant excludes infeasible targets from the target distribution when at least one is feasible; otherwise ordinary costs. No feasibility labels at inference.",
+  "initialization": "Same focused model, both AdamW parameter groups and all RNG states from 0.42 checkpoint +5500. Inputs, sampled candidates and augmentation sequence matched.",
+  "precision": "Float32, cuDNN/matmul TF32 disabled, deterministic algorithms.",
+  "temperature_rgb8": 1.0,
+  "gradient_clip": 1.0,
+  "threads": 2,
+  "inference_chunk": 96,
+  "optimizer": "Restore both parent AdamW groups unchanged (lr 0.0003, weight decay 0.0001).",
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "augmentation": "Per-group random horizontal reflection and 0/90/180/270 rotation, shared across every candidate; native pixels only.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "code_sha256": {
+    "training/dense_ranking.py": "8da9baf430540caa3d04a752ba5d4c8cf86741d6efb309a560fe8f74f457b590",
+    "training/train_dense_ranker_v2.py": "94f0231b2cff2fbf516b1c0353860c5c31b67b0ea1f4330f3cd40a1df616d6c8",
+    "training/focused_transport_ranker.py": "c0a9e66a179109a286cdeaa79882166e5363a5b95d3da1f388b60855344426c4",
+    "training/compact_donors.py": "2a5daa458fb344eb3df1d2e4a79b1071272b700592e48f43e6bea63c34c3d272"
+  },
+  "train_groups": 3069,
+  "limitations": [
+    "Same development cohort used for checkpoint selection; no independent final quality test.",
+    "Synthetic hidden-pixel reconstruction, not professional beauty after images.",
+    "A short matched adaptation experiment, not evidence that longer training cannot improve.",
+    "Training-only target-assisted sampling deliberately includes good donors. It is not an inference operation."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

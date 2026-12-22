@@ -1,0 +1,961 @@
+{
+  "protocol": "frequency-research-v1",
+  "source_revision": "f59d9d8baca876544abb157524db9fa5b628abd3",
+  "runtime": {
+    "protocol": "frequency-reference-runtime-v1",
+    "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+    "origin": [
+      2300,
+      800
+    ],
+    "model_sha256": "07abfffeeb3d5c9f72489f976d8f05a97f7a0176398a39c29e128ccc614d8ce2",
+    "source_hashes": {
+      "models-adjuster.py": "4b584599a07b3ec7d44909a34d302bd7fa0f3dd75e603a2ffdea33245e3d09ec",
+      "models-smoother.py": "ff7b752dade3371e69678f2fdfeaeb1dcf9bcc5751b35946445d483c64a5c4e2"
+    },
+    "strict_state_entries": 537,
+    "cases": [
+      {
+        "level": 0.2,
+        "upstream_port_max_error": 0.0,
+        "torch_onnx_max_error": 0.0004678964614868164,
+        "cpu_directml_max_error": 0.00046896934509277344,
+        "cpu_base_range": [
+          -0.03897246718406677,
+          0.9008808732032776
+        ]
+      },
+      {
+        "level": 0.5,
+        "upstream_port_max_error": 0.0,
+        "torch_onnx_max_error": 2.562999725341797e-05,
+        "cpu_directml_max_error": 2.9921531677246094e-05,
+        "cpu_base_range": [
+          -0.06653556227684021,
+          0.9550760388374329
+        ]
+      },
+      {
+        "level": 0.9,
+        "upstream_port_max_error": 0.0,
+        "torch_onnx_max_error": 3.606081008911133e-05,
+        "cpu_directml_max_error": 3.546476364135742e-05,
+        "cpu_base_range": [
+          -0.0983433872461319,
+          0.981753408908844
+        ]
+      },
+      {
+        "level": 1.0,
+        "upstream_port_max_error": 0.0,
+        "torch_onnx_max_error": 7.420778274536133e-05,
+        "cpu_directml_max_error": 7.748603820800781e-05,
+        "cpu_base_range": [
+          -0.10927248001098633,
+          0.9849650263786316
+        ]
+      }
+    ],
+    "profile_node_events_by_provider": {
+      "DmlExecutionProvider": 4
+    },
+    "fallback": "simulated GPU failure recovered exact CPU outputs",
+    "component_drop_executed": false,
+    "source_unchanged": true,
+    "professional_quality_verified": false
+  },
+  "controls_plan": {
+    "protocol": "frequency-analytic-controls-v1",
+    "levels": [
+      0.2,
+      0.5,
+      0.9
+    ],
+    "cases": [
+      "flat-identity",
+      "ramp-identity",
+      "flat-fine",
+      "ramp-grain",
+      "edge-grain",
+      "ramp-chroma"
+    ],
+    "model_sha256": "07abfffeeb3d5c9f72489f976d8f05a97f7a0176398a39c29e128ccc614d8ce2",
+    "hypothesis": "Neural base lowers mean error on textured controls and preserves neutral/gradient controls.",
+    "component_gate": {
+      "textured_mean_mae_improvement_min": 0.1,
+      "identity_mae_max_rgb8": 2.0
+    },
+    "gate_is_not_professional_beauty_validation": true,
+    "seed": 42,
+    "training_performed": false,
+    "source_hashes": {
+      "beautystudio/frequency.py": "d4091f212522e2f7b9e2fdcf6dae86ee332e0642cc8fd79e4da2b34a5ae60b27",
+      "scripts/benchmark_frequency.py": "3dc84125974f0107a8e03945e083f1cef00cb4ca8a0618b5bbff08e48ac61f11"
+    }
+  },
+  "controls": {
+    "protocol": "frequency-analytic-controls-v1",
+    "plan_sha256": "9c0dbdf5558de254f57e55527b34eee4b87696435df218937569d7e4e5417156",
+    "cases": [
+      {
+        "case": "flat-identity",
+        "level": 0.2,
+        "input_mae": 0.0,
+        "base_mae": 1.9470914602279663,
+        "base_max_error": 19,
+        "mean_rgb_shift": [
+          -2.0214996337890625,
+          -1.486541748046875,
+          -1.7705955505371094
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "flat-identity",
+        "level": 0.5,
+        "input_mae": 0.0,
+        "base_mae": 1.6051979064941406,
+        "base_max_error": 50,
+        "mean_rgb_shift": [
+          -0.6228218078613281,
+          -1.7272300720214844,
+          -1.7597312927246094
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "flat-identity",
+        "level": 0.9,
+        "input_mae": 0.0,
+        "base_mae": 2.217784881591797,
+        "base_max_error": 64,
+        "mean_rgb_shift": [
+          0.7724113464355469,
+          -2.2766571044921875,
+          -3.04888916015625
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-identity",
+        "level": 0.2,
+        "input_mae": 0.0,
+        "base_mae": 1.5265134572982788,
+        "base_max_error": 42,
+        "mean_rgb_shift": [
+          -0.7462501525878906,
+          -0.224151611328125,
+          -0.05463409423828125
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-identity",
+        "level": 0.5,
+        "input_mae": 0.0,
+        "base_mae": 1.3413963317871094,
+        "base_max_error": 52,
+        "mean_rgb_shift": [
+          -1.1495399475097656,
+          -0.5356788635253906,
+          -0.3579978942871094
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-identity",
+        "level": 0.9,
+        "input_mae": 0.0,
+        "base_mae": 2.005671262741089,
+        "base_max_error": 67,
+        "mean_rgb_shift": [
+          -1.4717597961425781,
+          -0.665771484375,
+          -1.5999870300292969
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "flat-fine",
+        "level": 0.2,
+        "input_mae": 2.279022216796875,
+        "base_mae": 0.9601771235466003,
+        "base_max_error": 42,
+        "mean_rgb_shift": [
+          0.7785530090332031,
+          -0.18152236938476562,
+          -0.32849884033203125
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "flat-fine",
+        "level": 0.5,
+        "input_mae": 2.279022216796875,
+        "base_mae": 3.661895751953125,
+        "base_max_error": 67,
+        "mean_rgb_shift": [
+          -0.002689361572265625,
+          -1.2572975158691406,
+          -4.286857604980469
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "flat-fine",
+        "level": 0.9,
+        "input_mae": 2.279022216796875,
+        "base_mae": 4.097736358642578,
+        "base_max_error": 91,
+        "mean_rgb_shift": [
+          1.8530387878417969,
+          3.69708251953125,
+          -3.2450485229492188
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-grain",
+        "level": 0.2,
+        "input_mae": 3.991266965866089,
+        "base_mae": 1.6283988952636719,
+        "base_max_error": 40,
+        "mean_rgb_shift": [
+          -1.2379188537597656,
+          -1.2040367126464844,
+          -0.2685966491699219
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-grain",
+        "level": 0.5,
+        "input_mae": 3.991266965866089,
+        "base_mae": 4.620326995849609,
+        "base_max_error": 66,
+        "mean_rgb_shift": [
+          -1.1362419128417969,
+          -0.3944892883300781,
+          -2.328174591064453
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-grain",
+        "level": 0.9,
+        "input_mae": 3.991266965866089,
+        "base_mae": 6.151679992675781,
+        "base_max_error": 89,
+        "mean_rgb_shift": [
+          3.8550758361816406,
+          6.199375152587891,
+          -0.001068115234375
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "edge-grain",
+        "level": 0.2,
+        "input_mae": 3.9843368530273438,
+        "base_mae": 1.1641298532485962,
+        "base_max_error": 51,
+        "mean_rgb_shift": [
+          -0.4845733642578125,
+          -0.3911857604980469,
+          -0.47647857666015625
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0,
+        "edge_mae": 4.862874507904053
+      },
+      {
+        "case": "edge-grain",
+        "level": 0.5,
+        "input_mae": 3.9843368530273438,
+        "base_mae": 4.875223636627197,
+        "base_max_error": 61,
+        "mean_rgb_shift": [
+          -1.4115447998046875,
+          0.4295692443847656,
+          -2.157550811767578
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0,
+        "edge_mae": 5.26416015625
+      },
+      {
+        "case": "edge-grain",
+        "level": 0.9,
+        "input_mae": 3.9843368530273438,
+        "base_mae": 7.32312536239624,
+        "base_max_error": 74,
+        "mean_rgb_shift": [
+          3.9428749084472656,
+          8.758094787597656,
+          2.3668785095214844
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0,
+        "edge_mae": 6.26318359375
+      },
+      {
+        "case": "ramp-chroma",
+        "level": 0.2,
+        "input_mae": 2.8267822265625,
+        "base_mae": 1.6449826955795288,
+        "base_max_error": 40,
+        "mean_rgb_shift": [
+          -1.0733070373535156,
+          -1.2142791748046875,
+          -0.04784393310546875
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-chroma",
+        "level": 0.5,
+        "input_mae": 2.8267822265625,
+        "base_mae": 3.140857696533203,
+        "base_max_error": 62,
+        "mean_rgb_shift": [
+          -1.4224662780761719,
+          -1.0562629699707031,
+          -2.320545196533203
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      },
+      {
+        "case": "ramp-chroma",
+        "level": 0.9,
+        "input_mae": 2.8267822265625,
+        "base_mae": 4.154585361480713,
+        "base_max_error": 97,
+        "mean_rgb_shift": [
+          0.3612556457519531,
+          2.955760955810547,
+          -2.1062049865722656
+        ],
+        "raw_channel_samples_outside_01": 0,
+        "reconstruction_max_error": 0
+      }
+    ],
+    "gates": [
+      {
+        "level": 0.2,
+        "identity_worst_mae": 1.9470914602279663,
+        "textured_mean_input_mae": 3.270352065563202,
+        "textured_mean_base_mae": 1.3494221419095993,
+        "textured_improvement": 0.5873771034871105,
+        "component_gate_passed": true
+      },
+      {
+        "level": 0.5,
+        "identity_worst_mae": 1.6051979064941406,
+        "textured_mean_input_mae": 3.270352065563202,
+        "textured_mean_base_mae": 4.074576020240784,
+        "textured_improvement": -0.2459135709412017,
+        "component_gate_passed": false
+      },
+      {
+        "level": 0.9,
+        "identity_worst_mae": 2.217784881591797,
+        "textured_mean_input_mae": 3.270352065563202,
+        "textured_mean_base_mae": 5.431781768798828,
+        "textured_improvement": -0.6609165190486599,
+        "component_gate_passed": false
+      }
+    ],
+    "providers": [
+      "DmlExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "fallback": null,
+    "seconds": 1.8343017999941367,
+    "professional_quality_verified": false,
+    "production_enabled": false
+  },
+  "reviews": [
+    {
+      "artifact": "frequency-portrait8-v1",
+      "protocol": "neural-frequency-review-v1",
+      "source_sha256": "3c3bdc6fd469f9393f384bc85829e1edc2c18cbe15634ea8c7fefd336772484f",
+      "source_unchanged": true,
+      "shape": [
+        1000,
+        1600,
+        3
+      ],
+      "dtype": "uint8",
+      "scope": "skin",
+      "support_pixels": 87549,
+      "face_protection": {
+        "detected": 1,
+        "accepted": 1,
+        "search_limited": false,
+        "at_capacity": false
+      },
+      "inference": {
+        "tiles": 7,
+        "level": 0.5,
+        "tile_size": 512,
+        "stride": 384,
+        "raw_tile_channel_samples_outside_01": 162669,
+        "native_scale": true,
+        "outside_mask_preserved_exact": true,
+        "model_sha256": "07abfffeeb3d5c9f72489f976d8f05a97f7a0176398a39c29e128ccc614d8ce2",
+        "providers": [
+          "DmlExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "fallback": null
+      },
+      "reconstruction_max_error": 0,
+      "outside_support_error": 0,
+      "files_sha256": {
+        "base.png": "e995cf0f3ce6c143566d8288ac112348b7687ca08f8ced35e4dac0d67dd8d90c",
+        "positive.png": "4438be14003f1ae21c3a3b049731dc1265eeee592c0b3966dfc1b4f9d56e097a",
+        "negative.png": "d8760a27ba76883d66fef80149e62778392d795dcaad335ef1c572980099f074",
+        "mask.png": "f645b9331df665b9f05f8e631b57eda068373f7a0c6c6b27d2c6d4fc653693c2"
+      },
+      "seconds": 6.570237200001429,
+      "professional_quality_verified": false,
+      "training_performed": false,
+      "production_enabled": false,
+      "limitations": "Generic learned smoothing; exact reconstruction proves conservation, not correct separation of pores and color.",
+      "source_hashes": {
+        "beautystudio/frequency.py": "d4091f212522e2f7b9e2fdcf6dae86ee332e0642cc8fd79e4da2b34a5ae60b27",
+        "scripts/review_frequency.py": "8ab0bb602094d6b6b68d331c9130337d7f95a46606b01884f8b9579c1b0f3719"
+      }
+    },
+    {
+      "artifact": "frequency-portrait16-v1",
+      "protocol": "neural-frequency-review-v1",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "source_unchanged": true,
+      "shape": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint16",
+      "scope": "skin",
+      "support_pixels": 1344192,
+      "face_protection": {
+        "detected": 1,
+        "accepted": 1,
+        "search_limited": false,
+        "at_capacity": false
+      },
+      "inference": {
+        "tiles": 36,
+        "level": 0.5,
+        "tile_size": 512,
+        "stride": 384,
+        "raw_tile_channel_samples_outside_01": 1193092,
+        "native_scale": true,
+        "outside_mask_preserved_exact": true,
+        "model_sha256": "07abfffeeb3d5c9f72489f976d8f05a97f7a0176398a39c29e128ccc614d8ce2",
+        "providers": [
+          "DmlExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "fallback": null
+      },
+      "reconstruction_max_error": 0,
+      "outside_support_error": 0,
+      "files_sha256": {
+        "base.png": "28ceff7f6358879ee4d60143b18c54d2366bff61211abe94be828c33632b3a4e",
+        "positive.png": "8abd285ba6b7957011b57ec33d320c302ff17313d4e2a730860180538da351e0",
+        "negative.png": "38ddb367ece65496aa50cf85e1d911417ed47332dbc8e1e9c3125d18b60ed169",
+        "mask.png": "c8f6a48f2c8e908bf3361c97a33565973b05e58a3e54e63ec489dfbb9abdc2e1"
+      },
+      "seconds": 29.93231150000065,
+      "professional_quality_verified": false,
+      "training_performed": false,
+      "production_enabled": false,
+      "limitations": "Generic learned smoothing; exact reconstruction proves conservation, not correct separation of pores and color.",
+      "source_hashes": {
+        "beautystudio/frequency.py": "d4091f212522e2f7b9e2fdcf6dae86ee332e0642cc8fd79e4da2b34a5ae60b27",
+        "scripts/review_frequency.py": "8ab0bb602094d6b6b68d331c9130337d7f95a46606b01884f8b9579c1b0f3719"
+      }
+    },
+    {
+      "artifact": "frequency-second-level02-v1",
+      "protocol": "neural-frequency-review-v1",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "source_unchanged": true,
+      "shape": [
+        4021,
+        6434,
+        3
+      ],
+      "dtype": "uint8",
+      "scope": "skin",
+      "support_pixels": 1521697,
+      "face_protection": {
+        "detected": 1,
+        "accepted": 1,
+        "search_limited": false,
+        "at_capacity": false
+      },
+      "inference": {
+        "tiles": 31,
+        "level": 0.2,
+        "tile_size": 512,
+        "stride": 384,
+        "raw_tile_channel_samples_outside_01": 6767,
+        "native_scale": true,
+        "outside_mask_preserved_exact": true,
+        "model_sha256": "07abfffeeb3d5c9f72489f976d8f05a97f7a0176398a39c29e128ccc614d8ce2",
+        "providers": [
+          "DmlExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "fallback": null
+      },
+      "reconstruction_max_error": 0,
+      "outside_support_error": 0,
+      "files_sha256": {
+        "base.png": "ed4c3ed1920fd3a1b405b662944bdf245a2d2a6a00350b9b9341753c214ccd41",
+        "positive.png": "c478307e260aad58fb196183470ad26995e5bf9e850143f8bb769078c5e9c115",
+        "negative.png": "8c44e082b75235eb49d4844dcb46513a98e60461aa70dd50ec69916422187b9c",
+        "mask.png": "7b5f58a1ae73e26bcf9133c4ae7e145ce3b76ec8fc36c991aaa01e975b2796f1"
+      },
+      "seconds": 18.595475800000713,
+      "professional_quality_verified": false,
+      "training_performed": false,
+      "production_enabled": false,
+      "limitations": "Generic learned smoothing; exact reconstruction proves conservation, not correct separation of pores and color.",
+      "source_hashes": {
+        "beautystudio/frequency.py": "d4091f212522e2f7b9e2fdcf6dae86ee332e0642cc8fd79e4da2b34a5ae60b27",
+        "scripts/review_frequency.py": "8ab0bb602094d6b6b68d331c9130337d7f95a46606b01884f8b9579c1b0f3719"
+      }
+    }
+  ],
+  "photoshop": [
+    {
+      "artifact": "frequency-ps8-ramp-v6",
+      "protocol": "photoshop-frequency-native-residuals-v1",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8",
+      "reconstruction_states": [
+        {
+          "state": "reconstructed",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-0",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-65",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "undo",
+          "max_error": 0,
+          "changed_pixels": 0
+        }
+      ],
+      "detail_visibility_checks": [
+        {
+          "state": "without-positive",
+          "changed_pixels": 53504
+        },
+        {
+          "state": "without-negative",
+          "changed_pixels": 53504
+        }
+      ],
+      "host": {
+        "group_blend": "normal",
+        "version": "26.9.0",
+        "states_after_apply": 3,
+        "ids": {
+          "docID": 1016,
+          "groupID": 2,
+          "baseID": 4,
+          "positiveID": 5,
+          "negativeID": 6
+        },
+        "history_after_undo": 1017,
+        "negative_blend": "subtract",
+        "positive_blend": "linear-dodge",
+        "states_before": 2,
+        "single_undo": true,
+        "layers_after_undo": 1,
+        "undo_method": "previous-document-history-state",
+        "history_before": 1017,
+        "layers_before": 1
+      }
+    },
+    {
+      "artifact": "frequency-ps16-ramp-v1",
+      "protocol": "photoshop-frequency-native-residuals-v1",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint16",
+      "reconstruction_states": [
+        {
+          "state": "reconstructed",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-0",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-65",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "undo",
+          "max_error": 0,
+          "changed_pixels": 0
+        }
+      ],
+      "detail_visibility_checks": [
+        {
+          "state": "without-positive",
+          "changed_pixels": 38656
+        },
+        {
+          "state": "without-negative",
+          "changed_pixels": 38656
+        }
+      ],
+      "host": {
+        "group_blend": "normal",
+        "version": "26.9.0",
+        "states_after_apply": 3,
+        "ids": {
+          "docID": 1070,
+          "groupID": 2,
+          "baseID": 4,
+          "positiveID": 5,
+          "negativeID": 6
+        },
+        "history_after_undo": 1071,
+        "negative_blend": "subtract",
+        "positive_blend": "linear-dodge",
+        "states_before": 2,
+        "single_undo": true,
+        "layers_after_undo": 1,
+        "undo_method": "previous-document-history-state",
+        "history_before": 1071,
+        "layers_before": 1
+      }
+    },
+    {
+      "artifact": "frequency-ps16-extremes-v1",
+      "protocol": "photoshop-frequency-native-residuals-v1",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint16",
+      "reconstruction_states": [
+        {
+          "state": "reconstructed",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-0",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-65",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "undo",
+          "max_error": 0,
+          "changed_pixels": 0
+        }
+      ],
+      "detail_visibility_checks": [
+        {
+          "state": "without-positive",
+          "changed_pixels": 38592
+        },
+        {
+          "state": "without-negative",
+          "changed_pixels": 38592
+        }
+      ],
+      "host": {
+        "undo_method": "previous-document-history-state",
+        "source_sha256": "a9e48795e910b657cdbddb96b0f2fd38996be4587ff243f07ec7daf942145674",
+        "history_after_undo": 1185,
+        "input_files_unchanged": true,
+        "negative_blend": "subtract",
+        "single_undo": true,
+        "base_sha256": "b9bef378cf8f87d38a137598de8437b59a4fc7eca6bd3e21b0f7d46c052adf32",
+        "group_blend": "normal",
+        "layers_before": 1,
+        "native_extremes": true,
+        "layers_after_undo": 1,
+        "states_after_apply": 8,
+        "states_before": 7,
+        "positive_blend": "linear-dodge",
+        "version": "26.9.0",
+        "ids": {
+          "docID": 1178,
+          "groupID": 2,
+          "baseID": 4,
+          "positiveID": 5,
+          "negativeID": 6
+        },
+        "history_before": 1185
+      }
+    },
+    {
+      "artifact": "frequency-ps8-portrait-v1",
+      "protocol": "photoshop-frequency-native-residuals-v1",
+      "shape": [
+        1000,
+        1600,
+        3
+      ],
+      "dtype": "uint8",
+      "reconstruction_states": [
+        {
+          "state": "reconstructed",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-0",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-65",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "undo",
+          "max_error": 0,
+          "changed_pixels": 0
+        }
+      ],
+      "detail_visibility_checks": [
+        {
+          "state": "without-positive",
+          "changed_pixels": 70609
+        },
+        {
+          "state": "without-negative",
+          "changed_pixels": 38182
+        }
+      ],
+      "host": {
+        "group_blend": "normal",
+        "version": "26.9.0",
+        "states_after_apply": 3,
+        "ids": {
+          "docID": 1124,
+          "groupID": 2,
+          "baseID": 4,
+          "positiveID": 5,
+          "negativeID": 6
+        },
+        "history_after_undo": 1125,
+        "negative_blend": "subtract",
+        "positive_blend": "linear-dodge",
+        "states_before": 2,
+        "single_undo": true,
+        "layers_after_undo": 1,
+        "undo_method": "previous-document-history-state",
+        "history_before": 1125,
+        "layers_before": 1
+      }
+    },
+    {
+      "artifact": "frequency-ps16-portrait-v1",
+      "protocol": "photoshop-frequency-native-residuals-v1",
+      "shape": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint16",
+      "reconstruction_states": [
+        {
+          "state": "reconstructed",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-0",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "opacity-65",
+          "max_error": 0,
+          "changed_pixels": 0
+        },
+        {
+          "state": "undo",
+          "max_error": 0,
+          "changed_pixels": 0
+        }
+      ],
+      "detail_visibility_checks": [
+        {
+          "state": "without-positive",
+          "changed_pixels": 1303071
+        },
+        {
+          "state": "without-negative",
+          "changed_pixels": 746991
+        }
+      ],
+      "host": {
+        "undo_method": "previous-document-history-state",
+        "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+        "history_after_undo": 1238,
+        "input_files_unchanged": true,
+        "negative_blend": "subtract",
+        "single_undo": true,
+        "base_sha256": "28ceff7f6358879ee4d60143b18c54d2366bff61211abe94be828c33632b3a4e",
+        "group_blend": "normal",
+        "layers_before": 1,
+        "native_extremes": false,
+        "layers_after_undo": 1,
+        "states_after_apply": 3,
+        "states_before": 2,
+        "positive_blend": "linear-dodge",
+        "version": "26.9.0",
+        "ids": {
+          "docID": 1237,
+          "groupID": 2,
+          "baseID": 4,
+          "positiveID": 5,
+          "negativeID": 6
+        },
+        "history_before": 1238
+      }
+    }
+  ],
+  "browser": [
+    {
+      "report": "frequency-controls-v1",
+      "images_loaded": 30,
+      "local_links": 2,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "frequency-portrait8-v1",
+      "images_loaded": 3,
+      "local_links": 5,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "frequency-portrait16-v1",
+      "images_loaded": 3,
+      "local_links": 5,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "frequency-second-level02-v1",
+      "images_loaded": 3,
+      "local_links": 5,
+      "javascript_errors": [],
+      "external_requests": []
+    }
+  ],
+  "evidence_sha256": {
+    "frequency-reference-v1/report.json": "cf005ac5b81c69cf2cff9831129ce616041486422ec84de72ddd2c7f7d3a79f3",
+    "frequency-controls-v1/report.json": "85f10fb81d004469b6137345e6b38e9e14b3019b37fa70558caaeb9d1b88fbc4",
+    "frequency-controls-v1/plan.json": "9c0dbdf5558de254f57e55527b34eee4b87696435df218937569d7e4e5417156",
+    "frequency-portrait8-v1/report.json": "837f712e99d959b755476bded27e923c28f4885632e31e0a20bb827cc6c4f3a1",
+    "frequency-portrait16-v1/report.json": "b997430e6ff704e286fd7d6987bc3a391e1bec9678bd82c2c95de47596f67c90",
+    "frequency-second-level02-v1/report.json": "2781d5c78fe113778d2a0cbe766394a7d0afca25b2eafc426a974abcd2bdb109",
+    "frequency-ps8-ramp-v6/verification.json": "8482a7af595e5ed87d78eee910d94e70258108dc89c5bf3ddb261b20f9982cdb",
+    "frequency-ps16-ramp-v1/verification.json": "b402c1cef87bba3ec1460a4901ca43e4f4027bd7b33c7f945e4ab89e9768c972",
+    "frequency-ps16-extremes-v1/verification.json": "d0e18b04f42e31473b4fdb56519f52f5ddbebce1ed352bff7e1487a878039204",
+    "frequency-ps8-portrait-v1/verification.json": "9f4f326c7ec7086982b7c7d5a4c2bed28071ac46a0a27b167048e3e58c8a56c3",
+    "frequency-ps16-portrait-v1/verification.json": "60bdf403e4d8ff216ebfeefc709e9d5acb716d62dc3347d4e4f33386f0fe62bc",
+    "frequency-browser-v1/verification.json": "a4b6c5ba8c4545c5f225e1ab73e1ca07cd0f032a24485d81d4973f60e6614342",
+    "frequency-document-saved.json": "0b6b45e0f07bd5686575caa04db631a8cc4e3423cddad6859978a33f57f33780",
+    "frequency-document-protection.json": "9d30a5476b232a136b6b36e3162570757602a5bb46df4087cb5d0d8fa783cc70",
+    "frequency-review-baseline-v1/manifest.json": "575ad4dcd76cc2a3a1ac43f91721e9dbe9903d0dfb64667af9d92442a4e81ec2"
+  },
+  "new_document": {
+    "saved_psd": {
+      "version": "26.9.0",
+      "saved_psd_reopened": true,
+      "group_count": 1,
+      "detail_layer_count": 2,
+      "base_layer_count": 1,
+      "saved_composite_max_error": 0,
+      "psd_sha256": "1bb01eb15b1173c7529aec828280bdfa307a86cbc739b3ea200925f0eb707107"
+    },
+    "already_open_source": {
+      "source_layers_unchanged": true,
+      "version": "26.9.0",
+      "no_psd_created": true,
+      "source_history_unchanged": true,
+      "existing_document_rejected": true
+    }
+  },
+  "review_default_change": {
+    "from": 0.5,
+    "to": 0.2,
+    "baseline": {
+      "file": "scripts\\review_frequency.py",
+      "sha256": "8ab0bb602094d6b6b68d331c9130337d7f95a46606b01884f8b9579c1b0f3719",
+      "change": "CLI default 0.5 to 0.2 selected from six analytic controls; not independent quality validation"
+    },
+    "basis": "Selected on the same six controls; not an independent test."
+  },
+  "training_performed": false,
+  "new_photos_downloaded": false,
+  "independent_portraits": 2,
+  "professional_quality_verified": false,
+  "panel_enabled": false,
+  "limitations": [
+    "Level 0.2 passed only six analytic controls; not a Beauty benchmark.",
+    "Levels 0.5/0.9 failed the predeclared component gate.",
+    "Exact initial reconstruction does not validate pore/color separation.",
+    "Photoshop 26.9 tested, 22.x not available.",
+    "Undo verified through the preceding document history state, not keyboard shortcut."
+  ]
+}

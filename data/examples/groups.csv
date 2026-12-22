@@ -1,0 +1,5 @@
+file_name,subject_id,session_id,split
+portrait_001.png,person_001,shoot_001,train
+portrait_002.png,person_001,shoot_001,train
+portrait_003.png,person_002,shoot_002,validation
+portrait_004.png,person_003,shoot_003,test

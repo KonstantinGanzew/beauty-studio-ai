@@ -1,0 +1,34 @@
+Beauty Studio AI: partial eye-vessel research pilot, source review 2026-12-22.
+
+Rnbc — Brown human eye, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Brown_human_eye.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+ROTFLOLEB — Human eye with blood vessels, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Dzenanz — Eye closeup, public domain dedication by the author (PD-self).
+https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg
+
+Ard0 / Ardo191 — Eye close, public domain dedication by the author (PD-self).
+https://commons.wikimedia.org/wiki/File:Eye_close.jpg
+
+Qirille — Human eye close up, CC BY-SA 4.0. Reserved source, not used by the model.
+https://commons.wikimedia.org/wiki/File:Human_eye_close_up.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Local adaptations: apply EXIF orientation; convert embedded ICC to sRGB or assume
+sRGB when absent; strip metadata; crop at native pixel scale; draw partial,
+non-expert annotation strokes/polygons; produce prediction visualizations.
+No diagnostic labels, face recognition, or professional before/after retouch pairs.
+
+Photo-derived crops and annotations retain the attribution and ShareAlike terms
+of their linked source where applicable. Coordinates derived from the two
+public-domain photographs are dedicated to the public domain. The software
+license does not replace these photograph/annotation terms. These source credits
+do not establish production redistribution clearance for trained model weights.
+
+The source archive includes provenance and annotation coordinates, not photographs
+or trained weights. Pinned original and working image hashes, acquisition URLs,
+authors and split assignments are in data/examples/eye-vessel-sources-v1.json.

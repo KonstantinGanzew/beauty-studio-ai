@@ -1,0 +1,77 @@
+{
+  "protocol": "retouchformer-local-controlled-v1:",
+  "created_on": "2026-12-22",
+  "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+  "manifest": "data/local/portrait-skin-tone-mixture-v2/manifest.json",
+  "manifest_sha256": "d214a2d8ce21d4b0d287dd9c8f6ab74168e75f518a6654657e25863c2bbf438d",
+  "selection": "First four validation identity rows by SHA256(protocol + subject_id), before candidate inference.",
+  "samples": [
+    {
+      "id": "285531ca-5330-4ab9-bd9a-4612e5eb6cc7-0",
+      "subject_id": "f3b2ce558e48a3b32b797a346c4f00de",
+      "image": "285531ca-5330-4ab9-bd9a-4612e5eb6cc7/target.png",
+      "editable": "285531ca-5330-4ab9-bd9a-4612e5eb6cc7/editable.png",
+      "protected": "285531ca-5330-4ab9-bd9a-4612e5eb6cc7/protected.png",
+      "sha256": {
+        "target": "0293eca46ddf881a0b0304084eb62f5b6a7dcd2a08c2d66b244874f3066fbe20",
+        "editable_mask": "2b04200d32ce46c9e5de54d1efdc82fe7d7f9ff51314d78c77ef568f8d5cf079",
+        "protected_mask": "484c8133bcc9a7e1c0d794f2c2f67f192475d12085cbade9b721c6114cded691"
+      }
+    },
+    {
+      "id": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0",
+      "subject_id": "cbce75ffe58ccc2f8d41525c72f69bbe",
+      "image": "ea647d5e-784b-4a7f-8115-6a20bef4ec68/target.png",
+      "editable": "ea647d5e-784b-4a7f-8115-6a20bef4ec68/editable.png",
+      "protected": "ea647d5e-784b-4a7f-8115-6a20bef4ec68/protected.png",
+      "sha256": {
+        "target": "e0da3faff6ad4b8a28f608d641a66003e1339607a21f58e7670aaf98253ee89e",
+        "editable_mask": "7fae03f213abfd8beb0c33234921965bf8feb085105792fb329cff82e9333fcb",
+        "protected_mask": "20ee120f90225a13deea428bc2f1f5ae355f043afe39baae6e112a41d248dd1b"
+      }
+    },
+    {
+      "id": "d682d707-4ad1-4d73-b10e-18bde7b4671a-0",
+      "subject_id": "c576cc3206eb701277290f38099296df",
+      "image": "d682d707-4ad1-4d73-b10e-18bde7b4671a/target.png",
+      "editable": "d682d707-4ad1-4d73-b10e-18bde7b4671a/editable.png",
+      "protected": "d682d707-4ad1-4d73-b10e-18bde7b4671a/protected.png",
+      "sha256": {
+        "target": "8c04727d420e29bfa5f670a2a235f104fad92818032b1e0808b680505c9e7111",
+        "editable_mask": "a52af9b47965907418ace4df9a7e18670f0668ef0277dd987b7c7d21f7f9a941",
+        "protected_mask": "001f8878a7e3dc33aaa1a9b172b2d6929b3fe9c4d5176ab3fccf68ec2bc80e9c"
+      }
+    },
+    {
+      "id": "e5653247-e5f3-4022-87e9-c1627e1bcb0b-0",
+      "subject_id": "60078937ebeae924fa25da0aff02dd7e",
+      "image": "e5653247-e5f3-4022-87e9-c1627e1bcb0b/target.png",
+      "editable": "e5653247-e5f3-4022-87e9-c1627e1bcb0b/editable.png",
+      "protected": "e5653247-e5f3-4022-87e9-c1627e1bcb0b/protected.png",
+      "sha256": {
+        "target": "6b82f4b0cc3e0e3b605623df1edc43359e1580e8325b19f4151b8896643e8ca3",
+        "editable_mask": "96c3f70c261c118ca3f4095a76b0cd99c951eff58a6ad5a092d7937b3737641d",
+        "protected_mask": "15c198ec1e616737dbf0f18745bad1808c83d6639e581b39537473c2cf29ebb8"
+      }
+    }
+  ],
+  "variants": [
+    "identity",
+    "red_spots",
+    "bright_core"
+  ],
+  "seed": 42,
+  "spots": 6,
+  "padding": "Reflect to 512, crop output back; no additional resizing.",
+  "application": "Full strength inside published editable skin only; protected/outside copied exactly.",
+  "component_gate": {
+    "mean_introduced_region_mae_reduction_min": 0.1,
+    "mean_identity_skin_change_max_rgb8": 0.5,
+    "worst_identity_skin_change_max_rgb8": 1.0,
+    "outside_and_protected_max_error": 0
+  },
+  "test_inference_allowed": false,
+  "training_allowed": false,
+  "production_enabled": false,
+  "limitation": "Synthetic spots on four previously resized real validation portraits; not professional reference retouch or native high-resolution quality."
+}

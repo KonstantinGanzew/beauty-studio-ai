@@ -1,0 +1,120 @@
+{
+  "protocol": "scin-partial-skin-candidate-v1",
+  "created_on": "2026-12-22",
+  "source_workspace": "data/local/scin-acne-annotation-v1/workspace.json",
+  "source_workspace_sha256": "432fe4dd2afbc35d2ec4de3e85a924d86adffa15184ee4313a1dee3dc4be3199",
+  "license_file": "licenses/SCIN.txt",
+  "license_sha256": "e29f7f0a84f0ad50e4920fa195e852bcd14c9e8b9e6c899ce9e3276be0b75da4",
+  "dataset": {
+    "id": "scin-acne-annotation-v1",
+    "source": "https://github.com/google-research-datasets/scin",
+    "license": "SCIN Data Use License",
+    "license_file": "SCIN.txt",
+    "rights_note": "Google SCIN; attribution and prohibition of re-identification/re-linking. Originals retained; annotation PNGs upright RGB8, ICC converted if present, otherwise assumed sRGB. No source pixel masks exist.",
+    "use_scope": "research-only",
+    "grouping_unit": "case",
+    "grouping_reviewed": true,
+    "subject_groups_reviewed": false,
+    "grouping_note": "One image per source case. Cases are NOT known unique persons; no identity matching or re-linking is attempted."
+  },
+  "samples": [
+    {
+      "id": "scin-0000",
+      "case_id": "339612674991011131",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0000.png",
+      "image_sha256": "f28bdf68e7d668afab5b0387630f708a2170b8204f1c80d31a294b3a17e3f918",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0001",
+      "case_id": "3043670062961372946",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0001.png",
+      "image_sha256": "2ccfc518cb6cd8e0436f8104b0667b84859beca11dfcd8cfe25bf97089fc47fa",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0002",
+      "case_id": "-141393122114413977",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0002.png",
+      "image_sha256": "2546728488ba064a674252f3fa20a3fc0bc191f2d2eaec838acaaf7bb131b887",
+      "width": 498,
+      "height": 881
+    },
+    {
+      "id": "scin-0003",
+      "case_id": "6857595741723301953",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0003.png",
+      "image_sha256": "69e5bd2ffe49ea8a3777663ab24865bb9826ae15c8698b6a3321e21db264f185",
+      "width": 680,
+      "height": 688
+    },
+    {
+      "id": "scin-0004",
+      "case_id": "8496458793428452573",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0004.png",
+      "image_sha256": "cf126865ee9472f0ccfc8d9212a04d7ff0f8b677091c507f40d55a09d28db4eb",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0005",
+      "case_id": "-1698000878108568001",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0005.png",
+      "image_sha256": "7e553d977cd4eb8a6df5898f0d2e7618aa5d1258d9ffd3d6cfa9113a7cec6b96",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0008",
+      "case_id": "-5482041191223063337",
+      "split": "validation",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0008.png",
+      "image_sha256": "d21fe6ebc61899e7fc2ee9ba6b77d4015339a7874642bfdc6b02ae8513a2423c",
+      "width": 1080,
+      "height": 810
+    },
+    {
+      "id": "scin-0018",
+      "case_id": "-209875406325111802",
+      "split": "validation",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0018.png",
+      "image_sha256": "a07bfd815d12a47b730f5ef184e9ec2cfe1d77c79a8721fd1c3a6717d51b05fa",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0022",
+      "case_id": "-3709809055383318696",
+      "split": "validation",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0022.png",
+      "image_sha256": "6379032d11266b6d627d4482bf4acb29b41f3a03e11d0f33a42b5caf3229e162",
+      "width": 776,
+      "height": 810
+    }
+  ],
+  "selection": "First six train cases and all three validation cases under the existing deterministic case-only split, before model output inspection.",
+  "reserved_test_cases_not_loaded": [
+    "scin-0011",
+    "scin-0015",
+    "scin-0016",
+    "scin-0021"
+  ],
+  "annotation_policy": {
+    "candidate": 1,
+    "retain": 0,
+    "unknown": 255,
+    "expert_verified": false,
+    "initial_status": "assistant-draft",
+    "meaning": "Non-expert cosmetic action proposals, not diagnoses or complete lesion boundaries. Unknown pixels must be ignored by the training loss."
+  },
+  "grouping_limitation": "SCIN cases are not verified unique people. No identity matching or relinking is attempted. This pilot cannot establish subject-independent performance.",
+  "production_enabled": false
+}

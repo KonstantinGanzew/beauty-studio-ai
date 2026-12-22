@@ -1,0 +1,41 @@
+{
+  "protocol": "native-masked-repair-training-v1",
+  "architecture": "native-masked-repair-unet24-v1",
+  "data_manifest_sha256": "47e814709bdc0d048d997291ce4e0efdc65347b6819a3ed503124c38b74f5ebc",
+  "data_plan_sha256": "0f8b3bf2f03983f11803276b9fb88a22b6935977d84a7f73037ea006b12b40ae",
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "batch": 16,
+  "crop": 128,
+  "lr": 0.0002,
+  "weight_decay": 0.0001,
+  "gradient_weight": 0.2,
+  "gradient_clip": 1.0,
+  "seed": 20261222,
+  "device": "cuda",
+  "precision": "float32",
+  "threads": 2,
+  "selection": "Lowest mean per-case missing-pixel MAE on the 192 fixed development masks, including step zero. No test access.",
+  "baseline": "Pinned production LaMa at native 512, same visible pixels and binary holes. Evaluate RGB MAE and interior gradient error/energy.",
+  "comparison_gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "professional_targets": false,
+  "production_enabled": false,
+  "code_sha256": {
+    "training/local_repair.py": "024833fdae284712d7c2646171d347f9a656368aaafda05719e333309509e593",
+    "training/repair_data.py": "1ed5d420dae352af4f1904c3c0b9ef5cd381ac27fab0d93f41ed77c76658cc93",
+    "training/train_local_repair.py": "5530728cfad8efc3908900981b655160f3cfde7b9bb3dfc9ae9d7acbe0d111b4"
+  },
+  "limitations": [
+    "Randomly hidden original pixels are self-supervised reconstruction, not blemish removal ground truth.",
+    "Existing blemishes remain part of the original target; source skin labels are not expert clean-skin labels.",
+    "Development subjects were used by prior project experiments; no claim of an independent final quality test.",
+    "Native source JPEG may already lack pore detail; gradient statistics do not prove natural texture or identity preservation.",
+    "Known hole masks are given; automatic defect recognition is not solved."
+  ]
+}

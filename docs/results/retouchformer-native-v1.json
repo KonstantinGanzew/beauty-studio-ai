@@ -1,0 +1,524 @@
+{
+  "protocol": "retouchformer-native-summary-v1",
+  "version": "0.28.0",
+  "plan_sha256": "f94e5ca1f21e89bba7a53cb448ff1496d4e2f6100dbe34338596b6f48240ddae",
+  "full_image_runs": [
+    {
+      "id": "first-rgb8",
+      "report_sha256": "06028242c8bdc25b2f2eb1a173d1f5e37b9a30562e1d68d0a0e6b291d7b3669b",
+      "protocol": "retouchformer-native-image-v1",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_unchanged": true,
+      "shape": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint8",
+      "profile_preserved": true,
+      "mask_origin": {
+        "kind": "MediaPipe selfie multiclass",
+        "region": "both",
+        "threshold": 0.6
+      },
+      "face_protection": {
+        "detected": 1,
+        "accepted": 1,
+        "search_limited": false,
+        "at_capacity": false
+      },
+      "inference": {
+        "tile_size": 512,
+        "stride": 384,
+        "grid_origin": [
+          -64,
+          -64
+        ],
+        "native_scale": true,
+        "strength": 1.0,
+        "support_pixels": 1344192,
+        "tiles": 36,
+        "raw_tile_channel_samples_outside_01": 255999,
+        "overlap_pixels": 749530,
+        "overlap_mean_weighted_std_rgb8": 0.07342973036104379,
+        "overlap_max_weighted_std_rgb8": 2.82247257232666,
+        "outside_mask_preserved_exact": true,
+        "support_bounds_xyxy": [
+          2455,
+          430,
+          4611,
+          3909
+        ],
+        "accumulator_pixels": 7500724,
+        "device": "cuda",
+        "fallback": null,
+        "model_sha256": "b377844b8109cbc936274e34e07db38624d8d84cbb7e6becfdbcea98f4c27805"
+      },
+      "outside_mask_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 244184,
+      "mean_support_rgb8_change": 0.15429343427129458,
+      "max_support_rgb8_change": 15.0,
+      "saved_effect_mask_reconstruction_exact": true,
+      "crops": [
+        {
+          "filename": "native-crop-1.png",
+          "origin_xy": [
+            2300,
+            800
+          ],
+          "size": 512,
+          "resized": false
+        },
+        {
+          "filename": "native-crop-2.png",
+          "origin_xy": [
+            2700,
+            3000
+          ],
+          "size": 512,
+          "resized": false
+        }
+      ],
+      "network_attempts": [],
+      "files_sha256": {
+        "result.png": "eeef7b5e7c6431f46582c8d73b443e71e378d943884094c6b8d554bc5f4c3085",
+        "effect.png": "eeef7b5e7c6431f46582c8d73b443e71e378d943884094c6b8d554bc5f4c3085",
+        "mask.png": "c8f6a48f2c8e908bf3361c97a33565973b05e58a3e54e63ec489dfbb9abdc2e1",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "source-view.png": "959c3e96f6647706f7d7be9fc90fc4d46e618f05f5113f73519c067806f077ec",
+        "result-view.png": "c99affc66a08c6bbb15851954cf16406c9bd07e54c04ba4c6ad5142bb1544906",
+        "difference-x8-view.png": "af94268ed98099e9df7f42e8a0cbfcf9a11d9043efa293e59afedbb3068fd096",
+        "native-crop-1.png": "a82b8ee3bf4e6959868f466ed50f417462213f0594d413298424919151f37fd0",
+        "native-crop-2.png": "f1f4248b0be9341ef9ef1f62d380ff761baadc8a8857b766adcf1429dc3e0b1c"
+      },
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "compute_seconds": 25.16652289999911,
+      "seconds": 47.062576200005424,
+      "source_hashes": {
+        "scripts/review_retouchformer_native.py": "22e903402e9796c26c7f3afa58456c3dd35ce3b4cdafbe888cfd994718980c40",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339",
+        "beautystudio/retouch_tiling.py": "05c8ebb568434540d1b0b09d066306bae1fee55224ff3962e8a9aedfb5916bfe"
+      },
+      "training_performed": false,
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "limitation": "Full-resolution engineering review of a face-trained model; original unretouched pixels are not professional targets. Body quality is unverified."
+    },
+    {
+      "id": "first-rgb16",
+      "report_sha256": "9b591ac5b0bd4e4f7f4c8c577f99a8df11ae52e7bfe3b53dc8ba401e1840c59e",
+      "protocol": "retouchformer-native-image-v1",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "source_unchanged": true,
+      "shape": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint16",
+      "profile_preserved": true,
+      "mask_origin": {
+        "kind": "MediaPipe selfie multiclass",
+        "region": "both",
+        "threshold": 0.6
+      },
+      "face_protection": {
+        "detected": 1,
+        "accepted": 1,
+        "search_limited": false,
+        "at_capacity": false
+      },
+      "inference": {
+        "tile_size": 512,
+        "stride": 384,
+        "grid_origin": [
+          -64,
+          -64
+        ],
+        "native_scale": true,
+        "strength": 1.0,
+        "support_pixels": 1344192,
+        "tiles": 36,
+        "raw_tile_channel_samples_outside_01": 184166,
+        "overlap_pixels": 749530,
+        "overlap_mean_weighted_std_rgb8": 0.07377284085099056,
+        "overlap_max_weighted_std_rgb8": 2.6381583213806152,
+        "outside_mask_preserved_exact": true,
+        "support_bounds_xyxy": [
+          2455,
+          430,
+          4611,
+          3909
+        ],
+        "accumulator_pixels": 7500724,
+        "device": "cuda",
+        "fallback": null,
+        "model_sha256": "b377844b8109cbc936274e34e07db38624d8d84cbb7e6becfdbcea98f4c27805"
+      },
+      "outside_mask_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 1344175,
+      "mean_support_rgb8_change": 0.2516820851452695,
+      "max_support_rgb8_change": 16.408560311284045,
+      "saved_effect_mask_reconstruction_exact": true,
+      "crops": [
+        {
+          "filename": "native-crop-1.png",
+          "origin_xy": [
+            2300,
+            800
+          ],
+          "size": 512,
+          "resized": false
+        },
+        {
+          "filename": "native-crop-2.png",
+          "origin_xy": [
+            2700,
+            3000
+          ],
+          "size": 512,
+          "resized": false
+        }
+      ],
+      "network_attempts": [],
+      "files_sha256": {
+        "result.png": "247382f008fe88af003c265e610efa8e9169a9a8f6cf0dc422fc9726ebfb1ab3",
+        "effect.png": "247382f008fe88af003c265e610efa8e9169a9a8f6cf0dc422fc9726ebfb1ab3",
+        "mask.png": "c8f6a48f2c8e908bf3361c97a33565973b05e58a3e54e63ec489dfbb9abdc2e1",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "source-view.png": "71f4e84afa52467ce70b4f29dcdbe9a8c6d67c2fe48d9310a929c65491b63f2c",
+        "result-view.png": "fb839da3fc7a937bd9976f3ae16941f382479bcccf2f8259cb7c06a8327f67ae",
+        "difference-x8-view.png": "483d2ca7153d9c8a8ed416dd9be07d7a0757bd72dc81f58f360cc3b6670866f2",
+        "native-crop-1.png": "ad800c1728a2362f59d97a5fcca5f049bc2fedb50d21efa9980cb3e10a643a22",
+        "native-crop-2.png": "a995d7238cab78f4ea3d57cd784f9377891d07944244437199caf1f8ed0779cb"
+      },
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "compute_seconds": 25.281855799999903,
+      "seconds": 65.70882410000195,
+      "source_hashes": {
+        "scripts/review_retouchformer_native.py": "22e903402e9796c26c7f3afa58456c3dd35ce3b4cdafbe888cfd994718980c40",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339",
+        "beautystudio/retouch_tiling.py": "05c8ebb568434540d1b0b09d066306bae1fee55224ff3962e8a9aedfb5916bfe"
+      },
+      "training_performed": false,
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "limitation": "Full-resolution engineering review of a face-trained model; original unretouched pixels are not professional targets. Body quality is unverified."
+    },
+    {
+      "id": "second-rgb8",
+      "report_sha256": "8a9d42688a94f61e818f42038369417e045935221555265274a40cf2629212ad",
+      "protocol": "retouchformer-native-image-v1",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "source_unchanged": true,
+      "shape": [
+        4021,
+        6434,
+        3
+      ],
+      "dtype": "uint8",
+      "profile_preserved": true,
+      "mask_origin": {
+        "kind": "MediaPipe selfie multiclass",
+        "region": "both",
+        "threshold": 0.6
+      },
+      "face_protection": {
+        "detected": 1,
+        "accepted": 1,
+        "search_limited": false,
+        "at_capacity": false
+      },
+      "inference": {
+        "tile_size": 512,
+        "stride": 384,
+        "grid_origin": [
+          -64,
+          -64
+        ],
+        "native_scale": true,
+        "strength": 1.0,
+        "support_pixels": 1521697,
+        "tiles": 31,
+        "raw_tile_channel_samples_outside_01": 8784,
+        "overlap_pixels": 850151,
+        "overlap_mean_weighted_std_rgb8": 0.08051281057320038,
+        "overlap_max_weighted_std_rgb8": 5.401867389678955,
+        "outside_mask_preserved_exact": true,
+        "support_bounds_xyxy": [
+          2216,
+          141,
+          4104,
+          3607
+        ],
+        "accumulator_pixels": 6543808,
+        "device": "cuda",
+        "fallback": null,
+        "model_sha256": "b377844b8109cbc936274e34e07db38624d8d84cbb7e6becfdbcea98f4c27805"
+      },
+      "outside_mask_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 260264,
+      "mean_support_rgb8_change": 0.15325477630128292,
+      "max_support_rgb8_change": 40.0,
+      "saved_effect_mask_reconstruction_exact": true,
+      "crops": [
+        {
+          "filename": "native-crop-1.png",
+          "origin_xy": [
+            2300,
+            800
+          ],
+          "size": 512,
+          "resized": false
+        },
+        {
+          "filename": "native-crop-2.png",
+          "origin_xy": [
+            3500,
+            3000
+          ],
+          "size": 512,
+          "resized": false
+        }
+      ],
+      "network_attempts": [],
+      "files_sha256": {
+        "result.png": "4b9472211fc2f32d93782b150e6edcfa3a8847abd7d0abade01acf5f1c117768",
+        "effect.png": "4b9472211fc2f32d93782b150e6edcfa3a8847abd7d0abade01acf5f1c117768",
+        "mask.png": "7b5f58a1ae73e26bcf9133c4ae7e145ce3b76ec8fc36c991aaa01e975b2796f1",
+        "protected.png": "19a515666d10e2b88f17b6c382b597a71f602815a261b7115516294cfe3283ad",
+        "source-view.png": "06fda6f30b540100584a175e04bfa5f64959667fce00b042097a76618be1429b",
+        "result-view.png": "92156ae977636c743f5ee3628355bc1bb2921b51ffe29eabffa9da9eedd85dbf",
+        "difference-x8-view.png": "e702ab6c80da91cdefb9ef8d8331848c3d9b96760c6c809afc7de89b7ee32178",
+        "native-crop-1.png": "c497d1cfa7141e00d1c68195e18a21aba2a42cf077665cd1349d26fc4eeadf54",
+        "native-crop-2.png": "de81aaef305ae7e01070138186b621ef292f43594897ff6c19cba34f46a6c014"
+      },
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "compute_seconds": 22.033904900003108,
+      "seconds": 44.347459799995704,
+      "source_hashes": {
+        "scripts/review_retouchformer_native.py": "22e903402e9796c26c7f3afa58456c3dd35ce3b4cdafbe888cfd994718980c40",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339",
+        "beautystudio/retouch_tiling.py": "05c8ebb568434540d1b0b09d066306bae1fee55224ff3962e8a9aedfb5916bfe"
+      },
+      "training_performed": false,
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "limitation": "Full-resolution engineering review of a face-trained model; original unretouched pixels are not professional targets. Body quality is unverified."
+    }
+  ],
+  "fallback_report_sha256": "dbb9425c8b5d8a7580cc11d282137b85ea86e0e5dfec8c4917ac6ad9e3354766",
+  "fallback": {
+    "protocol": "retouchformer-native-fallback-v1",
+    "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+    "crop_xy": [
+      2300,
+      800
+    ],
+    "shape": [
+      512,
+      512,
+      3
+    ],
+    "dtype": "uint16",
+    "source_unchanged": true,
+    "forced_cuda_failures": 1,
+    "real_cpu_calls": 2,
+    "final_device": "cpu",
+    "fallback": "CUDA execution failed: RuntimeError; using CPU.",
+    "normalized_max_difference": 0.0,
+    "normalized_mean_difference": 0.0,
+    "rgb16_max_difference": 0,
+    "rgb16_changed_channels": 0,
+    "bitwise_repeat_passed": true,
+    "output_has_non_rgb8_steps": true,
+    "fallback_seconds": 38.29769749999832,
+    "cpu_seconds": 36.920191299999715,
+    "network_attempts": [],
+    "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+    "files_sha256": {
+      "input-crop.png": "2c41cefef2cae4fa35c6a30085765291afb6ddeb8297a0aa3a967d2ca7fe3f23",
+      "cpu-result.png": "9b537663452863a349bfe6a100e6cccbd8ea4d6ae934b0c453987b4a9dbc2085",
+      "cpu-normalized.npy": "f24f834fa9cea947764d0486f6c637fa2dd9c0582c2c9856a3aecec22125cd42",
+      "fallback-normalized.npy": "f24f834fa9cea947764d0486f6c637fa2dd9c0582c2c9856a3aecec22125cd42"
+    },
+    "source_hashes": {
+      "scripts/verify_retouchformer_native_fallback.py": "674e37645cd393e67318bbbb97cffb1c08b901dd0beb65414d69dfec0c9bc4c5",
+      "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+      "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339"
+    },
+    "limitation": "Injected forward exception, not an actual GPU out-of-memory event; same loaded parameters used for two real CPU calls. RGB16 fixture has synthetic low bits."
+  },
+  "earlier_fallback_failure_sha256": "70e39ef6c829d2d5d75aeb89917397960748a50cf6059b5c0f9ba87ab7bc1f8d",
+  "earlier_fallback_failure": {
+    "protocol": "retouchformer-native-fallback-failure-v1",
+    "exit_code": 1,
+    "fallback_complete_printed": true,
+    "fallback_seconds": 86.51288780000323,
+    "failed_assertion": "wrapper.cpu_calls == 2 and np.array_equal(fallback, cpu)",
+    "exception": "ValueError: Fallback and subsequent CPU inference differ.",
+    "arrays_saved": false,
+    "difference_magnitude_recorded": false,
+    "cause_established": false,
+    "response": "Retained failed outcome; added saving of both arrays and quantitative differences before the gate, then repeated the unchanged network/adapter on the same input in a new directory. No tolerance was relaxed."
+  },
+  "photoshop_runs": [
+    {
+      "report_sha256": "0801e9eb4998aae9d7c14e4e2f86e03826d6aa89393de0ddebc4df79b06dd186",
+      "protocol": "retouchformer-photoshop-document-v1",
+      "photoshop": "26.9.0",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "shape": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint8",
+      "layer_count": 2,
+      "editable_mask": true,
+      "single_history_entry": true,
+      "undo_method": "previous-document-history-state",
+      "outside_mask_max_error_against_ps_baseline": 0,
+      "result_max_error_against_python": 0,
+      "opacity_half_max_error": 0,
+      "opacity_zero_max_error": 0,
+      "undo_max_error": 0,
+      "source_unchanged": true,
+      "files_sha256": {
+        "baseline.png": "eb4c66d26ee88f31b6a84e1760e0816f9f128b2bfafac3be2e5d2601b3cab749",
+        "result.png": "25ff8a572d2d6ac938b282282464838048efa6402f9953d7242a1ef20245f016",
+        "undo.png": "11abda23a0a07570bf8ac25eab3685214f6cfeec2658a6210dd5b6c3e360bfc3",
+        "opacity-0.png": "8c0ff3740cfca1780c9ad764562bd005e34b5c727bd505b9543ccb9d92b9112a",
+        "opacity-half.png": "445fc050b2f924c1ba601233e009ce67de7fe5edd55297a1b8b16d962326aa13",
+        "host-report.json": "53f23df9dc64cade80c0f747673690070f62f1d1977f238ecb70b7bee42c8ede"
+      },
+      "psd": "editable-study.psd",
+      "psd_sha256": "2f0eee4338a13187e22da4b8fcf46194dcd25edaa75c2a8f0ec58dbde95cd0e7",
+      "limitation": "RGB16 PNG import/export uses Photoshop native 15+1-bit quantization. No professional quality or Photoshop 2021 compatibility claim."
+    },
+    {
+      "report_sha256": "3e501a15f9d8b598162fdaea0671be1d80ad3025015ab173e5929e3b58a384b2",
+      "protocol": "retouchformer-photoshop-document-v1",
+      "photoshop": "26.9.0",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "shape": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint16",
+      "layer_count": 2,
+      "editable_mask": true,
+      "single_history_entry": true,
+      "undo_method": "previous-document-history-state",
+      "outside_mask_max_error_against_ps_baseline": 0,
+      "result_max_error_against_python": 2,
+      "opacity_half_max_error": 1,
+      "opacity_zero_max_error": 0,
+      "undo_max_error": 0,
+      "source_unchanged": true,
+      "files_sha256": {
+        "baseline.png": "1b04bd9ec96a91033fb6a6f3faa3ef690fd13430eea7db998cbdfe763c5eef66",
+        "result.png": "9907043b3bf552ffaf374202585623a56f1b50301dd5fd2fb5820df704430d76",
+        "undo.png": "5232c3f50f1a9a281d0631b31002101708ac4f49ebeeb6040b62d0739c76fb99",
+        "opacity-0.png": "fd5e9b99cf980c26545774516e8cae1a22c2288e57edf46186572694a46b073a",
+        "opacity-half.png": "b5dea19af14616928de9233a541876683a451cbc95dfc9dec24f4475b195629b",
+        "host-report.json": "6414fc5d4f101ae827b67c57fb319afb87b42c65c5c09a9a973e4a7605a657ae"
+      },
+      "psd": "editable-study.psd",
+      "psd_sha256": "e95e82ce23c69c27039bfe05c742145923a03f27992c79f5efe56e92a696cb71",
+      "limitation": "RGB16 PNG import/export uses Photoshop native 15+1-bit quantization. No professional quality or Photoshop 2021 compatibility claim."
+    }
+  ],
+  "browser_report_sha256": "f2cdf3cfa7b54b23c9ffc0445126457602f8c786980888a060a6ce2bf00267c3",
+  "browser": [
+    {
+      "report": "retouchformer-full8-v1",
+      "images_loaded": 5,
+      "local_links": 6,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "retouchformer-full16-v1",
+      "images_loaded": 5,
+      "local_links": 6,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "retouchformer-second-full8-v1",
+      "images_loaded": 5,
+      "local_links": 6,
+      "javascript_errors": [],
+      "external_requests": []
+    }
+  ],
+  "open_input_guard_report_sha256": "ba0520171f436490a5af3939762c3cb8d7609b0629c047756aa016c6c307cd66",
+  "open_input_guard": {
+    "rejected": true,
+    "source_unchanged": true,
+    "document_count_unchanged": true,
+    "output_not_created": true,
+    "photoshop": "26.9.0"
+  },
+  "psd_reopen_report_sha256": "794258fba1e545adf9a9003cf3a33c283928a1d970126de048e0b588f28b0fd1",
+  "psd_reopen": {
+    "protocol": "retouchformer-psd-reopen-v1",
+    "host_report_sha256": "d3a78f5487534c9723123e5a297fce28781171aa58d44f96ecccdc60f726caab",
+    "runs": [
+      {
+        "dtype": "uint8",
+        "shape": [
+          3909,
+          6253,
+          3
+        ],
+        "max_error": 0,
+        "reopened_png_sha256": "8e3d6a0caa1b2d8fc93cc8b7ba0924b1183c0bb4a7cfb7d041d04a5534169697",
+        "psd_sha256": "2f0eee4338a13187e22da4b8fcf46194dcd25edaa75c2a8f0ec58dbde95cd0e7",
+        "layers": 2,
+        "has_mask": true,
+        "opacity": 100,
+        "normal": true,
+        "visible": true
+      },
+      {
+        "dtype": "uint16",
+        "shape": [
+          3909,
+          6253,
+          3
+        ],
+        "max_error": 0,
+        "reopened_png_sha256": "15a4a9f1629653b883574cba99503117fe3ddf78532c39ebf6cf52ac0c1b4596",
+        "psd_sha256": "e95e82ce23c69c27039bfe05c742145923a03f27992c79f5efe56e92a696cb71",
+        "layers": 2,
+        "has_mask": true,
+        "opacity": 100,
+        "normal": true,
+        "visible": true
+      }
+    ]
+  },
+  "training_performed": false,
+  "new_photographs_acquired": false,
+  "reserved_test_inferred": false,
+  "photoshop_2021_verified": false,
+  "professional_quality_verified": false,
+  "production_enabled": false,
+  "limitations": [
+    "Two existing photographs and one RGB16 derivative with synthetic low bits; not three independent portraits or a RAW evaluation.",
+    "Face-trained reference model applied to skin including hands; no professional clean targets, no real blemish-removal or pore-preservation quality score.",
+    "Weighted patch disagreement is descriptive; no validated visible-seam acceptance threshold.",
+    "RGB16 Photoshop PNG conversion is 15+1 bit and differs from Python uint16 values.",
+    "The first fallback repeat gate failed without saved arrays. The instrumented repeat passed exactly, but the original failure cause and magnitude remain unknown; cross-run determinism is not established.",
+    "Reference source redistribution permission remains unconfirmed; original code and weights excluded from the source ZIP."
+  ]
+}

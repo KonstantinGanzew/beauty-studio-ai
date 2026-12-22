@@ -1,0 +1,106 @@
+{
+  "protocol": "retouchformer-face-scale-v1",
+  "created_on": "2026-12-22",
+  "hypothesis": "Complete face context may improve controlled blemish correction relative to native 512-pixel fragments. Apply only the neural residual to original pixels to avoid replacing native texture with an upsampled face.",
+  "selection": "All original face crops, both spot types and both sizes. New seed fixed before any new-placement inference.",
+  "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+  "samples": [
+    {
+      "id": "first-rgb8",
+      "original": ".artifacts/photometric-highres/validation/source.png",
+      "original_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "directory": ".artifacts/retouchformer-face-scale-sources-v1/first-rgb8",
+      "origin_xy": [
+        2184,
+        414
+      ],
+      "side": 1376,
+      "face_bounds_xyxy": [
+        2411.55,
+        600.62,
+        3332.82,
+        1603.9
+      ],
+      "files_sha256": {
+        "source.png": "c5313815d862b63ef8c40c9c51fd54517e96e3f89858009766115db381841a55",
+        "mask.png": "6b3c5ede42e468738999c93068634894900cd1cfd48d949caf531c9586c689fc",
+        "protected.png": "3383d5cc02cdf9b07049404a4818e0eae1e341e43c82bae06ef03f2709f479a4"
+      },
+      "mask_provenance": ".artifacts/retouchformer-full8-v1",
+      "limitation": "Existing unretouched NASA engineering portrait; no expert clean target."
+    },
+    {
+      "id": "second-rgb8",
+      "original": ".artifacts/segmentation-fixtures/NHQ202009150002/source.png",
+      "original_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "directory": ".artifacts/retouchformer-face-scale-sources-v1/second-rgb8",
+      "origin_xy": [
+        2064,
+        222
+      ],
+      "side": 1408,
+      "face_bounds_xyxy": [
+        2320.87,
+        413.04,
+        3217.0,
+        1440.18
+      ],
+      "files_sha256": {
+        "source.png": "3c76780c59354c1d3cf9cc614f3668e5045c2daafa48662ae01db127ad2b079c",
+        "mask.png": "e440678c97225f4b31c84b72ac8a42a3e153882654df826fdad863427b6c4855",
+        "protected.png": "1cd2f0a18cb7620c5f3e9806900d750cf66db430ddf8d3e57dea7c8da544476f"
+      },
+      "mask_provenance": ".artifacts/retouchformer-second-full8-v1",
+      "limitation": "Existing unretouched NASA engineering portrait; no expert clean target."
+    }
+  ],
+  "methods": [
+    "native-tiles",
+    "face-context-residual"
+  ],
+  "controls": [
+    {
+      "variant": "identity",
+      "radius_scale": 1
+    },
+    {
+      "variant": "red_spots",
+      "radius_scale": 1
+    },
+    {
+      "variant": "bright_core",
+      "radius_scale": 1
+    },
+    {
+      "variant": "red_spots",
+      "radius_scale": 3
+    },
+    {
+      "variant": "bright_core",
+      "radius_scale": 3
+    }
+  ],
+  "seed": 142,
+  "spots": 6,
+  "native_radius_range": [
+    2.2,
+    3.8
+  ],
+  "component_gate": {
+    "mean_introduced_error_reduction_min": 0.1,
+    "each_correction_error_reduction_min": 0,
+    "mean_identity_change_max_rgb8": 0.5,
+    "worst_identity_change_max_rgb8": 1.0,
+    "mean_unchanged_skin_error_max_rgb8": 0.5,
+    "outside_and_protected_max_error": 0
+  },
+  "selection_gate": "Context must pass every component check and improve mean introduced-region error reduction over native tiles. Passing these artificial controls is not production or professional-quality approval.",
+  "training_allowed": false,
+  "reserved_test_inference_allowed": false,
+  "production_enabled": false,
+  "derived_from": {
+    "path": "data/examples/retouchformer-face-scale-plan-v1.json",
+    "sha256": "be65d49b942d77ba6084480ac20dd678a745b2c7e71bbb01a23100c70a5d244a"
+  },
+  "role": "New artificial placement seed on the same two photographs. Not independent subjects; identity controls are repeated, not new evidence."
+}

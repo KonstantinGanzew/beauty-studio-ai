@@ -1,0 +1,38 @@
+{
+  "protocol": "photoshop-rgb16-ramp-v1",
+  "uses_ai": false,
+  "sample_values": 65536,
+  "effect_delta_limit": 3000,
+  "observed_png_mapping": "floor(floor(png16 / 2) * 65535 / 32768 + 0.5)",
+  "import_export_mapping_error": 0,
+  "runs": [
+    {
+      "opacity_byte": 0,
+      "maximum_error": 0,
+      "signed_error_min": 0,
+      "signed_error_max": 0,
+      "outside_error": 0
+    },
+    {
+      "opacity_byte": 64,
+      "maximum_error": 2,
+      "signed_error_min": -2,
+      "signed_error_max": 2,
+      "outside_error": 0
+    },
+    {
+      "opacity_byte": 179,
+      "maximum_error": 3,
+      "signed_error_min": -3,
+      "signed_error_max": 2,
+      "outside_error": 0
+    },
+    {
+      "opacity_byte": 255,
+      "maximum_error": 3,
+      "signed_error_min": -3,
+      "signed_error_max": 2,
+      "outside_error": 0
+    }
+  ]
+}

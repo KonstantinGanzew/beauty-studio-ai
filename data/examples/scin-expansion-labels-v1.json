@@ -1,0 +1,20 @@
+{
+  "kind": "partial-skin-expansion-seed",
+  "expert_verified": false,
+  "status": "assistant-draft",
+  "source_manifest_sha256": "6044e7e756a76c022baf9c738a408f7f9332a267198d3312fdd492131e853ad6",
+  "policy": "Same sparse cosmetic-action semantics as v1. No medical diagnoses, no complete lesion boundaries. Ambiguous discoloration and redaction remain unknown. Marks chosen by viewing source images, before expanded-pilot neural predictions.",
+  "samples": [
+    {"id":"scin-0006-native","candidate_circles":[[330,177,6],[320,269,5]],"retain_rectangles":[[115,60,150,95],[150,290,210,330]],"retain_circles":[[23,81,5]],"note":"Preserve fine texture and a flat mark by cosmetic choice; black redaction unknown."},
+    {"id":"scin-0007-native","candidate_circles":[[148,208,8],[223,227,8]],"retain_rectangles":[[185,30,225,65],[110,320,160,360],[40,50,80,100]],"retain_circles":[],"note":"Sparse centers of selected darker red areas; surrounding discoloration has no full boundary. Preserve hair and texture."},
+    {"id":"scin-0009-native","candidate_circles":[[361,99,7]],"retain_rectangles":[[90,230,130,270],[160,35,200,70]],"retain_circles":[[260,315,5]],"note":"Only a compact reddish-center candidate; preserve texture and one flat mark by choice."},
+    {"id":"scin-0012-native","candidate_circles":[[262,81,8],[18,187,5]],"retain_rectangles":[[250,230,295,280],[110,280,150,320]],"retain_circles":[],"note":"Large red area marked at its center only. Fine pores and lighting highlights retained."},
+    {"id":"scin-0013-native","candidate_circles":[],"retain_rectangles":[[50,240,100,280],[295,200,335,240]],"retain_circles":[[274,338,3]],"note":"Colored lighting and tiny ambiguous bumps are not forced positive. Retained areas do not make a whole-image negative claim."},
+    {"id":"scin-0014-native","candidate_circles":[],"retain_rectangles":[[100,285,150,325],[50,330,100,365],[345,310,375,350]],"retain_circles":[],"note":"Most pixels are original redaction and remain unknown. Preserve visible neck folds/texture and garment; no positive candidate claim."},
+    {"id":"scin-0017-native","candidate_circles":[[248,226,9],[98,185,8],[60,220,7]],"retain_rectangles":[[140,320,185,355]],"retain_circles":[[294,120,5],[327,278,5]],"note":"Clinical appearance differs from Beauty portraits. Mark central cosmetic candidates only; preserve hair and a flat mark by choice; highlights unknown."},
+    {"id":"scin-0020-native","candidate_circles":[],"retain_rectangles":[[85,250,125,290],[175,35,220,75]],"retain_circles":[[80,97,5]],"note":"Low-detail skin/hair texture: no confident positive centers. Retained patches only, not a fully negative image."},
+    {"id":"scin-0023-native","candidate_circles":[[336,137,8],[304,15,5],[314,75,6],[165,58,7]],"retain_rectangles":[[120,340,165,370],[60,75,90,105]],"retain_circles":[[50,190,4]],"note":"Sparse bright/red candidate centers, not complete boundaries. Preserve fine hair and one flat mark; clinical appearance is not Beauty ground truth."},
+    {"id":"scin-0024-native","candidate_circles":[[284,219,7]],"retain_rectangles":[[340,320,375,360],[25,220,65,260],[110,35,160,85]],"retain_circles":[],"note":"Body-skin candidate center only; preserve fine hair and texture."},
+    {"id":"scin-0025-native","candidate_circles":[[225,39,10]],"retain_rectangles":[[40,300,90,350]],"retain_circles":[],"note":"Blurry large raised-area center selected by cosmetic choice; red surround and highlights elsewhere unknown. No medical diagnosis or full boundary claim."}
+  ]
+}

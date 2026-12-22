@@ -1,0 +1,20 @@
+# Optional isolated research environment; does not replace the main runtime or Torch.
+diffusers==0.35.1
+transformers==4.56.2
+accelerate==1.10.1
+safetensors==0.6.2
+huggingface_hub==0.34.4
+tokenizers==0.22.0
+regex==2025.9.18
+requests==2.32.5
+PyYAML==6.0.2
+tqdm==4.67.1
+psutil==7.1.0
+importlib_metadata==8.7.0
+zipp==3.23.0
+charset_normalizer==3.4.3
+idna==3.10
+urllib3==2.5.0
+certifi==2025.8.3
+hf-xet==1.1.9
+colorama==0.4.6

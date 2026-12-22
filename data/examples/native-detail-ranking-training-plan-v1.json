@@ -1,0 +1,54 @@
+{
+  "protocol": "native-detail-ranking-training-v1",
+  "control_plan_sha256": "e3af3592fe0517a7dda166baf36837c097934dbc72f53903115013323198634d",
+  "control_report_sha256": "410517d1fe3274b974003a0f84be5be23f8fda7277c2cc8dc1e51d5d1516b91a",
+  "control_review_sha256": "3f225a0177cf5e92b2c83f30ae71edf141d9967551c4f7e179041ab8f96d4d64",
+  "symmetry_sha256": "1d8925ee4cd668bf326a8e39551228e18ee0cb7ebfdbbe438e53a73df7b5997e",
+  "symmetry_review_sha256": "6a8ba94dac232be41ff953a348f3143aa89bb0c93796200961541ca6c0e074bf",
+  "preflight_sha256": "51496e703759d7b934d8a0c4c72001749dcc83f2b1bac2f7dca288b12f56f120",
+  "parameter_count": 26650,
+  "parent_checkpoint_sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428",
+  "initial_steps": 13000,
+  "additional_steps": 1000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "detail": true
+  },
+  "batch_groups": 16,
+  "sampled_candidates_max": 32,
+  "sampling": "Train with every valid candidate in each of 16 groups. The old 32-candidate sampling call is still consumed solely to reproduce group/augmentation RNGs and verify control subsets; it does not restrict training inputs.",
+  "reference_sampling_sequence_sha256": "aeb7111d6bfccf41472c89f6e9f317320e66337f04ff7061ffe9745f0524ebd3",
+  "architecture": "native-skin-donor-ranker-detail-48-v1",
+  "architecture_change": "Add a zero-output native-resolution branch: two stride-1 3x3 convolutions 9->8->8 with SiLU; native pooling over insertion, inner boundary, observed outer ring and all observed context; nonlinear 32->16->1 scoring. No RGB synthesis, resizing or blur.",
+  "loss": "Same full-candidate soft-label cross entropy as the reused control, equal group weighting and target softmax(-cost / 1). Costs are labels only.",
+  "hypothesis": "Local nonlinear features computed before any spatial decimation may improve detail and boundary discrimination. Orientation sensitivity motivates this representation test but does not prove its cause or imply this branch is rotation invariant.",
+  "new_branch_seed": 20261222,
+  "optimizer": "Restore both parent AdamW groups; add a fresh third group for the native detail branch with matching lr .0003, weight decay .0001, betas and eps. Shared global clipping includes all parameters.",
+  "temperature_rgb8": 1.0,
+  "gradient_clip": 1.0,
+  "threads": 2,
+  "inference_chunk": 384,
+  "precision": "Float32, cuDNN/matmul TF32 disabled, deterministic algorithms.",
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "control_reuse": "Full-candidate soft-label cross entropy from native-full-ranking-v1, steps 0/500/1000. Require identical initial scores, all sampled-reference and actual full-input batch bytes at 1/500/1000, group/augmentation sequence and final RNG states. Do not retrain the control.",
+  "budget": "Exactly 1000 additional steps; no automatic extension from development results.",
+  "code_sha256": {
+    "training/native_detail_ranker.py": "6aeeef9750078d2109607c0050b99265fd2a3ea07132928f4e8e386bb9b3fa75",
+    "training/train_native_detail_ranker.py": "20da47a0e6fd59727e8fa37fcc8e94a5a16b7b40761f9ae66bed9996c0605820"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "limitations": [
+    "Same repeatedly used development cohort; not an independent final quality test.",
+    "Synthetic reconstruction costs, not professional beauty after images.",
+    "Argmax quality and texture gates remain separate; reducing expected cost alone is not success.",
+    "New branch changes capacity, compute and the global clipping norm; this is not a pure test of strided versus non-strided convolutions."
+  ]
+}

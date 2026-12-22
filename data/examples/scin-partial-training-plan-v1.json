@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "protocol": "scin-partial-head-transfer-v1",
+  "manifest": "data/local/scin-partial-training-v1/manifest.json",
+  "manifest_sha256": "5b28b754297270e2956b9068729d05fce73dd3e44e402481e17ab6beb69593fc",
+  "model_source": "runs/modelscope-blemish/source",
+  "backbone": "Pinned ModelScope DetectionUNet v1.0.4; frozen parameters and BatchNorm buffers",
+  "input": "Native 384x384 RGB8, /127.5 - 1; no resizing or augmentation",
+  "baseline": "Published weights at the same native crop size; NOT the main 768px proposal wrapper",
+  "training": "Last 1x1 classifier only: 67 input features and one bias, 68 parameters. Full-batch class-balanced BCE over known training pixels. Unknown pixels excluded entirely.",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "steps": 400,
+  "evaluate_every": 50,
+  "seed": 42,
+  "threshold": 0.5,
+  "selection": "Minimum class-balanced validation BCE over steps 0,50,...,400; ties keep earlier step. Baseline step 0 is eligible. No threshold tuning.",
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "limitations": "Nonexpert sparse cosmetic choices on clinical photos. Case groups are not verified unique persons. Validation selects the checkpoint and is not an independent test. Untagged pixels have no ground truth. Passing these pilot gates would not authorize automatic retouching or establish professional quality.",
+  "reserved_test_pixels_read_in_this_pilot": false,
+  "production_enabled": false
+}

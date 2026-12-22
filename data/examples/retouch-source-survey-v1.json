@@ -1,0 +1,245 @@
+{
+  "protocol": "retouch-source-survey-v1",
+  "checked_on": "2026-12-22",
+  "repositories": [
+    {
+      "repo": "vivoCameraResearch/BeautyGRPO",
+      "revision": "80fcf466d6bfc3b3a05e1cbedd11e3a3ced2bcb9",
+      "license_paths": [],
+      "metadata": [
+        {
+          "path": "README.md",
+          "bytes": 7855,
+          "sha256": "c431bc708310f83df3a4346fb3382091211c3927edca6e6ec43b1ebcb3f4d8d0"
+        }
+      ],
+      "file_count": 4,
+      "weights_downloaded": false,
+      "code_executed": false,
+      "url": "https://github.com/vivoCameraResearch/BeautyGRPO/tree/80fcf466d6bfc3b3a05e1cbedd11e3a3ced2bcb9"
+    },
+    {
+      "repo": "OpenImagingLab/InstantRetouch",
+      "revision": "c5ed1dafc7af38f4af28138be1b9201fdd82e827",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "metadata": [
+        {
+          "path": "README.md",
+          "bytes": 7507,
+          "sha256": "11b42277de860d1e6d8bf5ed16364918c8def3fd18c672ceb30fa6735a600093"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 10173,
+          "sha256": "f3b3bd78efc636601ac5a4e64907150c44e49def97d194aca8f263ab6a04b8ec"
+        }
+      ],
+      "file_count": 27,
+      "weights_downloaded": false,
+      "code_executed": false,
+      "url": "https://github.com/OpenImagingLab/InstantRetouch/tree/c5ed1dafc7af38f4af28138be1b9201fdd82e827"
+    },
+    {
+      "repo": "Davidcoach/RetouchFormer_AAAI_24",
+      "revision": "1a40a2eb594cadb33de2ca812d020f62e496df3c",
+      "license_paths": [],
+      "metadata": [
+        {
+          "path": "README.md",
+          "bytes": 4806,
+          "sha256": "ad5ebb27ede287e4e3792e655ae3d56c4ccff8f5e24c1cb541c961292c77d633"
+        }
+      ],
+      "file_count": 55,
+      "weights_downloaded": false,
+      "code_executed": false,
+      "url": "https://github.com/Davidcoach/RetouchFormer_AAAI_24/tree/1a40a2eb594cadb33de2ca812d020f62e496df3c"
+    },
+    {
+      "repo": "Davidcoach/RetouchGPT",
+      "revision": "add61317ed210f26bc395a02fe660580f7b87ccb",
+      "license_paths": [
+        "LICENSE"
+      ],
+      "metadata": [
+        {
+          "path": "README.md",
+          "bytes": 4656,
+          "sha256": "bf77e3a6290e0d1d11531071d72120142c749de29525f78f2dc2f408ef9639fd"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1064,
+          "sha256": "ae10c3eda6437458ea548cc91fdb7cfcfae9f0f2b9c8f2fcf6ef1af907ae24ee"
+        }
+      ],
+      "file_count": 37,
+      "weights_downloaded": false,
+      "code_executed": false,
+      "url": "https://github.com/Davidcoach/RetouchGPT/tree/add61317ed210f26bc395a02fe660580f7b87ccb"
+    }
+  ],
+  "model_metadata": [
+    {
+      "id": "Davidscut/RetouchFormer",
+      "revision": "9d5594ae243253658000151ffd8f5914d24cd39a",
+      "url": "https://huggingface.co/Davidscut/RetouchFormer/tree/9d5594ae243253658000151ffd8f5914d24cd39a",
+      "publisher_card_license": "mit",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1519
+        },
+        {
+          "path": "README.md",
+          "bytes": 1401
+        },
+        {
+          "path": "gen_best.pth",
+          "bytes": 690249970
+        }
+      ],
+      "weights_downloaded": false
+    },
+    {
+      "id": "Sehnsucht24/BeautyGRPO",
+      "revision": "241d57903834ba55cb544b665686eb5d494b3dcf",
+      "url": "https://huggingface.co/Sehnsucht24/BeautyGRPO/tree/241d57903834ba55cb544b665686eb5d494b3dcf",
+      "publisher_card_license": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1583
+        },
+        {
+          "path": "fluxkontext/checkpoint/optimizer.bin",
+          "bytes": 628368386
+        },
+        {
+          "path": "fluxkontext/checkpoint/pytorch_lora_weights.safetensors",
+          "bytes": 179400528
+        },
+        {
+          "path": "fluxkontext/checkpoint/random_states_0.pkl",
+          "bytes": 14344
+        },
+        {
+          "path": "fluxkontext/checkpoint/scheduler.bin",
+          "bytes": 1000
+        },
+        {
+          "path": "reward_model/added_tokens.json",
+          "bytes": 605
+        },
+        {
+          "path": "reward_model/args.json",
+          "bytes": 23218
+        },
+        {
+          "path": "reward_model/chat_template.jinja",
+          "bytes": 1017
+        },
+        {
+          "path": "reward_model/config.json",
+          "bytes": 3303
+        },
+        {
+          "path": "reward_model/generation_config.json",
+          "bytes": 214
+        },
+        {
+          "path": "reward_model/latest",
+          "bytes": 15
+        },
+        {
+          "path": "reward_model/merges.txt",
+          "bytes": 1671853
+        },
+        {
+          "path": "reward_model/model-00001-of-00004.safetensors",
+          "bytes": 4968243304
+        },
+        {
+          "path": "reward_model/model-00002-of-00004.safetensors",
+          "bytes": 4991495816
+        },
+        {
+          "path": "reward_model/model-00003-of-00004.safetensors",
+          "bytes": 4932751040
+        },
+        {
+          "path": "reward_model/model-00004-of-00004.safetensors",
+          "bytes": 1691924384
+        },
+        {
+          "path": "reward_model/model.safetensors.index.json",
+          "bytes": 57655
+        },
+        {
+          "path": "reward_model/preprocessor_config.json",
+          "bytes": 350
+        },
+        {
+          "path": "reward_model/rng_state_0.pth",
+          "bytes": 15429
+        },
+        {
+          "path": "reward_model/rng_state_1.pth",
+          "bytes": 15365
+        },
+        {
+          "path": "reward_model/rng_state_2.pth",
+          "bytes": 15429
+        },
+        {
+          "path": "reward_model/rng_state_3.pth",
+          "bytes": 15429
+        },
+        {
+          "path": "reward_model/scheduler.pt",
+          "bytes": 1465
+        },
+        {
+          "path": "reward_model/special_tokens_map.json",
+          "bytes": 613
+        },
+        {
+          "path": "reward_model/tokenizer.json",
+          "bytes": 11421896
+        },
+        {
+          "path": "reward_model/tokenizer_config.json",
+          "bytes": 4730
+        },
+        {
+          "path": "reward_model/trainer_state.json",
+          "bytes": 548950
+        },
+        {
+          "path": "reward_model/training_args.bin",
+          "bytes": 11345
+        },
+        {
+          "path": "reward_model/video_preprocessor_config.json",
+          "bytes": 907
+        },
+        {
+          "path": "reward_model/vocab.json",
+          "bytes": 2776833
+        },
+        {
+          "path": "reward_model/zero_to_fp32.py",
+          "bytes": 33270
+        }
+      ],
+      "weights_downloaded": false
+    }
+  ],
+  "photos_downloaded": false,
+  "weights_downloaded": false,
+  "third_party_code_executed": false,
+  "deployed": false,
+  "scope": "Public README/license/tree metadata only; not a model quality evaluation."
+}

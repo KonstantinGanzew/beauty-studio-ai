@@ -1,0 +1,86 @@
+{
+  "checked_at_utc": "2026-12-22T10:08:23.670110+00:00",
+  "sources": [
+    {
+      "url": "https://zenodo.org/api/records/19845729",
+      "completed": true,
+      "path": ".artifacts/heal-data-followup-v1/zenodo-19845729.json",
+      "bytes": 3908,
+      "sha256": "01a89379550ec4c18cf2ba85d859bc3c38ff7082cbda40247966f3eb325918d2",
+      "metadata": {
+        "title": "Facial Image Analysis System Using Deep Learning Techniques for the Identification of Redness, Acne, and Dark Circles, Accompanied by Self-Care Recommendations",
+        "doi": "10.5281/zenodo.19845729",
+        "publication_date": "2026-04-28",
+        "access_right": "open",
+        "creators": [
+          {
+            "name": "Nurcahya, Calista Friena",
+            "affiliation": "Binus University"
+          },
+          {
+            "name": "Immanuel, Jessica Priscilla",
+            "affiliation": "Binus University"
+          },
+          {
+            "name": "Satria, Danica Jessey",
+            "affiliation": "Binus University"
+          },
+          {
+            "name": "Yulianto, Budi",
+            "affiliation": "Binus University",
+            "orcid": "0000-0002-7901-5525"
+          }
+        ],
+        "resource_type": {
+          "title": "Dataset",
+          "type": "dataset"
+        },
+        "license": {
+          "id": "cc-by-4.0"
+        },
+        "relations": {
+          "version": [
+            {
+              "index": 0,
+              "is_last": true,
+              "parent": {
+                "pid_type": "recid",
+                "pid_value": "19845728"
+              }
+            }
+          ]
+        }
+      },
+      "files": [
+        {
+          "key": "Facial Images.xlsx",
+          "size": 25636220,
+          "checksum": "md5:8fc40416f57324a20124fe6f5578f7a6"
+        }
+      ]
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/Layered-Labs/ACNE04?expand=sha&expand=gated&expand=cardData",
+      "completed": true,
+      "path": ".artifacts/heal-data-followup-v1/layered-labs-acne04.json",
+      "bytes": 1378,
+      "sha256": "9712763473a0ab4bd0b7277c76a154bef0c89d8cdd25670997bbc1a0d5d8f843",
+      "revision": "e375d8dac98b8562c5ab462d5f00ac011e8a47db",
+      "gated": false,
+      "declared_license": "other",
+      "readme": {
+        "url": "https://huggingface.co/datasets/Layered-Labs/ACNE04/resolve/e375d8dac98b8562c5ab462d5f00ac011e8a47db/README.md",
+        "completed": true,
+        "path": ".artifacts/heal-data-followup-v1/layered-labs-acne04-readme.txt",
+        "bytes": 8602,
+        "sha256": "44335434ee9b1c7dcbaec3f6c30e9a643a9944853cbe84eba0315b418141a662"
+      }
+    }
+  ],
+  "photos_downloaded": false,
+  "annotations_downloaded": false,
+  "training_data_added": false,
+  "forms_submitted": false,
+  "account_data_submitted": false,
+  "code_sha256": "a49808a29678d6b1bc13a9ad05034e8eb9e9708d9ffb1653d7a38ae1d6d801c5"
+}

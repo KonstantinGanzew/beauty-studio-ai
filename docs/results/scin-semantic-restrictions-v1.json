@@ -1,0 +1,158 @@
+{
+  "completed": true,
+  "source_report_sha256": "3c310cbc50e4c87bf5711dd758f9e3e90fd6b9d956eaffc7d40d58e202b89328",
+  "plan_sha256": "39201654a79c3ac1a21326354194a01febfbded7a59b5a11fbc12fe643cb9ea4",
+  "code_sha256": "4610e06260a5c21441c21314734cac78a58e03fbd13c46f0189aaf668b174fc0",
+  "crops_recomputed": 20,
+  "native_shape": [
+    384,
+    384
+  ],
+  "recomputed": {
+    "train": {
+      "detector": {
+        "candidate_pixels": 3614,
+        "retained_pixels": 67207,
+        "unknown_pixels": 2435931,
+        "true_positive": 3433,
+        "false_positive": 6143,
+        "candidate_recall": 0.9499169894853348,
+        "retained_false_positive_rate": 0.09140416920856459
+      },
+      "skin": {
+        "candidate_pixels": 3614,
+        "retained_pixels": 67207,
+        "unknown_pixels": 2435931,
+        "true_positive": 2892,
+        "false_positive": 5396,
+        "candidate_recall": 0.8002213613724405,
+        "retained_false_positive_rate": 0.08028925558349577
+      },
+      "hair": {
+        "candidate_pixels": 3614,
+        "retained_pixels": 67207,
+        "unknown_pixels": 2435931,
+        "true_positive": 3040,
+        "false_positive": 4534,
+        "candidate_recall": 0.8411732152739347,
+        "retained_false_positive_rate": 0.0674632106774592
+      },
+      "skin_hair": {
+        "candidate_pixels": 3614,
+        "retained_pixels": 67207,
+        "unknown_pixels": 2435931,
+        "true_positive": 2585,
+        "false_positive": 4176,
+        "candidate_recall": 0.7152739346983952,
+        "retained_false_positive_rate": 0.06213638460279435
+      },
+      "detail_hair": {
+        "candidate_pixels": 3614,
+        "retained_pixels": 67207,
+        "unknown_pixels": 2435931,
+        "true_positive": 1027,
+        "false_positive": 1531,
+        "candidate_recall": 0.2841726618705036,
+        "retained_false_positive_rate": 0.022780365140535955
+      }
+    },
+    "validation": {
+      "detector": {
+        "candidate_pixels": 839,
+        "retained_pixels": 14249,
+        "unknown_pixels": 427280,
+        "true_positive": 511,
+        "false_positive": 1389,
+        "candidate_recall": 0.6090584028605482,
+        "retained_false_positive_rate": 0.09748052494911924
+      },
+      "skin": {
+        "candidate_pixels": 839,
+        "retained_pixels": 14249,
+        "unknown_pixels": 427280,
+        "true_positive": 430,
+        "false_positive": 0,
+        "candidate_recall": 0.5125148986889154,
+        "retained_false_positive_rate": 0.0
+      },
+      "hair": {
+        "candidate_pixels": 839,
+        "retained_pixels": 14249,
+        "unknown_pixels": 427280,
+        "true_positive": 511,
+        "false_positive": 1370,
+        "candidate_recall": 0.6090584028605482,
+        "retained_false_positive_rate": 0.09614709804196786
+      },
+      "skin_hair": {
+        "candidate_pixels": 839,
+        "retained_pixels": 14249,
+        "unknown_pixels": 427280,
+        "true_positive": 430,
+        "false_positive": 0,
+        "candidate_recall": 0.5125148986889154,
+        "retained_false_positive_rate": 0.0
+      },
+      "detail_hair": {
+        "candidate_pixels": 839,
+        "retained_pixels": 14249,
+        "unknown_pixels": 427280,
+        "true_positive": 216,
+        "false_positive": 0,
+        "candidate_recall": 0.25744934445768775,
+        "retained_false_positive_rate": 0.0
+      }
+    }
+  },
+  "pilot_gates": {
+    "detector": {
+      "candidate_recall": false,
+      "retained_false_positives": false,
+      "each_crop_retained_false_positives": false,
+      "recall_improvement": true
+    },
+    "skin": {
+      "candidate_recall": false,
+      "retained_false_positives": true,
+      "each_crop_retained_false_positives": true,
+      "recall_improvement": true
+    },
+    "hair": {
+      "candidate_recall": false,
+      "retained_false_positives": false,
+      "each_crop_retained_false_positives": false,
+      "recall_improvement": true
+    },
+    "skin_hair": {
+      "candidate_recall": false,
+      "retained_false_positives": true,
+      "each_crop_retained_false_positives": true,
+      "recall_improvement": true
+    },
+    "detail_hair": {
+      "candidate_recall": false,
+      "retained_false_positives": true,
+      "each_crop_retained_false_positives": true,
+      "recall_improvement": true
+    }
+  },
+  "seconds_of_original_run": 43.65600000000268,
+  "cpu_inference_executed": true,
+  "neural_inference_repeated_by_reviewer": false,
+  "threshold_search_performed": false,
+  "photographs_retouched": false,
+  "all_saved_semantic_arrays_finite_and_bounded": true,
+  "source_photographs_and_draft_labels_unchanged": true,
+  "expert_verified": false,
+  "independent_test": false,
+  "production_enabled": false,
+  "interpretation": "Hair-only removes 19 of 1389 known validation false positives. Skin removes all 1389 but also 81 of 511 true-positive pixels. Detailed face+body+hair loses 295 of 511. No variant reaches required recall; unknown areas are not evaluated as ground truth.",
+  "visual_review": {
+    "images": [
+      "scin-0008-native-comparison.png",
+      "scin-0018-native-comparison.png",
+      "scin-0022-native-comparison.png"
+    ],
+    "observation": "Skin clipping removes a marked neck candidate and texture together. Detailed face+body clipping removes all three neck candidate cores. Hair-only leaves broad texture selection. The two other crops still have unlabelled predictions whose correctness cannot be scored."
+  }
+}

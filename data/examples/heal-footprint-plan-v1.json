@@ -1,0 +1,572 @@
+{
+  "protocol": "native-heal-edit-footprint-v1",
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "catalog_sha256": "69b791352a03e6cbf75de72c6d5fd36a85e5c66540024d3f03508f4c323b525f",
+  "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+  "model": "blemish",
+  "device": "dml",
+  "context_sizes": [
+    384,
+    1024
+  ],
+  "mask_variants": [
+    "unrestricted",
+    "face",
+    "both"
+  ],
+  "skin_threshold": 0.6,
+  "feature_margin": 0.015,
+  "label_crop_size": 384,
+  "thresholds_rgb8": [
+    1,
+    3,
+    8
+  ],
+  "primary_threshold_rgb8": 3,
+  "geometry": "Native pixels, no resize. Square centered on fixed annotated crop; reflected RGB outside source, zero mask padding.",
+  "masking": "Source-only MediaPipe confidence, thresholded at 0.6 but kept soft above threshold; geometric facial protection plus 2px dilation of exact-black pixels. Unrestricted diagnostic omits semantic skin restriction only.",
+  "composition": "Network endpoint applied once at strength 1 within mask>0; no multiplication by soft mask a second time.",
+  "scope": "All twenty old drafts; fifteen face fragments and five body regions, grouped by source appearance before outputs. Facial model applied to body is explicitly out-of-domain.",
+  "gates": {
+    "candidate_center_changed_fraction_min": 0.7,
+    "retained_changed_fraction_max": 0.02,
+    "each_crop_retained_changed_fraction_max": 0.05,
+    "outside_support_max_rgb8": 0
+  },
+  "limitations": [
+    "Edit activity is not proof of correct lesion restoration or pore preservation.",
+    "Labels are sparse nonexpert drafts; unknown excluded from candidate/retain denominators.",
+    "Clinical/redacted/partial views differ from full-head Beauty portraits and model training ROI.",
+    "Reused development cases, not independent identities or unseen holdout.",
+    "No current training or threshold tuning; body results do not qualify a face model for body retouch."
+  ],
+  "dataset": {
+    "id": "scin-acne-annotation-v1",
+    "source": "https://github.com/google-research-datasets/scin",
+    "license": "SCIN Data Use License",
+    "license_file": "SCIN.txt",
+    "rights_note": "Google SCIN; attribution and prohibition of re-identification/re-linking. Originals retained; annotation PNGs upright RGB8, ICC converted if present, otherwise assumed sRGB. No source pixel masks exist.",
+    "use_scope": "research-only",
+    "grouping_unit": "case",
+    "grouping_reviewed": true,
+    "subject_groups_reviewed": false,
+    "grouping_note": "One image per source case. Cases are NOT known unique persons; no identity matching or re-linking is attempted."
+  },
+  "license_file": "SCIN.txt",
+  "license_sha256": "e29f7f0a84f0ad50e4920fa195e852bcd14c9e8b9e6c899ce9e3276be0b75da4",
+  "samples": [
+    {
+      "id": "scin-0000-native",
+      "source_id": "scin-0000",
+      "origin_xy": [
+        230,
+        300
+      ],
+      "case_id": "339612674991011131",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0000.png",
+      "source_image_sha256": "f28bdf68e7d668afab5b0387630f708a2170b8204f1c80d31a294b3a17e3f918",
+      "image": "scin-0000-native.png",
+      "image_sha256": "942b684994238266335153cf9a83e1ceb2eeade585d42a372cae1d58b64110b9",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0000-native-labels.png",
+      "labels_sha256": "3ab06b6e5ee6422cb57b435e3288b3a042734c52736ea84765eeb466c6b9e83e",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0001-native",
+      "source_id": "scin-0001",
+      "origin_xy": [
+        190,
+        180
+      ],
+      "case_id": "3043670062961372946",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0001.png",
+      "source_image_sha256": "2ccfc518cb6cd8e0436f8104b0667b84859beca11dfcd8cfe25bf97089fc47fa",
+      "image": "scin-0001-native.png",
+      "image_sha256": "c3e3fb04e145ff886cc532a61fd1cb11cbe72f85040eee0a6f02856291582d8a",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0001-native-labels.png",
+      "labels_sha256": "0dea2ffaf87c324258b37225b9251e056b2cb35e05fec372ad69b1f863925d2d",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "body"
+    },
+    {
+      "id": "scin-0002-native",
+      "source_id": "scin-0002",
+      "origin_xy": [
+        100,
+        360
+      ],
+      "case_id": "-141393122114413977",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0002.png",
+      "source_image_sha256": "2546728488ba064a674252f3fa20a3fc0bc191f2d2eaec838acaaf7bb131b887",
+      "image": "scin-0002-native.png",
+      "image_sha256": "c12fe2687e8c0d21b007430c6c4917eebe6bc1270ee95b2cf5b838b0448c81b6",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0002-native-labels.png",
+      "labels_sha256": "3c0afdbd5cfeb5799f46aff50d0374a645c1b400760382888e72c59f624ba5a4",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0003-native",
+      "source_id": "scin-0003",
+      "origin_xy": [
+        296,
+        304
+      ],
+      "case_id": "6857595741723301953",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0003.png",
+      "source_image_sha256": "69e5bd2ffe49ea8a3777663ab24865bb9826ae15c8698b6a3321e21db264f185",
+      "image": "scin-0003-native.png",
+      "image_sha256": "cd70e754682c3f1de79d90908f3aa95b81cb95cf56d27558b54b1bcb88149e35",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0003-native-labels.png",
+      "labels_sha256": "357961fca635eb6cd54b329be149266a7a4f575ae8dd6e5bd6c39d3982116421",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0004-native",
+      "source_id": "scin-0004",
+      "origin_xy": [
+        160,
+        400
+      ],
+      "case_id": "8496458793428452573",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0004.png",
+      "source_image_sha256": "cf126865ee9472f0ccfc8d9212a04d7ff0f8b677091c507f40d55a09d28db4eb",
+      "image": "scin-0004-native.png",
+      "image_sha256": "d3767dbebf889199283ee8adb3201fbe119323fdb418e8cb651f1af9e8ccf7e9",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0004-native-labels.png",
+      "labels_sha256": "ae5750acdc5ab9b319218250d24580a591541e5080042e04778189f70d790105",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0005-native",
+      "source_id": "scin-0005",
+      "origin_xy": [
+        300,
+        260
+      ],
+      "case_id": "-1698000878108568001",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0005.png",
+      "source_image_sha256": "7e553d977cd4eb8a6df5898f0d2e7618aa5d1258d9ffd3d6cfa9113a7cec6b96",
+      "image": "scin-0005-native.png",
+      "image_sha256": "6e74d2ce53508340f0fea172d8be51c0de08b03b2f8d1f6e08f77d4253b39019",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0005-native-labels.png",
+      "labels_sha256": "edd6fb37c1cb569a01d1935bbdbbbe2def6a62cca7cd6baf225507d24be56077",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0006-native",
+      "source_id": "scin-0006",
+      "origin_xy": [
+        0,
+        500
+      ],
+      "case_id": "2449169882294231662",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0006.png",
+      "source_image_sha256": "8264c4ce053e0724edf7af121b83bf2932d4351877923749f37685a791b05186",
+      "image": "scin-0006-native.png",
+      "image_sha256": "97cd26e996c0706d7448610388168ebae7a12c847b3fc87cc25abfcef73b595a",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0006-native-labels.png",
+      "labels_sha256": "20febf4601db85becda7ea923a451d88a8dfccc1578e98320c992fad71786a05",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0007-native",
+      "source_id": "scin-0007",
+      "origin_xy": [
+        100,
+        80
+      ],
+      "case_id": "581680478044802339",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0007.png",
+      "source_image_sha256": "076458cb8841a4e46ae7d7effb07b7cbf0d9abe7e073d50a1a5ad7e43cea8d2d",
+      "image": "scin-0007-native.png",
+      "image_sha256": "3a20ba96df000bc63d8473d34256b8746b9c27b3a1c545cb49b02ec90354a34c",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0007-native-labels.png",
+      "labels_sha256": "943b47fa158c0909ca0528651b199dc23d144ab2920d081880d12e9017e4c859",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "body"
+    },
+    {
+      "id": "scin-0008-native",
+      "source_id": "scin-0008",
+      "origin_xy": [
+        360,
+        140
+      ],
+      "case_id": "-5482041191223063337",
+      "split": "validation",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0008.png",
+      "source_image_sha256": "d21fe6ebc61899e7fc2ee9ba6b77d4015339a7874642bfdc6b02ae8513a2423c",
+      "image": "scin-0008-native.png",
+      "image_sha256": "dd641fabcafad4c03f6c9b6848657817e93a6af1e438ac902b6e782b9b0ebe9b",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0008-native-labels.png",
+      "labels_sha256": "1a56b0622190081ad7e65a8d3129a1cfedaf129de094ed97732738d02ed49ea5",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0009-native",
+      "source_id": "scin-0009",
+      "origin_xy": [
+        300,
+        150
+      ],
+      "case_id": "-9099005241992076854",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0009.png",
+      "source_image_sha256": "641a164a7ae99a1a0396ab309f260bb531e66ed9d414e0754058ad469065ee9a",
+      "image": "scin-0009-native.png",
+      "image_sha256": "3f7bc1cdc0d0bfbd6d37574dd178f3d471ba03921f4fc2687f300b079435b29d",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0009-native-labels.png",
+      "labels_sha256": "eee69eecf5449408c97be6e10e8d0d5b264bf5d7c646fda8f64875b8cf7ba31c",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0012-native",
+      "source_id": "scin-0012",
+      "origin_xy": [
+        320,
+        380
+      ],
+      "case_id": "4463336892130730813",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0012.png",
+      "source_image_sha256": "e56f7d45fee2344eb601fa8bbe767c351357262420c175b00e7aa9d28920abe6",
+      "image": "scin-0012-native.png",
+      "image_sha256": "b8a7227b9033a9fcf08cf889f339dc37f8314d8b88f37d48634e680118affdec",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0012-native-labels.png",
+      "labels_sha256": "849a9835521a879b6f418d95c46c4ac5547617c89aaf3cbb9b67d0eb96363a5e",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0013-native",
+      "source_id": "scin-0013",
+      "origin_xy": [
+        280,
+        140
+      ],
+      "case_id": "6886983180384047204",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0013.png",
+      "source_image_sha256": "dde3fc64b6c78abfc7d51eaad0550128c6796fd308591fd290986ef0b082c629",
+      "image": "scin-0013-native.png",
+      "image_sha256": "647d0eabcc600722692c63c9bfdbf29c71de20079d0120be45087bdf3c94bf5a",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0013-native-labels.png",
+      "labels_sha256": "ea89a3216e721a15767ec18c7192c9821d0686f9fe856624a13b71c9fcb7e3f9",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0014-native",
+      "source_id": "scin-0014",
+      "origin_xy": [
+        150,
+        696
+      ],
+      "case_id": "-63753751533757188",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0014.png",
+      "source_image_sha256": "ba63ec3f43e9d361d376abc30ff4bb0293ce165b940887d6148dfdbaeb2aa347",
+      "image": "scin-0014-native.png",
+      "image_sha256": "a4a699b686e734c522b5e62798a0b78a5abe84e7fb10ab836d4de8c0de9064fc",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0014-native-labels.png",
+      "labels_sha256": "852fffb8dec46a94d69f233f09c9dd9462217bef3d3496b831711094d3cefedc",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0017-native",
+      "source_id": "scin-0017",
+      "origin_xy": [
+        140,
+        180
+      ],
+      "case_id": "-3106778686281302656",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0017.png",
+      "source_image_sha256": "a8fd1bacfed06eefd18dfc5a44c348ad5e0880d382df552d749046730c482ad5",
+      "image": "scin-0017-native.png",
+      "image_sha256": "54b8e23cc6f85378b8f101e33da37f7f6b5b16c9c224600681195864752a6625",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0017-native-labels.png",
+      "labels_sha256": "7d4c8a1acbc801df8c193380bb302e8fb8f618b9ab4db543435709f4f93c9dbd",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0018-native",
+      "source_id": "scin-0018",
+      "origin_xy": [
+        170,
+        150
+      ],
+      "case_id": "-209875406325111802",
+      "split": "validation",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0018.png",
+      "source_image_sha256": "a07bfd815d12a47b730f5ef184e9ec2cfe1d77c79a8721fd1c3a6717d51b05fa",
+      "image": "scin-0018-native.png",
+      "image_sha256": "f2852af91f07af3db9756460f86c1571d70c0e7312c28028eea1377b56849474",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0018-native-labels.png",
+      "labels_sha256": "240b477881746071d7a4fc0ec7aeca2128e02bae3dd69c74fce2c8f88db76006",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0020-native",
+      "source_id": "scin-0020",
+      "origin_xy": [
+        180,
+        150
+      ],
+      "case_id": "-9005882062345004980",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0020.png",
+      "source_image_sha256": "5e9035737f7648555ffffef4a317be7a62da5e9f54535b09bd794cf1f7830aeb",
+      "image": "scin-0020-native.png",
+      "image_sha256": "b2fdd6846122b9e2b2d33ec648f8afb7ce9f140a423e4011f865d36f7c3d321a",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0020-native-labels.png",
+      "labels_sha256": "ba7a40cbef3f03da39ea59d97e23fdeb64d664dcd1c113449f420d0f3e871619",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "body"
+    },
+    {
+      "id": "scin-0022-native",
+      "source_id": "scin-0022",
+      "origin_xy": [
+        250,
+        220
+      ],
+      "case_id": "-3709809055383318696",
+      "split": "validation",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0022.png",
+      "source_image_sha256": "6379032d11266b6d627d4482bf4acb29b41f3a03e11d0f33a42b5caf3229e162",
+      "image": "scin-0022-native.png",
+      "image_sha256": "7f94828bd310be0f26495c0fb3c497917695911c5edbee059d244e5bc85a0f8a",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0022-native-labels.png",
+      "labels_sha256": "67782289d3b35f0672380ec138be681c6f5e5c1b235d88c5def592b4d28fa916",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "body"
+    },
+    {
+      "id": "scin-0023-native",
+      "source_id": "scin-0023",
+      "origin_xy": [
+        120,
+        220
+      ],
+      "case_id": "-4863956147628945574",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0023.png",
+      "source_image_sha256": "f1295ae6c09c51253f41758f56af8ba95c9a6725360d9e59617b317787a658f3",
+      "image": "scin-0023-native.png",
+      "image_sha256": "5beb13a693530080d5a0aeea29a801b3e0a35cad05d55479264387ad166ccac6",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0023-native-labels.png",
+      "labels_sha256": "30e93429ac095ced57d64f5dbf2201e0b54aa06c8f414972f2fbda0d2a733c65",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    },
+    {
+      "id": "scin-0024-native",
+      "source_id": "scin-0024",
+      "origin_xy": [
+        340,
+        450
+      ],
+      "case_id": "8370988571035598148",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0024.png",
+      "source_image_sha256": "95f0e19aa121dd556d2d8d4b57b9afff99d6de4ebc81f0f5cecbae8eb481dcca",
+      "image": "scin-0024-native.png",
+      "image_sha256": "35f2c434b60028b5edd12a35f77b38d406cf501b7379987698efaf2b04c2b1eb",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0024-native-labels.png",
+      "labels_sha256": "73062f88528d09b3e230230c9377a5a9ac7628c13370be32e4ba2fddc4460c5e",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "body"
+    },
+    {
+      "id": "scin-0025-native",
+      "source_id": "scin-0025",
+      "origin_xy": [
+        300,
+        240
+      ],
+      "case_id": "-6775873808112170724",
+      "split": "train",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0025.png",
+      "source_image_sha256": "c40896b4abd28e721f3ac94ab07a43f3eec49f2dd103ed9b18063df1f09a1687",
+      "image": "scin-0025-native.png",
+      "image_sha256": "f7c7ac4799a81958104e9e0d52cf5b79044b90cc63ec0a12630201ca1e2c7a8f",
+      "size": 384,
+      "resized": false,
+      "labels": "scin-0025-native-labels.png",
+      "labels_sha256": "9387683dabf78e769d86f648b3cc373613fdf9513dfdacf84271c0f366363ced",
+      "annotation": {
+        "status": "draft",
+        "revision": 1,
+        "reviewer": "",
+        "complete": false
+      },
+      "region_scope": "face-fragment"
+    }
+  ],
+  "code_sha256": {
+    "scripts/evaluate_heal_footprint.py": "5d9b11b1237bb6e0d46c95dd213688ea972e937820b20607545f0b4047a5249d",
+    "training/retouch_footprint.py": "77b69de5bb7ff0bc1fb2dfb820ab8227499615df622a4d801df44e9e9fbef0e7",
+    "training/pixelmaster_candidate.py": "f08a265f2d67c3e3c1ff4bc92961f7d94e2eb637d34cd4501b3acda3e265f18a",
+    "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294",
+    "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+    "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+    "beautystudio/model_store.py": "b4d3f28460b8426ed05d42f86d1adc3b5261ccbc03f6b02065333b5027e3dbd1"
+  },
+  "expert_verified": false,
+  "production_enabled": false,
+  "reserved_test_images_opened": false
+}

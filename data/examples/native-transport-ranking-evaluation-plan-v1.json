@@ -1,0 +1,28 @@
+{
+  "protocol": "native-transport-ranking-evaluation-v1",
+  "training_plan_sha256": "04b32b1b725b4061e64dba4c4ca2f2ad07831b95d1c9b3e1a43006290cbcde37",
+  "training_report_sha256": "323a93f06259c61ffe102a2d702afa4d08d8cd3e6c4ce8943239b016ccc15886",
+  "checkpoint": "checkpoint-005500.pt",
+  "checkpoint_sha256": "31d6e0b4655abead15328c5cf82f52e4ada4d74c7f667ee365a2aa05ea7e90f1",
+  "selected_step": 5500,
+  "evaluations": [
+    "torch-cuda",
+    "onnx-cpu",
+    "onnx-dml"
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "runtime_score_max_abs": 0.001,
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "code_sha256": {
+    "scripts/evaluate_transport_ranker.py": "a94d6aa5e3f19551482d4d4abd98ad3a2ee88d9f6deb0f42f3481f135c6f9059",
+    "training/transport_candidate.py": "55d7308c50e7ccc63dc1f04fc567ecb22419b26d3f5ff4c1eb209c00dcb7b66e"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

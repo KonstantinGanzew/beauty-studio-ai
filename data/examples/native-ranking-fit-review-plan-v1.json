@@ -1,0 +1,42 @@
+{
+  "protocol": "native-ranking-fit-review-v1",
+  "fit_plan_sha256": "323f89fc7053998f1869f6273b98becdce318a44273492c3b9cec18f63074655",
+  "fit_summary_sha256": "4e88ce1783e0838ce18d4eb1d43dc0da64623e16f479c986eea358f3b515cbd0",
+  "cases": [
+    {
+      "reason": "train-worst-radius-3",
+      "group_index": 213
+    },
+    {
+      "reason": "train-worst-radius-6",
+      "group_index": 442
+    },
+    {
+      "reason": "train-worst-radius-12",
+      "group_index": 1670
+    },
+    {
+      "reason": "known-validation-bright-insertion",
+      "group_index": 3490
+    }
+  ],
+  "cpu_probe_groups": [
+    0,
+    3066,
+    1,
+    3067,
+    2,
+    3068,
+    3069,
+    3638,
+    3072,
+    3641,
+    3075,
+    3644
+  ],
+  "runtime_score_max_abs": 0.001,
+  "code_sha256": "81d245be576d29faef724abfbf398b8bcbf2f8ecde2d7a71d52ccbead5d3a7fb",
+  "scope": "Recompute saved statistics from stored scores; 12 CPU groups per frozen model; all candidates of four visual groups independently checked against hidden source RGB labels. No new training or model selection.",
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

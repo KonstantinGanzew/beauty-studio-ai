@@ -1,0 +1,485 @@
+{
+  "protocol": "portrait-lighting-source-audit-v1",
+  "checked_at_utc": "2026-12-22T09:31:20.456138+00:00",
+  "repositories": [
+    {
+      "repository": "Rex0191/POLARNet",
+      "url": "https://github.com/Rex0191/POLARNet",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/Rex0191--POLARNet/repository.json",
+          "url": "https://api.github.com/repos/Rex0191/POLARNet",
+          "bytes": 5087,
+          "sha256": "645d2bdd389cb852e82c15d353a03d2ebb7be3b557473b3d35058f0c943c85c3"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/Rex0191--POLARNet/commit.json",
+          "url": "https://api.github.com/repos/Rex0191/POLARNet/commits/main",
+          "bytes": 6355,
+          "sha256": "5baa83f8c39d55794c72134bd2634ffa385cf021ca7db39f3b6ff2c4bcaa8261"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/Rex0191--POLARNet/tree.json",
+          "url": "https://api.github.com/repos/Rex0191/POLARNet/git/trees/9580844bf52cce3ddfa19200c3deec3358e8be7c?recursive=1",
+          "bytes": 83575,
+          "sha256": "4a4f886cad8682837e827f4ca69668f5ac2ee9badfcbec1eac10eba4c5859fb5"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/Rex0191--POLARNet/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/Rex0191/POLARNet/9580844bf52cce3ddfa19200c3deec3358e8be7c/README.md",
+          "bytes": 6066,
+          "sha256": "2025e403cbb7a6decb4edf18a4cfd851a64ffbcb648fc8067c33c15dea80dbe3"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "9580844bf52cce3ddfa19200c3deec3358e8be7c",
+      "files": 288,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": [
+        "OLAT_data_processing/README.md",
+        "OLAT_data_processing/hdr_download/polyhaven_hdr_1k.hdr.txt",
+        "OLAT_data_processing/hdr_download/polyhaven_hdr_4k.hdr.txt",
+        "OLAT_data_processing/ids.txt",
+        "OLAT_data_processing/light/light_157.txt",
+        "OLAT_data_processing/logs_step1.txt",
+        "OLAT_data_processing/logs_step2.txt",
+        "OLAT_data_processing/logs_step4_colorlight.txt"
+      ]
+    },
+    {
+      "repository": "gobunu/Light-Up-Your-Face",
+      "url": "https://github.com/gobunu/Light-Up-Your-Face",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/gobunu--Light-Up-Your-Face/repository.json",
+          "url": "https://api.github.com/repos/gobunu/Light-Up-Your-Face",
+          "bytes": 5488,
+          "sha256": "dd847d238f98311668932a72e86c018981ab58010dcb5a6b7eea47002ee45d7b"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/gobunu--Light-Up-Your-Face/commit.json",
+          "url": "https://api.github.com/repos/gobunu/Light-Up-Your-Face/commits/main",
+          "bytes": 4368,
+          "sha256": "1e4ab8cf26073f7167e18063a3a1387184f0fd6bbba566281edd8f784f402f39"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/gobunu--Light-Up-Your-Face/tree.json",
+          "url": "https://api.github.com/repos/gobunu/Light-Up-Your-Face/git/trees/9ca3ab20745599903a2f18d220c0bfccc4090d96?recursive=1",
+          "bytes": 5855,
+          "sha256": "062d41c0c5bfc21807b04bb9cfe0a0955619bfb9be7c615e5273856d29f9860f"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/gobunu--Light-Up-Your-Face/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/gobunu/Light-Up-Your-Face/9ca3ab20745599903a2f18d220c0bfccc4090d96/README.md",
+          "bytes": 10967,
+          "sha256": "4683d3548f326e895fddd96c73b9262f9ef869527eb654a93a6def4de5db24f1"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "9ca3ab20745599903a2f18d220c0bfccc4090d96",
+      "files": 21,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": []
+    },
+    {
+      "repository": "ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics",
+      "url": "https://github.com/ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/ubisoft--ubisoft-laforge-FFHQ-UV-Intrinsics/repository.json",
+          "url": "https://api.github.com/repos/ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics",
+          "bytes": 7289,
+          "sha256": "1ed150c35d01c994423c8031385f82eccb3c1c7247a914e7e552c51608203b98"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/ubisoft--ubisoft-laforge-FFHQ-UV-Intrinsics/commit.json",
+          "url": "https://api.github.com/repos/ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics/commits/main",
+          "bytes": 3504,
+          "sha256": "0166d391b72db33cd4f99c9dc06ab2bbef51604d35ba4e44bb18be0ef94f6527"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/ubisoft--ubisoft-laforge-FFHQ-UV-Intrinsics/tree.json",
+          "url": "https://api.github.com/repos/ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics/git/trees/26f0e4f6619440a8cf251f7cc80665455c6a00d9?recursive=1",
+          "bytes": 9052,
+          "sha256": "323bee4befa83ddb07c903d3a6e3a88ab599bae72b17ca6b822f6176f8006e8b"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/ubisoft--ubisoft-laforge-FFHQ-UV-Intrinsics/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics/26f0e4f6619440a8cf251f7cc80665455c6a00d9/readme.md",
+          "bytes": 3384,
+          "sha256": "22bb9f2095bd7003879e738b635a599a1bb146e13fbf12ca4cab1b7346655e78"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/ubisoft--ubisoft-laforge-FFHQ-UV-Intrinsics/root-license-0.txt",
+          "url": "https://raw.githubusercontent.com/ubisoft/ubisoft-laforge-FFHQ-UV-Intrinsics/26f0e4f6619440a8cf251f7cc80665455c6a00d9/license.txt",
+          "bytes": 13135,
+          "sha256": "e11244310739afea404794c9405967a13abdbe7e2492052e94d7c81fe27c8b66"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "26f0e4f6619440a8cf251f7cc80665455c6a00d9",
+      "files": 33,
+      "readme_paths": [
+        "readme.md"
+      ],
+      "license_paths": [
+        "license.txt"
+      ],
+      "api_license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "weight_paths": [],
+      "data_document_paths": [
+        "license.txt"
+      ]
+    },
+    {
+      "repository": "lllyasviel/IC-Light",
+      "url": "https://github.com/lllyasviel/IC-Light",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light/repository.json",
+          "url": "https://api.github.com/repos/lllyasviel/IC-Light",
+          "bytes": 5262,
+          "sha256": "34b6c80bba47d3fd6d348ded1a133ae91d5827b01174ee69e76a5e74045a3cd7"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light/commit.json",
+          "url": "https://api.github.com/repos/lllyasviel/IC-Light/commits/main",
+          "bytes": 5650,
+          "sha256": "003def51bcc7ff81964faa36694617ede7b4ab01c9fb132b09155b9d125de2fb"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light/tree.json",
+          "url": "https://api.github.com/repos/lllyasviel/IC-Light/git/trees/bcf3f29ca85be8a4686215f477b546f5030be8b7?recursive=1",
+          "bytes": 15533,
+          "sha256": "74b33f4b0106d27bc2f168500e51cd4980d205a9c6af708e4fd04533d497443a"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/lllyasviel/IC-Light/bcf3f29ca85be8a4686215f477b546f5030be8b7/README.md",
+          "bytes": 9682,
+          "sha256": "a567fb7158fb8a132cde9f959ff9bed5c2947afc618dbc33e056365831a34cb4"
+        },
+        {
+          "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light/root-license-0.txt",
+          "url": "https://raw.githubusercontent.com/lllyasviel/IC-Light/bcf3f29ca85be8a4686215f477b546f5030be8b7/LICENSE",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "bcf3f29ca85be8a4686215f477b546f5030be8b7",
+      "files": 64,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [
+        "LICENSE"
+      ],
+      "api_license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "weight_paths": [],
+      "data_document_paths": []
+    }
+  ],
+  "hub": [
+    {
+      "kind": "models",
+      "name": "GOBUNU/Light-Up-Your-Face",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/GOBUNU/Light-Up-Your-Face?blobs=true",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--GOBUNU--Light-Up-Your-Face.json",
+        "bytes": 1293,
+        "sha256": "88678e7a7b2b2a3a135bd4211db5dd7e8113367e63b254178f960a002d88a839"
+      },
+      "revision": "a38adddf52d6bcb7e37d3fa3844b392733127e72",
+      "gated": false,
+      "card_license": null,
+      "weight_files": [
+        {
+          "path": "img_encoder_weights.pth",
+          "bytes": 53935806,
+          "sha256": "eec4f23726000f8a2a5aac812985b59768aa9d618beb13fe332ccb758f933564"
+        },
+        {
+          "path": "pytorch_lora_weights.safetensors",
+          "bytes": 67853416,
+          "sha256": "a6e2e245318a2d12823e927eda9a54c5f73f0aba5e4eb4c2e5888813767ec5bf"
+        }
+      ],
+      "readme": {
+        "url": "https://huggingface.co/GOBUNU/Light-Up-Your-Face/resolve/a38adddf52d6bcb7e37d3fa3844b392733127e72/README.md",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--GOBUNU--Light-Up-Your-Face--readme.txt",
+        "bytes": 1599,
+        "sha256": "d316b3e19d29208026e974ff8f7774cf973cf3c3b8c71e99e3e9a49d38d58633"
+      }
+    },
+    {
+      "kind": "models",
+      "name": "lllyasviel/ic-light",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/lllyasviel/ic-light?blobs=true",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--lllyasviel--ic-light.json",
+        "bytes": 3066,
+        "sha256": "cd402e1f2d89fd84e759865e47e8d5cb608bceaa0492b779e368f772d84912e3"
+      },
+      "revision": "9cad1878695f546a7fb9eaca14e2a89131ba5ffe",
+      "gated": false,
+      "card_license": null,
+      "weight_files": [
+        {
+          "path": "iclight_sd15_fbc.safetensors",
+          "bytes": 1719171352,
+          "sha256": "bb8ccedaa4944b16cfa8356afcbc2c2174cc4c4af57de19124ae0cddd0d96947"
+        },
+        {
+          "path": "iclight_sd15_fc.safetensors",
+          "bytes": 1719148312,
+          "sha256": "a033fbaaa2f3f7859fa6a4477ee63ebbf9c116bf3569d5811856d2807f3468cd"
+        },
+        {
+          "path": "iclight_sd15_fcon.safetensors",
+          "bytes": 1719148312,
+          "sha256": "37652ef27028c8fdb9882830b1621e4e648d26e19cb2035a6af8d52f3a6d8d87"
+        }
+      ],
+      "readme": {
+        "url": "https://huggingface.co/lllyasviel/ic-light/resolve/9cad1878695f546a7fb9eaca14e2a89131ba5ffe/README.md",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--lllyasviel--ic-light--readme.txt",
+        "bytes": 114,
+        "sha256": "5f66a4121d3a55bba0825045e5e8b7236b26c6e5025f74e0300af637604b3fbb"
+      }
+    },
+    {
+      "kind": "models",
+      "name": "SG161222/Realistic_Vision_V5.1_noVAE",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/SG161222/Realistic_Vision_V5.1_noVAE?blobs=true",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--SG161222--Realistic_Vision_V5.1_noVAE.json",
+        "bytes": 7639,
+        "sha256": "2f8021b83e9fb43731dffa10ff8dabf565213e25ff4d3436d0096a4db6a77dff"
+      },
+      "revision": "1e9f017a7b1eaefb63a1900ea6c5953d2739fd21",
+      "gated": false,
+      "card_license": "creativeml-openrail-m",
+      "weight_files": [
+        {
+          "path": "Realistic_Vision_V5.1-inpainting.safetensors",
+          "bytes": 4265203868,
+          "sha256": "befb05f117278b063dac594a3406d861c8e148a16db356a95cf0deee25c94cdc"
+        },
+        {
+          "path": "Realistic_Vision_V5.1.safetensors",
+          "bytes": 4265097044,
+          "sha256": "00445494c80979e173c267644ea2d7c67a37fe3c50c9f4d5a161d8ecdd96cb2f"
+        },
+        {
+          "path": "Realistic_Vision_V5.1_fp16-no-ema-inpainting.safetensors",
+          "bytes": 2132679782,
+          "sha256": "dbcf026dd6498122e239b06fa83a2cecca9e3ce2a39f50bef000594bd2b28ad2"
+        },
+        {
+          "path": "Realistic_Vision_V5.1_fp16-no-ema.safetensors",
+          "bytes": 2132625894,
+          "sha256": "99a75a901f4fec732056930a89fa34cf360f6f72d75ce5bf333ddf82adf8dd2a"
+        },
+        {
+          "path": "text_encoder/model.safetensors",
+          "bytes": 492265880,
+          "sha256": "c1ef1f8a6d40562315dbb7a5224876f07fc7a8b46cc0a383c4f5b1227ddfeb58"
+        },
+        {
+          "path": "unet/diffusion_pytorch_model.safetensors",
+          "bytes": 3438167536,
+          "sha256": "4e0868e8fcae7d4ea8f8cdd3051704b3b47d741dc8e8629552d1a07f6efb8e32"
+        },
+        {
+          "path": "vae/diffusion_pytorch_model.safetensors",
+          "bytes": 334643276,
+          "sha256": "68a430f8a51413e80ecec6c13fff4b6b63e57600a2ec661a016a14fd1037fa4b"
+        }
+      ],
+      "readme": {
+        "url": "https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/resolve/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21/README.md",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--SG161222--Realistic_Vision_V5.1_noVAE--readme.txt",
+        "bytes": 2831,
+        "sha256": "8570fe3da7bdc73bbd98b3ed7e6e9cb207cc4c6a5d50c73faa004fbbd2ed012c"
+      }
+    },
+    {
+      "kind": "models",
+      "name": "briaai/RMBG-1.4",
+      "metadata": {
+        "url": "https://huggingface.co/api/models/briaai/RMBG-1.4?blobs=true",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--briaai--RMBG-1.4.json",
+        "bytes": 7675,
+        "sha256": "1e0bfc2b328a9a82578162217144f71d2f8ea9c50e37dde0a3ad6c0cc860f1a7"
+      },
+      "revision": "da1d078376e6691105a5530a374a010627fc60b5",
+      "gated": false,
+      "card_license": "other",
+      "weight_files": [
+        {
+          "path": "model.pth",
+          "bytes": 176718373,
+          "sha256": "893c16c340b1ddafc93e78457a4d94190da9b7179149f8574284c83caebf5e8c"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 176381984,
+          "sha256": "46ef7fe46f2ae284d8f1aaa24bfa5fca5ef25a34e2c7caa890a0029eb100e87f"
+        },
+        {
+          "path": "onnx/model.onnx",
+          "bytes": 176153355,
+          "sha256": "8cafcf770b06757c4eaced21b1a88e57fd2b66de01b8045f35f01535ba742e0f"
+        },
+        {
+          "path": "onnx/model_fp16.onnx",
+          "bytes": 88217533,
+          "sha256": "9fdfdb41866d872e0acf4a010c35c1a8547bf0eebe0d1544406bbf1c824cb59d"
+        },
+        {
+          "path": "onnx/model_quantized.onnx",
+          "bytes": 44403226,
+          "sha256": "a6648479275dfd0ede0f3a8abc20aa5c437b394681b05e5af6d268250aaf40f3"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 176574018,
+          "sha256": "59569acdb281ac9fc9f78f9d33b6f9f17f68e25086b74f9025c35bb5f2848967"
+        }
+      ],
+      "readme": {
+        "url": "https://huggingface.co/briaai/RMBG-1.4/resolve/da1d078376e6691105a5530a374a010627fc60b5/README.md",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/models--briaai--RMBG-1.4--readme.txt",
+        "bytes": 7071,
+        "sha256": "3158f0a9d0505cfa844b636c520ebdb065257e755b82c4cb963490aca2403921"
+      }
+    },
+    {
+      "kind": "datasets",
+      "name": "Rex0191/POLAR",
+      "metadata": {
+        "url": "https://huggingface.co/api/datasets/Rex0191/POLAR?expand=sha&expand=gated&expand=cardData",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/datasets--Rex0191--POLAR.json",
+        "bytes": 159,
+        "sha256": "01f807f99a8bf2fa6ccb443da65d2385343c75ee0d919dd8e4503f01fd1fdd4c"
+      },
+      "revision": "16f3d67e9dbe34f08c3f6ac085106432b18c69f0",
+      "gated": false,
+      "card_license": "cc-by-nc-sa-4.0",
+      "weight_files": [],
+      "readme": {
+        "url": "https://huggingface.co/datasets/Rex0191/POLAR/resolve/16f3d67e9dbe34f08c3f6ac085106432b18c69f0/README.md",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/datasets--Rex0191--POLAR--readme.txt",
+        "bytes": 253,
+        "sha256": "b53d1f1ca7ead60e7019bcda1f1d4bc8eed18d3cfa6535b2d44c25105fda9cfd"
+      }
+    },
+    {
+      "kind": "datasets",
+      "name": "GOBUNU/LightYourFace-160K",
+      "metadata": {
+        "url": "https://huggingface.co/api/datasets/GOBUNU/LightYourFace-160K?expand=sha&expand=gated&expand=cardData",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/datasets--GOBUNU--LightYourFace-160K.json",
+        "bytes": 322,
+        "sha256": "f8972d5799908dbf56c4a65fee84eec1d06377a4f5090afe780ecf839f4f49f6"
+      },
+      "revision": "d85d2441758b69c26ae29ef2d2a0e6493ebbe438",
+      "gated": false,
+      "card_license": null,
+      "weight_files": [],
+      "readme": {
+        "url": "https://huggingface.co/datasets/GOBUNU/LightYourFace-160K/resolve/d85d2441758b69c26ae29ef2d2a0e6493ebbe438/README.md",
+        "completed": true,
+        "file": ".artifacts/portrait-lighting-source-audit-v1/datasets--GOBUNU--LightYourFace-160K--readme.txt",
+        "bytes": 3311,
+        "sha256": "ce4c42df74d926ed7648da10c369a6de5e07599bdb1cedf2f0cdde8dd3ff81b7"
+      }
+    }
+  ],
+  "supplementary_documents": [
+    {
+      "url": "https://raw.githubusercontent.com/Rex0191/POLARNet/9580844bf52cce3ddfa19200c3deec3358e8be7c/OLAT_data_processing/README.md",
+      "completed": true,
+      "file": ".artifacts/portrait-lighting-source-audit-v1/Rex0191--POLARNet--extra-0.txt",
+      "bytes": 11346,
+      "sha256": "2af02172f9bb4adcc1a14ff7f5922fd0f00498fd26ddaeee764a89ef239e2e2c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lllyasviel/IC-Light/bcf3f29ca85be8a4686215f477b546f5030be8b7/gradio_demo.py",
+      "completed": true,
+      "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light--extra-0.txt",
+      "bytes": 16591,
+      "sha256": "4f3cd0c6c6b1c72fe5be2bb403e331d8bcb46d712b182fb0ec94fdcf163018f4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lllyasviel/IC-Light/bcf3f29ca85be8a4686215f477b546f5030be8b7/requirements.txt",
+      "completed": true,
+      "file": ".artifacts/portrait-lighting-source-audit-v1/lllyasviel--IC-Light--extra-1.txt",
+      "bytes": 128,
+      "sha256": "f1b5536aca3ce3b5b5fcf1786b480a098da8a59ef59669e0a66340b362f0781e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Deepyanyuan/FaceIntrinsicDecomposition/66085fbd969376ea80709ebaa1f6c1427be361b7/data/load.txt",
+      "completed": true,
+      "file": ".artifacts/portrait-lighting-source-audit-v1/facesdim-data-load.txt",
+      "bytes": 161,
+      "sha256": "062410c70aaf2756767be241de80aac95b05d7b0aa8105f70aaa6b4145c1995e"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeYgTIs89mpS1IGkKON4bp_nsq-BqZioAyCerJTt40Wh2MzcQ/viewform",
+      "completed": true,
+      "file": ".artifacts/portrait-lighting-source-audit-v1/polar-access-form.html",
+      "bytes": 94465,
+      "sha256": "7a01de9b5797626917c468471eb79910ca8167eb93b41af196cc9a727de6be9b"
+    }
+  ],
+  "code_sha256": {
+    "scripts/audit_portrait_lighting_sources.py": "29722a7dbe7d13f26c1d4b7b2a83a7be80481d84259303d24457f4426a87e269",
+    "scripts/survey_facial_highlight_sources.py": "2f143d85b8475bc72b9815bd1541b5e64bb31dcef9b1486c8477c7d636c53f8d"
+  },
+  "photos_downloaded": false,
+  "weights_downloaded": false,
+  "vendor_code_executed": false,
+  "forms_submitted": false,
+  "account_data_submitted": false,
+  "training_performed": false,
+  "limitations": "Public documentation and a stated model license do not establish aesthetic quality or license every dependency. Missing/authenticated HTTP responses do not prove a repository never existed. Dataset and model terms must be distinguished."
+}

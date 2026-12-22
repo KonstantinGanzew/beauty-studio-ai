@@ -1,0 +1,96 @@
+{
+  "protocol": "native-donor-symmetry-v1",
+  "training_plan_sha256": "84c2d70fdc647a4030b605f2fca8903f572798eea8b953d7061b70af0d166011",
+  "training_report_sha256": "6bb28b3ff805fc5a049285869824ffdb0b7e1e199f36810513dd0d5ed81d7b25",
+  "models": [
+    {
+      "name": "parent-13000",
+      "checkpoint": "runs/native-dense-ranking-v2/cost/checkpoint-002000.pt",
+      "sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428",
+      "reference": "initial"
+    },
+    {
+      "name": "soft-full-14000",
+      "checkpoint": "runs/native-full-ranking-v1/full/checkpoint-001000.pt",
+      "sha256": "9d7395202529817fc9dc170e9bf77eada31a98bc327de391ffb7fe9e32d4e1b5",
+      "reference": "control-final"
+    },
+    {
+      "name": "risk-14000",
+      "checkpoint": "runs/native-risk-ranking-v1/risk/checkpoint-001000.pt",
+      "sha256": "169347daf291822c547c9d3ec1a1dab0d2a174eb2a92dd797f138e9b9f48dfd9",
+      "reference": "risk-final"
+    }
+  ],
+  "orientations": [
+    [
+      false,
+      0
+    ],
+    [
+      false,
+      1
+    ],
+    [
+      false,
+      2
+    ],
+    [
+      false,
+      3
+    ],
+    [
+      true,
+      0
+    ],
+    [
+      true,
+      1
+    ],
+    [
+      true,
+      2
+    ],
+    [
+      true,
+      3
+    ]
+  ],
+  "aggregate": "Arithmetic mean of all eight logits in float64; one original candidate selected by argmax. No RGB blending or interpolation. No orientation/model selected from diagnostic outcomes.",
+  "quality": "Unchanged 192 cases and all original radius/boundary/texture gates. Identity choices and metrics must reproduce frozen checkpoints.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "inference_chunk": 384,
+  "precision": "FP32; deterministic; TF32 disabled",
+  "probes": [
+    3069,
+    3638,
+    3072,
+    3641,
+    3075,
+    3644
+  ],
+  "probe_reorientation": 5,
+  "runtime_score_max_abs": 0.001,
+  "probe_acceptance": "CPU/CUDA and reoriented orbit means agree within .001; selected index must match or produce exactly the same masked RGB.",
+  "flat_controls": "All 18 frozen colours/radii, actual CUDA eight-orientation scoring and exact composition for each model.",
+  "visual_rule": "First small case, known bright insertion, and three worst mean-result MAE regressions against LaMa per model. Compare identity and orbit mean on the same weights.",
+  "code_sha256": {
+    "training/donor_symmetry.py": "3691b9f364cfcab7893c747eb5ff2668abd10853e3e9e7b251ea18700d397829",
+    "scripts/diagnose_donor_symmetry.py": "0ff8b308624caac03d79bea57ecd99b91a42ff9ca40d249545d0859d9ce7589a"
+  },
+  "limitations": [
+    "Same repeatedly used development cohort; not independent final quality validation.",
+    "Pixel reconstruction with synthetic masks, not professional beauty after images.",
+    "Orientation sensitivity is not by itself proof of a specific encoder failure.",
+    "Eight evaluations per input; measured latency is not a Photoshop end-to-end benchmark."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "reserved_test_images_opened": false
+}

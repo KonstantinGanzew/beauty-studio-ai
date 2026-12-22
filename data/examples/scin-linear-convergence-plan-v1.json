@@ -1,0 +1,21 @@
+{
+  "protocol": "scin-linear-convergence-v1",
+  "manifest": "data/local/scin-partial-training-v1/manifest.json",
+  "manifest_sha256": "5b28b754297270e2956b9068729d05fce73dd3e44e402481e17ab6beb69593fc",
+  "model_source": "runs/modelscope-blemish/source",
+  "purpose": "Diagnose optimization of the frozen-feature classifier after the earlier 400-step Adam pilot. This is not an independent validation experiment.",
+  "seed": 42,
+  "input": "Native RGB8 384x384; RGB/127.5 - 1; published DetectionUNet weights",
+  "optimizer": "CPU float64 LBFGS, strong Wolfe line search, full-batch class-balanced known-pixel BCE",
+  "standardization": "Mean and population standard deviation from known TRAIN pixels only; scale floor 1e-6. Transform published classifier exactly into standardized coordinates before optimization.",
+  "ridge": 0.001,
+  "ridge_definition": "0.5 * ridge * mean(standardized weight squared); bias unpenalized",
+  "outer_steps": 40,
+  "iterations_per_step": 25,
+  "gradient_stop": 0.000001,
+  "selection": "Minimum unregularized development-validation BCE over the baseline and each completed outer step. Ties keep earlier. Final training convergence reported separately.",
+  "threshold": 0.5,
+  "production_enabled": false,
+  "expert_verified": false,
+  "independent_test": false
+}

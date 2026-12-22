@@ -1,0 +1,293 @@
+{
+  "build": {
+    "version": "0.44.0",
+    "revision": 1,
+    "installer": "dist/BeautyStudioAI-0.44.0-Setup-r1.exe",
+    "installer_sha256": "11abe4bb6e5c46236e1dbead55e92bc27dcbc25c8bfbf20b7137fd900dcb22c4",
+    "bytes": 551542323,
+    "payload_files": 19229,
+    "payload_bytes": 991048466,
+    "payload_manifest_sha256": "d408c5ff7ac445730a68e9b2c941475484074cd8c945499b9d1ed5e8cd40f31d",
+    "source_sha256": "8a81612c65745f1d72c149dd6ad28421aa1c5d03a14d4adfdd0d15a8b2628083",
+    "compiler_archive_sha256": "ba63dffc4410ee89193e1cb5a41989991bd77c61068da17e3156d136b7b0b3d8",
+    "compiler_version": "3.13",
+    "digitally_signed": false,
+    "research_data_included": false,
+    "optional_research_models_included": false
+  },
+  "lifecycle": {
+    "installer_sha256": "11abe4bb6e5c46236e1dbead55e92bc27dcbc25c8bfbf20b7137fd900dcb22c4",
+    "isolated_cep_fixture": true,
+    "actual_photoshop_used": false,
+    "previous_panel": {
+      "a-custom.txt": "303825871ee52ad2e26f124e269a5d69061bdab231f2d63e8e9ec33398f133b5",
+      "index.html": "22dd9943ad494eb741b66061146217fc76cb5b9a83ba80e0206b08b7021c84e3",
+      "installed-config.json": "662b773e134b07713e5cda3cc4be99dc5dcdeaf63d37a4e4b7e6ab3a2c74aee8",
+      "css/panel.css": "56c8b2fa66a02d6abb8cc3f150286f62d4817cea5647943ac185c4848572b091",
+      "CSXS/manifest.xml": "ae18172e49e046daf29fd5b67e32f297901e176ee2a205702b631a65d16a0809",
+      "js/bridge.js": "92c2392800f9a215ceed05440deb5e7c6b837757aa68246127639e01d8cc7e2f",
+      "js/panel.js": "d41cb0ce812a3343a492b4c5dcc50e89f0aefb7ce56148b7cfe46dc3899a5d79",
+      "jsx/host.jsx": "d025d872d7e46f2940855ba671a67959b7835a5532fd77c88c2ff21cecc83dc4"
+    },
+    "installed_files_verified": 19229,
+    "install_seconds": 68.20300000000861,
+    "installed_runtime": {
+      "version": "0.44.0",
+      "service_pid": 25380,
+      "controlled_child_termination_code": 91,
+      "native_crash_reproduced": false,
+      "records": [
+        {
+          "label": "skin-auto",
+          "id": "71ddd20146854b60adb95b57056831ba",
+          "wall_seconds": 3.0160000000032596,
+          "input_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+          "inference_worker": {
+            "isolated": true,
+            "requested_device": "auto",
+            "device": "auto",
+            "attempts": [
+              {
+                "pid": 22896,
+                "device": "auto",
+                "status": "done"
+              }
+            ]
+          },
+          "heal_provider": "not loaded",
+          "artifacts": {
+            "effect.png": "2d649543bf101d25be5bdd2aa6ef1d813670388bd92f8ebbd12de0cdef546355",
+            "mask.png": "d480de62d7f689fa13c239bd9bc9e3e06875241751d96f8128f37fd0927ab9e2",
+            "report.json": "ac8f11f5cf5f1b0edee8edad6a894cda44300725be3358bc2934454d895b1883",
+            "result.png": "2d649543bf101d25be5bdd2aa6ef1d813670388bd92f8ebbd12de0cdef546355"
+          },
+          "mask_nonzero": 7088
+        },
+        {
+          "label": "heal-auto",
+          "id": "686d1381cff24111b65fc3959fb04606",
+          "wall_seconds": 13.968999999997322,
+          "input_sha256": "e2c10891226228afc8de9d34d2493cd72f6c015202ebe0adcacbe7b2d8738978",
+          "inference_worker": {
+            "isolated": true,
+            "requested_device": "auto",
+            "device": "auto",
+            "attempts": [
+              {
+                "pid": 22896,
+                "device": "auto",
+                "status": "done"
+              }
+            ]
+          },
+          "heal_provider": "DmlExecutionProvider+CPUExecutionProvider",
+          "artifacts": {
+            "effect.png": "4ac28c0d4da4a6832a74a4588b9de1a26b52a47ecd830e0b06dda98dae3c3e69",
+            "mask.png": "0da77b22c05fc2177d076db3b5990824e5d810c0841948cf3085f57efc15864a",
+            "report.json": "22fca2cf9518e9bba8b20ae57001ab935f5d4830f4e9ba64d022e9a06c8b790a",
+            "result.png": "4ac28c0d4da4a6832a74a4588b9de1a26b52a47ecd830e0b06dda98dae3c3e69"
+          },
+          "bits": 8,
+          "before_mae": 76.66666666666667,
+          "after_mae": 2.01,
+          "outside_max_error": 0,
+          "icc_exact": true
+        },
+        {
+          "label": "heal-recovered-cpu",
+          "id": "f3a9175c31f64affa979724b748bc768",
+          "wall_seconds": 10.780999999988126,
+          "input_sha256": "e2c10891226228afc8de9d34d2493cd72f6c015202ebe0adcacbe7b2d8738978",
+          "inference_worker": {
+            "isolated": true,
+            "requested_device": "auto",
+            "device": "cpu",
+            "attempts": [
+              {
+                "pid": 22896,
+                "device": "auto",
+                "status": "exited",
+                "exit_code": 91
+              },
+              {
+                "pid": 3632,
+                "device": "cpu",
+                "status": "done"
+              }
+            ]
+          },
+          "heal_provider": "CPUExecutionProvider",
+          "artifacts": {
+            "effect.png": "4ac28c0d4da4a6832a74a4588b9de1a26b52a47ecd830e0b06dda98dae3c3e69",
+            "mask.png": "0da77b22c05fc2177d076db3b5990824e5d810c0841948cf3085f57efc15864a",
+            "report.json": "36d6e4f82b0e09812a480e24c5c45eb5fb0080b8d6ce7cb5a7c07387b323209e",
+            "result.png": "4ac28c0d4da4a6832a74a4588b9de1a26b52a47ecd830e0b06dda98dae3c3e69"
+          },
+          "bits": 8,
+          "before_mae": 76.66666666666667,
+          "after_mae": 2.01,
+          "outside_max_error": 0,
+          "icc_exact": true
+        },
+        {
+          "label": "heal-cpu-rgb16",
+          "id": "5c192445c6c140739c2cc240b2f722a1",
+          "wall_seconds": 3.0789999999979045,
+          "input_sha256": "04efadc8ea4ec3fda3fb71e3ec32b28de559b7f3b3ce6ba8e9c35490ffdc0118",
+          "inference_worker": {
+            "isolated": true,
+            "requested_device": "auto",
+            "device": "cpu",
+            "attempts": [
+              {
+                "pid": 3632,
+                "device": "cpu",
+                "status": "done"
+              }
+            ]
+          },
+          "heal_provider": "CPUExecutionProvider",
+          "artifacts": {
+            "effect.png": "6211773f337cfc028e761890245e909ab18e85e369d0f1ca996b48c35da269dd",
+            "mask.png": "0da77b22c05fc2177d076db3b5990824e5d810c0841948cf3085f57efc15864a",
+            "report.json": "b4632023693e5ad1f16a3527233d1fb25083a0e44d85686d1027fd8b79685edb",
+            "result.png": "6211773f337cfc028e761890245e909ab18e85e369d0f1ca996b48c35da269dd"
+          },
+          "bits": 16,
+          "before_mae": 19703.333333333332,
+          "after_mae": 521.2666666666667,
+          "outside_max_error": 0,
+          "icc_exact": true
+        }
+      ],
+      "final_health": {
+        "service": "beauty-studio-ai",
+        "version": "0.44.0",
+        "models": {
+          "face_landmarks": true,
+          "skin": true,
+          "heal": true,
+          "skin_refiner_encoder": true,
+          "skin_refiner_encoder_data": true,
+          "skin_refiner_decoder": true,
+          "skin_refiner_decoder_data": true
+        },
+        "capabilities": {
+          "skin_mask": true,
+          "heal": "selection",
+          "auto_heal": false,
+          "face_protection": true,
+          "skin_refinement": true,
+          "white_teeth": false,
+          "detailed_face_skin": false,
+          "portrait_volumes": "experimental-face",
+          "heal_proposals": false
+        },
+        "skin_provider": "MediaPipe CPU",
+        "heal_provider": "CPUExecutionProvider",
+        "inference_isolated": true
+      },
+      "child_exit_codes": [
+        91,
+        0
+      ],
+      "service_exit_code": 0,
+      "portrait_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "quality_scope": "Technical runtime checks; synthetic Heal, no Beauty quality claim.",
+      "photoshop_processing": false
+    },
+    "uninstaller_sha256": "2198276c434ee67580b49919d7ce4ad00ab3de440e203ecdf478cd8310357f9c",
+    "locked_panel_failure": {
+      "exit_code": 1,
+      "earlier_file_restored": true,
+      "locked_file_unchanged": true,
+      "owner_and_backups_retained": true
+    },
+    "locked_completion_record": {
+      "exit_code": 1,
+      "all_previous_panel_files_restored": true,
+      "pending_state_retained": true
+    },
+    "retry_exit_code": 0,
+    "previous_panel_restored": true,
+    "registry_values_restored": true,
+    "unknown_and_modified_files_preserved": true,
+    "installation_metadata_removed": true,
+    "without_panel_lifecycle_passed": true,
+    "actual_user_panel_unchanged": true,
+    "actual_service_connection_unchanged": true,
+    "registry_values_restored_at_end": true,
+    "completed": true,
+    "photoshop_2021_runtime_verified": false,
+    "fresh_vm_tested": false,
+    "installer_gui_visually_reviewed": false,
+    "model_inference_repeated": true
+  },
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "23",
+    "time": "23.361",
+    "timestamp": "2026-12-22T17:08:55.414442+05:00",
+    "hostname": "DESKTOP-0RBLDGE"
+  },
+  "junit_sha256": "8a5152e4fbeda656b15339eafa93fb0c9facfa8d1790a023cf21c62b0c0b80ed",
+  "build_report_sha256": "f5d2b84b21bea5ed826ca4c0e4abb26c6c672ea6c0a0983d632290176bc19d63",
+  "lifecycle_report_sha256": "cbf2f8665967d24ed3a74f93d7f5b2c1162206bbf93406019e2524f9e746b5dd",
+  "packaging_sources": {
+    "LICENSE": "01536994b0b6ef81d8f61032265016ec2d331ffc6b2eca8e7b270a958bee0312",
+    "scripts/build_windows_installer_044.py": "6ac55d9751ff7f79c86ab7b353369b43099f994440bb0a433c3ebba6fdeec541",
+    "scripts/validate_installer_044.py": "5ef5da5f7c17eae7105266d9936c9cdefa00b7bb053526af9dd020fe4c064095",
+    "packaging/windows/044/Installer.ps1": "bb6616a8d387dbc49871934856f10517a5c46d93eef10dbbc9c6888b3a8a89d3",
+    "packaging/windows/044/BeautyStudioAI.nsi": "6c86d6ac6c774ca63091b8174ed85d73ca592e06a20366cc1df620de157caa27",
+    "tests/test_installer_044.py": "835921af1e5d00f91fb54ad6b5f31393d5139291a34f460d61bb04af93b01d09",
+    "tests/test_windows_installer.py": "50a2c7499804edb545f379647ff98721db9181ef7eb86830f0f0399bbd1da60b",
+    "tests/test_installer_panel_recovery.py": "75a2bdf80306a69fe81946c25fa7cedf0dceebdbb68fc9791453c27d585d1837",
+    "tests/test_installer_panel_boundaries.py": "dabb014dde3ebe64e4dcb2bf8fdff39411eb5aec1417b12a4410b2e60f9d8f3b"
+  },
+  "previous_archives_unchanged": {
+    "BeautyStudioAI-0.43.0-source.zip": "c17f8082958dff92dc21b4bf7cfe0c874add632d5281a8240d92aa736d8dd02c",
+    "BeautyStudioAI-0.43.0-Setup-r3.exe": "957b13725fb1b12ac22a7ddf756627f67d1ef763ca5d5288a2f710e32da2d74d",
+    "BeautyStudioAI-0.43.0-installer-r3-source.zip": "4879faf048f395a1374382c789fce92fce57885d82958d4f732d9d5e337b7159",
+    "BeautyStudioAI-0.44.0-source.zip": "8a81612c65745f1d72c149dd6ad28421aa1c5d03a14d4adfdd0d15a8b2628083"
+  },
+  "product_sources_unchanged": {
+    "beautystudio/inference_worker.py": "609f58e11464d11d65d69f353cc2a03ffeb73bb647ca97d6cbf5a0b8478f3a89",
+    "beautystudio/isolated_inference.py": "b88a1717dc88194705b467eca6e7a7a6f5b0cb59a7a8febb4c6ca5494bdc4f1c",
+    "beautystudio/jobs.py": "b75843177595ef283ad7121a92f714e1dd92b8336f34b02d5a438398604938c0",
+    "beautystudio/server.py": "91341faaa88e180c165f8a9cdd82fe6e9ad60f69e0d594aa09351a2164ed5478",
+    "tests/test_isolated_inference.py": "4777b965370431d4ba232f834be079540fb9d974f991bd04b192ac4ea67b4231",
+    "tests/fixtures/inference_process.py": "fe9fee0c9c6d0bf590ad3f8337a8a903a38675bcfbb4a228f9039ded6550bccc",
+    "scripts/validate_isolated_inference.py": "1505a5cb8f4777203c531377ee2982c40ad535a4dd8a78fda33834728502347c"
+  },
+  "existing_service_health": {
+    "service": "beauty-studio-ai",
+    "version": "0.44.0",
+    "models": {
+      "face_landmarks": true,
+      "skin": true,
+      "heal": true,
+      "skin_refiner_encoder": true,
+      "skin_refiner_encoder_data": true,
+      "skin_refiner_decoder": true,
+      "skin_refiner_decoder_data": true
+    },
+    "capabilities": {
+      "skin_mask": true,
+      "heal": "selection",
+      "auto_heal": false,
+      "face_protection": true,
+      "skin_refinement": true,
+      "white_teeth": true,
+      "detailed_face_skin": true,
+      "portrait_volumes": "experimental-face",
+      "heal_proposals": true
+    },
+    "skin_provider": "MediaPipe CPU",
+    "heal_provider": "not loaded",
+    "inference_isolated": true
+  },
+  "goal_complete": false
+}

@@ -1,0 +1,4728 @@
+{
+  "protocol": "retouchformer-scale-summary-v1",
+  "version": "0.29.0",
+  "face_scale_studies": [
+    {
+      "report_sha256": "a99189c5d5f21b31abd48c725878df1b25ce9f0e98152d715c7a706aac7470e9",
+      "protocol": "retouchformer-face-scale-v1",
+      "plan_sha256": "be65d49b942d77ba6084480ac20dd678a745b2c7e71bbb01a23100c70a5d244a",
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "device": "cuda",
+      "fallback": null,
+      "rows": [
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.15261845290660858,
+          "mean_skin_change": 0.15261845290660858,
+          "unchanged_gradient_mae": 0.08266611751426862,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9534,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.07414512051139381,
+            "overlap_max_weighted_std_rgb8": 4.08514404296875,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 13.178315600001952,
+          "result_sha256": "645f0c4ef086e39d4debd610807d6ca7dc324fb366cf644bb10dd2baa78fdced"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.46787402033805847,
+          "mean_skin_change": 0.46787402033805847,
+          "unchanged_gradient_mae": 0.07846319006277455,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 63
+          },
+          "seconds": 0.7213341999959084,
+          "result_sha256": "31158f5eaab90e5f7c27eb1b57dc0b1c1147cf8af7e7bcb831b094acc58315f8"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_pixels": 1477,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 2.667088492505863,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 3.638190779661546,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 2.426860359931778,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 2.400556581001956,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 3.698416007547923,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 3.570777292129736,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 3.973595142364502,
+          "introduced_mae_after": 2.080794334411621,
+          "introduced_error_reduction": 0.4763446551896485,
+          "identity_or_unchanged_skin_mae": 0.16475002467632294,
+          "mean_skin_change": 0.17457285523414612,
+          "unchanged_gradient_mae": 0.08945634116270322,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9549,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.08131168889018969,
+            "overlap_max_weighted_std_rgb8": 8.184645652770996,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.202933700005815,
+          "result_sha256": "0a0656bad7b1f71ff038181e7591c08cb5b189aa791a790374653f1a209bf44b"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_pixels": 1477,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 2.667088492505863,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 3.638190779661546,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 2.426860359931778,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 2.400556581001956,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 3.698416007547923,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 3.570777292129736,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 3.973595142364502,
+          "introduced_mae_after": 3.266079902648926,
+          "introduced_error_reduction": 0.1780541837723726,
+          "identity_or_unchanged_skin_mae": 0.5722259879112244,
+          "mean_skin_change": 0.5829986333847046,
+          "unchanged_gradient_mae": 0.09536755025703181,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 62
+          },
+          "seconds": 0.7140192000006209,
+          "result_sha256": "1413a91e59727190959920bd434a2c34b8edbbaa1c203ce50393ae7179e36519"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_pixels": 1477,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 2.667088492505863,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 3.638190779661546,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 2.426860359931778,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 2.400556581001956,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 3.698416007547923,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 3.570777292129736,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 5.405325889587402,
+          "introduced_mae_after": 3.7553598880767822,
+          "introduced_error_reduction": 0.3052482006106323,
+          "identity_or_unchanged_skin_mae": 0.15290547907352448,
+          "mean_skin_change": 0.15818297863006592,
+          "unchanged_gradient_mae": 0.08363982112258118,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9550,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.07688641300332479,
+            "overlap_max_weighted_std_rgb8": 22.720787048339844,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.218690299996524,
+          "result_sha256": "cd0b6aa04f35792f4e54554a37edf6b1dcff1d0c8c43ada5e5807790c442cbe0"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_pixels": 1477,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 2.667088492505863,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 3.638190779661546,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 2.426860359931778,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 2.400556581001956,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 3.698416007547923,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 3.570777292129736,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 5.405325889587402,
+          "introduced_mae_after": 4.363123416900635,
+          "introduced_error_reduction": 0.1928102937686743,
+          "identity_or_unchanged_skin_mae": 0.4957141876220703,
+          "mean_skin_change": 0.5010427832603455,
+          "unchanged_gradient_mae": 0.08406646605647734,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 63
+          },
+          "seconds": 0.7085490000026766,
+          "result_sha256": "1ae11530aa1dfd03e731bb1d906dcac84b1f9a4d471ae1b882dc5799c5d4f37a"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_pixels": 13441,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 8.001265477517588,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 10.914572338984637,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 7.2805810797953345,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 7.201669743005867,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 11.09524802264377,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 10.712331876389207,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 3.9841034412384033,
+          "introduced_mae_after": 3.151278495788574,
+          "introduced_error_reduction": 0.20903697851553704,
+          "identity_or_unchanged_skin_mae": 0.1529681384563446,
+          "mean_skin_change": 0.17337018251419067,
+          "unchanged_gradient_mae": 0.08325790594093571,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9532,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.08428174149832555,
+            "overlap_max_weighted_std_rgb8": 11.989764213562012,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.209264099998109,
+          "result_sha256": "2ca8d679fd26fdc5c7fc3623ce00fdbf88d2e1a0461b5ad1ba51fd860f932782"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_pixels": 13441,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 8.001265477517588,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 10.914572338984637,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 7.2805810797953345,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 7.201669743005867,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 11.09524802264377,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 10.712331876389207,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 3.9841034412384033,
+          "introduced_mae_after": 2.9602956771850586,
+          "introduced_error_reduction": 0.25697318836056837,
+          "identity_or_unchanged_skin_mae": 0.6519471406936646,
+          "mean_skin_change": 0.7436277270317078,
+          "unchanged_gradient_mae": 0.10676802692558833,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 64
+          },
+          "seconds": 0.7333540999970865,
+          "result_sha256": "be62600f55c273a626a5c8bec4770afcd2fc1925137223afe2ea6ee89c0975d5"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_pixels": 13441,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 8.001265477517588,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 10.914572338984637,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 7.2805810797953345,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 7.201669743005867,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 11.09524802264377,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 10.712331876389207,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 5.413014888763428,
+          "introduced_mae_after": 5.087419033050537,
+          "introduced_error_reduction": 0.06015055609560149,
+          "identity_or_unchanged_skin_mae": 0.15724439918994904,
+          "mean_skin_change": 0.16110821068286896,
+          "unchanged_gradient_mae": 0.08439971297775843,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9524,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.0765848393680387,
+            "overlap_max_weighted_std_rgb8": 5.395571708679199,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.226763500002562,
+          "result_sha256": "0e7863596bf62deb1330e7f9a00bb4e8daa4c0fd9f502f536314ec90ceee06ff"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_pixels": 13441,
+          "spots": [
+            {
+              "center_xy": [
+                743,
+                338
+              ],
+              "radius": 8.001265477517588,
+              "amplitude": 0.49518313733962094
+            },
+            {
+              "center_xy": [
+                590,
+                146
+              ],
+              "radius": 10.914572338984637,
+              "amplitude": 0.5607840869538717
+            },
+            {
+              "center_xy": [
+                830,
+                1141
+              ],
+              "radius": 7.2805810797953345,
+              "amplitude": 0.5921103172903802
+            },
+            {
+              "center_xy": [
+                941,
+                1046
+              ],
+              "radius": 7.201669743005867,
+              "amplitude": 0.45975367953135715
+            },
+            {
+              "center_xy": [
+                805,
+                658
+              ],
+              "radius": 11.09524802264377,
+              "amplitude": 0.48463544619088356
+            },
+            {
+              "center_xy": [
+                631,
+                595
+              ],
+              "radius": 10.712331876389207,
+              "amplitude": 0.48230128284510754
+            }
+          ],
+          "introduced_mae_before": 5.413014888763428,
+          "introduced_mae_after": 3.165191173553467,
+          "introduced_error_reduction": 0.41526279927219323,
+          "identity_or_unchanged_skin_mae": 0.470589816570282,
+          "mean_skin_change": 0.5338467955589294,
+          "unchanged_gradient_mae": 0.08111076899664314,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 63
+          },
+          "seconds": 0.7299991999971098,
+          "result_sha256": "ec787b5f9ddf2941fd7e3c75ccf780566459e84ea9601c49c973059521c9f93b"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.0949772447347641,
+          "mean_skin_change": 0.0949772447347641,
+          "unchanged_gradient_mae": 0.06508090555062605,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 843,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.06706383046531485,
+            "overlap_max_weighted_std_rgb8": 8.896443367004395,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.428632199997082,
+          "result_sha256": "ce82c5f90f2d0c7a1f6ca1a1e6d014ff88e3e88c11233d2bbef953dde711b9b7"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.4937938153743744,
+          "mean_skin_change": 0.4937938153743744,
+          "unchanged_gradient_mae": 0.11177828921423642,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7346036000017193,
+          "result_sha256": "55020dfc40181adde16892162db2d2e5cfeee2344348960e051690a3b3e940d3"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_pixels": 1784,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 3.602073764695195,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 3.428269403979151,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 3.5806269291502186,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 3.1297835387355306,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 3.638573312487054,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 3.30930892629228,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 3.895739793777466,
+          "introduced_mae_after": 2.759155511856079,
+          "introduced_error_reduction": 0.291750563971653,
+          "identity_or_unchanged_skin_mae": 0.10330111533403397,
+          "mean_skin_change": 0.11040325462818146,
+          "unchanged_gradient_mae": 0.06911294965816203,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 856,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.0704714193981191,
+            "overlap_max_weighted_std_rgb8": 8.883772850036621,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.407176799999434,
+          "result_sha256": "6b52da327ce4d1b3e0b4311de2535e92ad41f5ba5454bd3beed825cce0e416e5"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_pixels": 1784,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 3.602073764695195,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 3.428269403979151,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 3.5806269291502186,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 3.1297835387355306,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 3.638573312487054,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 3.30930892629228,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 3.895739793777466,
+          "introduced_mae_after": 3.5089685916900635,
+          "introduced_error_reduction": 0.09928055326107221,
+          "identity_or_unchanged_skin_mae": 0.5173844695091248,
+          "mean_skin_change": 0.5205926895141602,
+          "unchanged_gradient_mae": 0.11749741555592283,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7330906999995932,
+          "result_sha256": "d3e61a7e0beade720220188e0617e2f4a511d430834aed1072e5590014507059"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_pixels": 1784,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 3.602073764695195,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 3.428269403979151,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 3.5806269291502186,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 3.1297835387355306,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 3.638573312487054,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 3.30930892629228,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 6.023169040679932,
+          "introduced_mae_after": 4.321748733520508,
+          "introduced_error_reduction": 0.2824792556324066,
+          "identity_or_unchanged_skin_mae": 0.08974515646696091,
+          "mean_skin_change": 0.09421169757843018,
+          "unchanged_gradient_mae": 0.06192588806652719,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 803,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.06686386428329162,
+            "overlap_max_weighted_std_rgb8": 34.0318489074707,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.4128383999996,
+          "result_sha256": "5841dd38b8b92dde60c58e2250f22ccb850e02d522eee54426b9a15891d35dab"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_pixels": 1784,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 3.602073764695195,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 3.428269403979151,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 3.5806269291502186,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 3.1297835387355306,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 3.638573312487054,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 3.30930892629228,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 6.023169040679932,
+          "introduced_mae_after": 5.631913185119629,
+          "introduced_error_reduction": 0.0649584716812357,
+          "identity_or_unchanged_skin_mae": 0.49935513734817505,
+          "mean_skin_change": 0.5016159415245056,
+          "unchanged_gradient_mae": 0.11290598611105324,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7498914999960107,
+          "result_sha256": "f61090b1e8dd829000b430116b6e1da2514d844aabe4cda2389ce39fdbd7a025"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_pixels": 16159,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 10.806221294085585,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 10.284808211937452,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 10.741880787450656,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 9.389350616206592,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 10.915719937461162,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 9.92792677887684,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 3.892134428024292,
+          "introduced_mae_after": 3.2690348625183105,
+          "introduced_error_reduction": 0.16009199502964666,
+          "identity_or_unchanged_skin_mae": 0.09289434552192688,
+          "mean_skin_change": 0.11616979539394379,
+          "unchanged_gradient_mae": 0.06418540301370942,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 896,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.07359192569220835,
+            "overlap_max_weighted_std_rgb8": 8.01392650604248,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.405904300001566,
+          "result_sha256": "e98989c45ff999ca7c388565ec3c50739336e08668694ff13149d3f617b1cb0a"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_pixels": 16159,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 10.806221294085585,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 10.284808211937452,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 10.741880787450656,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 9.389350616206592,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 10.915719937461162,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 9.92792677887684,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 3.892134428024292,
+          "introduced_mae_after": 3.572910785675049,
+          "introduced_error_reduction": 0.08201763023670439,
+          "identity_or_unchanged_skin_mae": 0.5972111821174622,
+          "mean_skin_change": 0.6618409156799316,
+          "unchanged_gradient_mae": 0.13291073695776914,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7274767000053544,
+          "result_sha256": "1786ffdeeb71eb122f0ff0470d047bfd473e8c419b2542609672f58b2f060e9e"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_pixels": 16159,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 10.806221294085585,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 10.284808211937452,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 10.741880787450656,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 9.389350616206592,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 10.915719937461162,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 9.92792677887684,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 6.003114700317383,
+          "introduced_mae_after": 5.326175212860107,
+          "introduced_error_reduction": 0.11276470986327913,
+          "identity_or_unchanged_skin_mae": 0.08939661830663681,
+          "mean_skin_change": 0.1023293063044548,
+          "unchanged_gradient_mae": 0.06158277626451961,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 825,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.06585293297334738,
+            "overlap_max_weighted_std_rgb8": 8.785799026489258,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.424894199997652,
+          "result_sha256": "91185108f628192194da378b8f91e55d4fea9598a253536d2dee1df812a62abb"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_pixels": 16159,
+          "spots": [
+            {
+              "center_xy": [
+                980,
+                1272
+              ],
+              "radius": 10.806221294085585,
+              "amplitude": 0.593071606298579
+            },
+            {
+              "center_xy": [
+                873,
+                660
+              ],
+              "radius": 10.284808211937452,
+              "amplitude": 0.4685341679097833
+            },
+            {
+              "center_xy": [
+                957,
+                792
+              ],
+              "radius": 10.741880787450656,
+              "amplitude": 0.6022617494259772
+            },
+            {
+              "center_xy": [
+                417,
+                688
+              ],
+              "radius": 9.389350616206592,
+              "amplitude": 0.6637946846598004
+            },
+            {
+              "center_xy": [
+                723,
+                711
+              ],
+              "radius": 10.915719937461162,
+              "amplitude": 0.6132416914554475
+            },
+            {
+              "center_xy": [
+                917,
+                192
+              ],
+              "radius": 9.92792677887684,
+              "amplitude": 0.6624562031938774
+            }
+          ],
+          "introduced_mae_before": 6.003114700317383,
+          "introduced_mae_after": 4.8109002113342285,
+          "introduced_error_reduction": 0.19859931860374458,
+          "identity_or_unchanged_skin_mae": 0.520072340965271,
+          "mean_skin_change": 0.5738938450813293,
+          "unchanged_gradient_mae": 0.1172885625841235,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7453688999958104,
+          "result_sha256": "2f330b0a95519186efdad6d7745e9bb36de68421d55d055b14787ee7479f4506"
+        }
+      ],
+      "checks": {
+        "native-tiles": {
+          "mean_introduced_error_reduction": 0.23723336436355058,
+          "worst_introduced_error_reduction": 0.06015055609560149,
+          "mean_identity_change_rgb8": 0.12379784882068634,
+          "worst_identity_change_rgb8": 0.15261845290660858,
+          "mean_unchanged_skin_error_rgb8": 0.12540065962821245,
+          "component_check": "pass"
+        },
+        "face-context-residual": {
+          "mean_introduced_error_reduction": 0.18599455486957067,
+          "worst_introduced_error_reduction": 0.0649584716812357,
+          "mean_identity_change_rgb8": 0.48083391785621643,
+          "worst_identity_change_rgb8": 0.4937938153743744,
+          "mean_unchanged_skin_error_rgb8": 0.5405625328421593,
+          "component_check": "fail"
+        }
+      },
+      "context_selection_gate_passed": false,
+      "network_attempts": [],
+      "training_performed": false,
+      "reserved_test_inferred": false,
+      "production_enabled": false,
+      "source_hashes": {
+        "scripts/benchmark_retouchformer_face_scale.py": "60e2c8b7c7c99288321ce21cb64ca7df247b56e5d113fe8f7e0ad9e0e3070f7d",
+        "training/retouch_scale_controls.py": "a97fc6b5158ca5ed3a3d8cb1a6f7ab1a231881912d96244560a4c797c71773cd",
+        "beautystudio/context_retouch.py": "22e665d9d4c52c130c3c0727a4adf4c667331801265125d25c5840b922a2ec4f",
+        "beautystudio/retouch_tiling.py": "05c8ebb568434540d1b0b09d066306bae1fee55224ff3962e8a9aedfb5916bfe",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339"
+      },
+      "limitation": "Artificial defects on two known engineering portraits, not independent professional clean targets. Context resizes the inference input and residual, while original RGB is retained for output."
+    },
+    {
+      "report_sha256": "2e5ed27082453097e9d6d4f8491f62ddc35f0e6ee5cfb25b11b2b16403aae60b",
+      "protocol": "retouchformer-face-scale-v1",
+      "plan_sha256": "93130564c71c6335a3d75e58e981bd009e65452d043d1d4a45de70d8f5e97aa5",
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "device": "cuda",
+      "fallback": null,
+      "rows": [
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.15261845290660858,
+          "mean_skin_change": 0.15261845290660858,
+          "unchanged_gradient_mae": 0.08266611751426862,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9534,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.07414512051139381,
+            "overlap_max_weighted_std_rgb8": 4.08514404296875,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 16.062368900005822,
+          "result_sha256": "645f0c4ef086e39d4debd610807d6ca7dc324fb366cf644bb10dd2baa78fdced"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.46787402033805847,
+          "mean_skin_change": 0.46787402033805847,
+          "unchanged_gradient_mae": 0.07846319006277455,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 63
+          },
+          "seconds": 0.7276281999947969,
+          "result_sha256": "31158f5eaab90e5f7c27eb1b57dc0b1c1147cf8af7e7bcb831b094acc58315f8"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_pixels": 1461,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 3.1465947878105087,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 3.0034758919931743,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 3.7907329022446463,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 2.7882425996874254,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 2.70929459929847,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 2.6654554375520854,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 4.258498668670654,
+          "introduced_mae_after": 1.9409080743789673,
+          "introduced_error_reduction": 0.544227150132033,
+          "identity_or_unchanged_skin_mae": 0.1722736805677414,
+          "mean_skin_change": 0.1817724108695984,
+          "unchanged_gradient_mae": 0.09269064199478631,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9528,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.08222038560356545,
+            "overlap_max_weighted_std_rgb8": 12.666131973266602,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.217174600002181,
+          "result_sha256": "790db0eddc5f73d18787225dd1d5db90e8f8353d60a28009b0b6879407062a69"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_pixels": 1461,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 3.1465947878105087,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 3.0034758919931743,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 3.7907329022446463,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 2.7882425996874254,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 2.70929459929847,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 2.6654554375520854,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 4.258498668670654,
+          "introduced_mae_after": 2.6922199726104736,
+          "introduced_error_reduction": 0.3678006776386089,
+          "identity_or_unchanged_skin_mae": 0.5872443318367004,
+          "mean_skin_change": 0.5952857732772827,
+          "unchanged_gradient_mae": 0.09750468866726919,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 63
+          },
+          "seconds": 0.7131758000032278,
+          "result_sha256": "ca727f3a371dbc3d0ad58714c78c00b44dd62016fa3b0fba72417069cd1f742a"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_pixels": 1461,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 3.1465947878105087,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 3.0034758919931743,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 3.7907329022446463,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 2.7882425996874254,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 2.70929459929847,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 2.6654554375520854,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 5.411818504333496,
+          "introduced_mae_after": 3.470453977584839,
+          "introduced_error_reduction": 0.35872683557183527,
+          "identity_or_unchanged_skin_mae": 0.14861245453357697,
+          "mean_skin_change": 0.1544584184885025,
+          "unchanged_gradient_mae": 0.08061830330322486,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9534,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.07503243516808791,
+            "overlap_max_weighted_std_rgb8": 21.641860961914062,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.19099599999754,
+          "result_sha256": "9409bf85cbd937e5254a483d22d7943fd31317b2dfcd2404333a2c5c8f8e2699"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_pixels": 1461,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 3.1465947878105087,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 3.0034758919931743,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 3.7907329022446463,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 2.7882425996874254,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 2.70929459929847,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 2.6654554375520854,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 5.411818504333496,
+          "introduced_mae_after": 4.447866916656494,
+          "introduced_error_reduction": 0.17811971833592,
+          "identity_or_unchanged_skin_mae": 0.5078359246253967,
+          "mean_skin_change": 0.5120241045951843,
+          "unchanged_gradient_mae": 0.08532438437842291,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 62
+          },
+          "seconds": 0.7198296999995364,
+          "result_sha256": "d518d2efe5a8e0ed79990118d25ecea19042264da2b71089b0279dbbfc769f50"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_pixels": 12863,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 9.439784363431526,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 9.010427675979523,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 11.37219870673394,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 8.364727799062276,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 8.127883797895409,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 7.9963663126562565,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 4.28163480758667,
+          "introduced_mae_after": 3.540153980255127,
+          "introduced_error_reduction": 0.17317703649496352,
+          "identity_or_unchanged_skin_mae": 0.14925901591777802,
+          "mean_skin_change": 0.1678151786327362,
+          "unchanged_gradient_mae": 0.08031939711771663,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9529,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.07516413068785954,
+            "overlap_max_weighted_std_rgb8": 3.5747263431549072,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.211970600001223,
+          "result_sha256": "df5fb625e3ecc942bd2d098d433a3c961b0ffcad18b6016f2a6d941771de2c44"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_pixels": 12863,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 9.439784363431526,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 9.010427675979523,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 11.37219870673394,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 8.364727799062276,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 8.127883797895409,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 7.9963663126562565,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 4.28163480758667,
+          "introduced_mae_after": 2.9424188137054443,
+          "introduced_error_reduction": 0.31278146176975574,
+          "identity_or_unchanged_skin_mae": 0.6232163906097412,
+          "mean_skin_change": 0.7055100202560425,
+          "unchanged_gradient_mae": 0.10191895100321612,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 64
+          },
+          "seconds": 0.7155827000024146,
+          "result_sha256": "ff69fe93b026ed104cdc70ebec133b1011d6bc47847293de870d9c409905eced"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_pixels": 12863,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 9.439784363431526,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 9.010427675979523,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 11.37219870673394,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 8.364727799062276,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 8.127883797895409,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 7.9963663126562565,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 5.4148850440979,
+          "introduced_mae_after": 5.0641374588012695,
+          "introduced_error_reduction": 0.06477470573062993,
+          "identity_or_unchanged_skin_mae": 0.1484716534614563,
+          "mean_skin_change": 0.1530412882566452,
+          "unchanged_gradient_mae": 0.08007759704659116,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 769398,
+            "tiles": 14,
+            "raw_tile_channel_samples_outside_01": 9525,
+            "overlap_pixels": 398045,
+            "overlap_mean_weighted_std_rgb8": 0.07517897024926143,
+            "overlap_max_weighted_std_rgb8": 4.393459796905518,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              271,
+              16,
+              1165,
+              1376
+            ],
+            "accumulator_pixels": 1215840
+          },
+          "seconds": 8.215241899997636,
+          "result_sha256": "b3fe8a1bd3bce7ca6bdeb2f989f4edd8f1e907bc646b0c6e814954363e381c67"
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_pixels": 12863,
+          "spots": [
+            {
+              "center_xy": [
+                553,
+                147
+              ],
+              "radius": 9.439784363431526,
+              "amplitude": 0.5377142231388626
+            },
+            {
+              "center_xy": [
+                653,
+                741
+              ],
+              "radius": 9.010427675979523,
+              "amplitude": 0.6449129610321329
+            },
+            {
+              "center_xy": [
+                1028,
+                847
+              ],
+              "radius": 11.37219870673394,
+              "amplitude": 0.604549786056841
+            },
+            {
+              "center_xy": [
+                910,
+                239
+              ],
+              "radius": 8.364727799062276,
+              "amplitude": 0.5647306032501356
+            },
+            {
+              "center_xy": [
+                709,
+                497
+              ],
+              "radius": 8.127883797895409,
+              "amplitude": 0.6177280403732426
+            },
+            {
+              "center_xy": [
+                1026,
+                664
+              ],
+              "radius": 7.9963663126562565,
+              "amplitude": 0.4682096552603308
+            }
+          ],
+          "introduced_mae_before": 5.4148850440979,
+          "introduced_mae_after": 2.924797296524048,
+          "introduced_error_reduction": 0.4598597619884822,
+          "identity_or_unchanged_skin_mae": 0.4571848511695862,
+          "mean_skin_change": 0.5352743268013,
+          "unchanged_gradient_mae": 0.07732629239817267,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1376,
+              1376,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 769398,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 62
+          },
+          "seconds": 0.7192749000023468,
+          "result_sha256": "e6577452efc8b6c6d5b25fc23a7d3ea1af0d3b89962cf602a498607554475aa2"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.0949772447347641,
+          "mean_skin_change": 0.0949772447347641,
+          "unchanged_gradient_mae": 0.06508090555062605,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 843,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.06706383046531485,
+            "overlap_max_weighted_std_rgb8": 8.896443367004395,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.384150500001851,
+          "result_sha256": "ce82c5f90f2d0c7a1f6ca1a1e6d014ff88e3e88c11233d2bbef953dde711b9b7"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-identity-1",
+          "introduced_pixels": 0,
+          "spots": [],
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "identity_or_unchanged_skin_mae": 0.4937938153743744,
+          "mean_skin_change": 0.4937938153743744,
+          "unchanged_gradient_mae": 0.11177828921423642,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7301065999999992,
+          "result_sha256": "55020dfc40181adde16892162db2d2e5cfeee2344348960e051690a3b3e940d3"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_pixels": 1162,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 3.402529909248612,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 2.9241124032510015,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 2.8778610594299865,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 2.7188858409961787,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 2.7134327839368515,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 2.5467472050212177,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 3.94492244720459,
+          "introduced_mae_after": 2.736947774887085,
+          "introduced_error_reduction": 0.30620999233419344,
+          "identity_or_unchanged_skin_mae": 0.10198050737380981,
+          "mean_skin_change": 0.10509543865919113,
+          "unchanged_gradient_mae": 0.07024930471084716,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 843,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.07181880733888864,
+            "overlap_max_weighted_std_rgb8": 9.477100372314453,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.38931450000382,
+          "result_sha256": "95a5100b291e7bcc95b7a43e76a3f717048d6732aec2cd598c6e6438e8362f3f"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_pixels": 1162,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 3.402529909248612,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 2.9241124032510015,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 2.8778610594299865,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 2.7188858409961787,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 2.7134327839368515,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 2.5467472050212177,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 3.94492244720459,
+          "introduced_mae_after": 4.322719573974609,
+          "introduced_error_reduction": -0.0957679477419715,
+          "identity_or_unchanged_skin_mae": 0.49607548117637634,
+          "mean_skin_change": 0.49738821387290955,
+          "unchanged_gradient_mae": 0.11274780833353769,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.733993100002408,
+          "result_sha256": "3c876b42e15534f496d9c9f554aac1699d7fc3ec4e40fa6f13aff357c55e1986"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_pixels": 1162,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 3.402529909248612,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 2.9241124032510015,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 2.8778610594299865,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 2.7188858409961787,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 2.7134327839368515,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 2.5467472050212177,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 7.529546737670898,
+          "introduced_mae_after": 5.6594953536987305,
+          "introduced_error_reduction": 0.24836174727705163,
+          "identity_or_unchanged_skin_mae": 0.09904704988002777,
+          "mean_skin_change": 0.1034158319234848,
+          "unchanged_gradient_mae": 0.06801858052591975,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 833,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.07040943581574363,
+            "overlap_max_weighted_std_rgb8": 30.516801834106445,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.376472199997806,
+          "result_sha256": "3b9a39b4f594d6ff067d6091445b17a8a07490aeae1600b4bf2ac7294edf8d14"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_pixels": 1162,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 3.402529909248612,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 2.9241124032510015,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 2.8778610594299865,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 2.7188858409961787,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 2.7134327839368515,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 2.5467472050212177,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 7.529546737670898,
+          "introduced_mae_after": 8.152610778808594,
+          "introduced_error_reduction": -0.08274920959324916,
+          "identity_or_unchanged_skin_mae": 0.48409977555274963,
+          "mean_skin_change": 0.48533400893211365,
+          "unchanged_gradient_mae": 0.10977618267015403,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7454771000047913,
+          "result_sha256": "6fda4209bd182423fe0df96c23cc9e6a9201b52cb823995dfedef5adc8a0c8b2"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_pixels": 10572,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 10.207589727745836,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 8.772337209753005,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 8.63358317828996,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 8.156657522988535,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 8.140298351810554,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 7.640241615063653,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 4.026327610015869,
+          "introduced_mae_after": 3.5702483654022217,
+          "introduced_error_reduction": 0.1132742510766157,
+          "identity_or_unchanged_skin_mae": 0.09036332368850708,
+          "mean_skin_change": 0.10231731086969376,
+          "unchanged_gradient_mae": 0.06285876831353275,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 829,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.06918656070571413,
+            "overlap_max_weighted_std_rgb8": 6.114243030548096,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.379635500001314,
+          "result_sha256": "3c5b5aaf32cfda51fb8f374f9238a9309861dddbd6a2298cea04dd575929eab1"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_pixels": 10572,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 10.207589727745836,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 8.772337209753005,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 8.63358317828996,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 8.156657522988535,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 8.140298351810554,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 7.640241615063653,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 4.026327610015869,
+          "introduced_mae_after": 3.365178346633911,
+          "introduced_error_reduction": 0.1642065245106451,
+          "identity_or_unchanged_skin_mae": 0.5522090196609497,
+          "mean_skin_change": 0.5839523673057556,
+          "unchanged_gradient_mae": 0.1261074949967532,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.7581200999993598,
+          "result_sha256": "8783b8d50ef101f7a9ff7a3145b448190ecf522d6bd648e69e42cb6855996bdb"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "native-tiles",
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_pixels": 10572,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 10.207589727745836,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 8.772337209753005,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 8.63358317828996,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 8.156657522988535,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 8.140298351810554,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 7.640241615063653,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 7.380092144012451,
+          "introduced_mae_after": 6.67981481552124,
+          "introduced_error_reduction": 0.09488734216677142,
+          "identity_or_unchanged_skin_mae": 0.09162697196006775,
+          "mean_skin_change": 0.10061434656381607,
+          "unchanged_gradient_mae": 0.06288568882349124,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "tile_size": 512,
+            "stride": 384,
+            "grid_origin": [
+              -64,
+              -64
+            ],
+            "native_scale": true,
+            "strength": 1.0,
+            "support_pixels": 1084186,
+            "tiles": 16,
+            "raw_tile_channel_samples_outside_01": 830,
+            "overlap_pixels": 565392,
+            "overlap_mean_weighted_std_rgb8": 0.0687019534720495,
+            "overlap_max_weighted_std_rgb8": 18.96682357788086,
+            "outside_mask_preserved_exact": true,
+            "support_bounds_xyxy": [
+              152,
+              0,
+              1250,
+              1408
+            ],
+            "accumulator_pixels": 1545984
+          },
+          "seconds": 9.401363799996034,
+          "result_sha256": "4de8c9ba3a609f82f9217118b6cf9f1cba3b1adc5163d66289c7fd0c4ef3a78f"
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "method": "face-context-residual",
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_pixels": 10572,
+          "spots": [
+            {
+              "center_xy": [
+                860,
+                1191
+              ],
+              "radius": 10.207589727745836,
+              "amplitude": 0.6453213876883326
+            },
+            {
+              "center_xy": [
+                917,
+                997
+              ],
+              "radius": 8.772337209753005,
+              "amplitude": 0.6157650136570356
+            },
+            {
+              "center_xy": [
+                551,
+                1264
+              ],
+              "radius": 8.63358317828996,
+              "amplitude": 0.6205724147421182
+            },
+            {
+              "center_xy": [
+                411,
+                120
+              ],
+              "radius": 8.156657522988535,
+              "amplitude": 0.5931381261909834
+            },
+            {
+              "center_xy": [
+                769,
+                633
+              ],
+              "radius": 8.140298351810554,
+              "amplitude": 0.6680556339646957
+            },
+            {
+              "center_xy": [
+                371,
+                1069
+              ],
+              "radius": 7.640241615063653,
+              "amplitude": 0.6279121397466382
+            }
+          ],
+          "introduced_mae_before": 7.380092144012451,
+          "introduced_mae_after": 6.119813442230225,
+          "introduced_error_reduction": 0.1707673396469317,
+          "identity_or_unchanged_skin_mae": 0.462798535823822,
+          "mean_skin_change": 0.49728673696517944,
+          "unchanged_gradient_mae": 0.10594232132912004,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "face-context-residual-v1",
+            "inference_size_wh": [
+              512,
+              512
+            ],
+            "source_shape": [
+              1408,
+              1408,
+              3
+            ],
+            "strength": 1.0,
+            "source_rgb_resampled_for_output": false,
+            "model_calls": 1,
+            "support_pixels": 1084186,
+            "production_enabled": false,
+            "raw_channel_samples_outside_01": 0
+          },
+          "seconds": 0.727802099994733,
+          "result_sha256": "42ab9d972fafee912244a2d2c46ca4016fef7a6db59608343bb24eefad0e10e3"
+        }
+      ],
+      "checks": {
+        "native-tiles": {
+          "mean_introduced_error_reduction": 0.23795488259801173,
+          "worst_introduced_error_reduction": 0.06477470573062993,
+          "mean_identity_change_rgb8": 0.12379784882068634,
+          "worst_identity_change_rgb8": 0.15261845290660858,
+          "mean_unchanged_skin_error_rgb8": 0.12520433217287064,
+          "component_check": "pass"
+        },
+        "face-context-residual": {
+          "mean_introduced_error_reduction": 0.18437729081939036,
+          "worst_introduced_error_reduction": -0.0957679477419715,
+          "mean_identity_change_rgb8": 0.48083391785621643,
+          "worst_identity_change_rgb8": 0.4937938153743744,
+          "mean_unchanged_skin_error_rgb8": 0.5213330388069153,
+          "component_check": "fail"
+        }
+      },
+      "context_selection_gate_passed": false,
+      "network_attempts": [],
+      "training_performed": false,
+      "reserved_test_inferred": false,
+      "production_enabled": false,
+      "source_hashes": {
+        "scripts/benchmark_retouchformer_face_scale.py": "60e2c8b7c7c99288321ce21cb64ca7df247b56e5d113fe8f7e0ad9e0e3070f7d",
+        "training/retouch_scale_controls.py": "a97fc6b5158ca5ed3a3d8cb1a6f7ab1a231881912d96244560a4c797c71773cd",
+        "beautystudio/context_retouch.py": "22e665d9d4c52c130c3c0727a4adf4c667331801265125d25c5840b922a2ec4f",
+        "beautystudio/retouch_tiling.py": "05c8ebb568434540d1b0b09d066306bae1fee55224ff3962e8a9aedfb5916bfe",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339"
+      },
+      "limitation": "Artificial defects on two known engineering portraits, not independent professional clean targets. Context resizes the inference input and residual, while original RGB is retained for output."
+    }
+  ],
+  "fusion_studies": [
+    {
+      "report_sha256": "8785b361b6906f2e08204e5133dc92483c7dc8b0eb68958146f4a2fbb2f50c38",
+      "protocol": "retouchformer-fusion-v1",
+      "plan_sha256": "4f6b3dbb778a1b6ccd4e435a0bc5d060927faf2596c7fa0cf68eaedd4f7e57cb",
+      "source_study_report_sha256": "a99189c5d5f21b31abd48c725878df1b25ce9f0e98152d715c7a706aac7470e9",
+      "rows": [
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-identity-1",
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "native_introduced_error_reduction": null,
+          "mean_skin_change": 0.3240243196487427,
+          "identity_or_unchanged_skin_mae": 0.3240243196487427,
+          "unchanged_gradient_mae": 0.11105390773631474,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 87023,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "29d36d128c1d102073b23ceaeef28e289d1ed0c55eb5aea9e820d06cd7182ee1",
+            "fusion-view.png": "334d50f894d15cfadb90b612a8513b668456c5b252ea28757529307f4f137ce4",
+            "fusion.png": "43b7587727dbd69aee8e1e90b223915adf2cc46b76c781125d193dac6575e35a",
+            "input-view.png": "fd002ec4a3ba8815a328a0625e2f82fa9a520cc3ff5e8c421853554b7bd85b45",
+            "native-view.png": "7a6121ccdb9a5a0e5e083c60cee9016562383843e0e8223b0ca91610dd7c9ca9"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_mae_before": 3.973595142364502,
+          "introduced_mae_after": 3.2480251789093018,
+          "introduced_error_reduction": 0.18259785847821608,
+          "native_introduced_error_reduction": 0.4763446551896485,
+          "mean_skin_change": 0.4090851843357086,
+          "identity_or_unchanged_skin_mae": 0.3979024887084961,
+          "unchanged_gradient_mae": 0.12826339839233222,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 112755,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "5c93278aa54da1cd03aff09087b67e19d712710e2e399aa99c034999ea945b24",
+            "fusion-view.png": "327ca9afc672dbde2722c5888bf4883efe25067c6ddca58654fd9e65f374d000",
+            "fusion.png": "ab9f87ba615b6e1f57bf71912b3f3e3f01d19733fce2c724bfaed1feabbe6a39",
+            "input-view.png": "91d0a83752d282bf5279c51aaf3c89885b6536c9d3c21d99b787dc15f7637e1d",
+            "native-view.png": "9ea0e3a92dbeeaa35a6f004c5b41daa83a0557fc7ca6c1f0de2288d63b71a8d7",
+            "spots-native.png": "64a49c2df5d69d6843d6097f35815abd38c9494d25907cb85875eb1614171d6d"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_mae_before": 5.405325889587402,
+          "introduced_mae_after": 4.013540744781494,
+          "introduced_error_reduction": 0.25748403948908727,
+          "native_introduced_error_reduction": 0.3052482006106323,
+          "mean_skin_change": 0.3436041474342346,
+          "identity_or_unchanged_skin_mae": 0.33702772855758667,
+          "unchanged_gradient_mae": 0.11488111408311391,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 93292,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "e57aefd977dc32d05fd0000c6d0de45cde89472aef0e62e0e90692b3171ddc7d",
+            "fusion-view.png": "715d09596bf244f6469b5d74e86bbfddcd638dffa939e5fb7bbc551a56f9d501",
+            "fusion.png": "9dc2c20a70d3c4baa09b60c1e1d60ebfe6dca5632869e1f8d7b29b4dc6e8d150",
+            "input-view.png": "865ad14f424882e33e8ba4f6be725559d79118eece7d633abf1ac5cdcceea209",
+            "native-view.png": "e51a18cfa7e2dcd515db1fd9f4b577f4fa54f9c7d785fc18f63026f092c4e1fb",
+            "spots-native.png": "2fba52102a6e67b2d8fa8a6032a59ff15b24b8c7936badd02bdde28e7849c850"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_mae_before": 3.9841034412384033,
+          "introduced_mae_after": 2.904942512512207,
+          "introduced_error_reduction": 0.27086669426202303,
+          "native_introduced_error_reduction": 0.20903697851553704,
+          "mean_skin_change": 0.5381311178207397,
+          "identity_or_unchanged_skin_mae": 0.4464283883571625,
+          "unchanged_gradient_mae": 0.13266727185536345,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 140124,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "74553e86f3dfb538432fcc91141b4e23f735e0d8c7d3ae7a0a3b5ce0333ac3c5",
+            "fusion-view.png": "74842cc1d0414072fc03cd23ab8cfffe355ec85e67ebb3de2439876a335005a6",
+            "fusion.png": "22a25c23506e07f89ceca844a42fea5bece49dce44a00eb8331ed371bb00d178",
+            "input-view.png": "0765e8204638556d54d88d665a71af351ae4c9095af559fb8e379e44181dce4c",
+            "native-view.png": "940ccb9195b05f0e5cec44171dd780123ce80925f49185eb7d9c57ae8635ff9a",
+            "spots-native.png": "3a05ef2c9f800208a5cf50eab5ad9b294b8615c9fba676df253a6cf5e0e71476"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_mae_before": 5.413014888763428,
+          "introduced_mae_after": 3.057708978652954,
+          "introduced_error_reduction": 0.4351190526003762,
+          "native_introduced_error_reduction": 0.06015055609560149,
+          "mean_skin_change": 0.38474971055984497,
+          "identity_or_unchanged_skin_mae": 0.32534390687942505,
+          "unchanged_gradient_mae": 0.1130209798748215,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 94223,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "a2ea617c1b450219cc5b7c8001d7fa5d4e06a646285f80511239392a2cdc678e",
+            "fusion-view.png": "9625fd2f019b39b45c280508a838d8327907146de881ccc14871de5991389756",
+            "fusion.png": "b2bf34e43481d3d0f3dc14527326d33b954668c646721177390fffd410164b21",
+            "input-view.png": "627e847f300a68fb8bbb739682c33b4ca05fee0e41103a39e24797693e806cc2",
+            "native-view.png": "c997088cdfa703dcaa8886d0c8763e40f1eb8a6b3e9c3b1ff58f139cb43fdd2e",
+            "spots-native.png": "335128628a173149c7e46456293759c05c26ce5641cef0a7bd614811666d1068"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-identity-1",
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "native_introduced_error_reduction": null,
+          "mean_skin_change": 0.3112737834453583,
+          "identity_or_unchanged_skin_mae": 0.3112737834453583,
+          "unchanged_gradient_mae": 0.11696628832692497,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 138407,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "0d5c8ffff1eaa7348742ddbc4269bc8b6f5d4eb4613abb107737a8dd911934c7",
+            "fusion-view.png": "d153dcdd2fc06cb7bad0509788b7b4840832c35cb3d6f1fc3a20dcd05ba220f9",
+            "fusion.png": "1a93cf554cb8c3de0f47423dd63d8318cd6c719f1dcbd2716a75f498d636eb52",
+            "input-view.png": "faaeeebae742f5603721b121cc1925db67f0bd6d5f88526051795157d4f0764e",
+            "native-view.png": "5273caed1b765ee272aed14301559f0667f158cf504fc06eddbfd477dc36c733"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_mae_before": 3.895739793777466,
+          "introduced_mae_after": 3.4000372886657715,
+          "introduced_error_reduction": 0.12724220080187676,
+          "native_introduced_error_reduction": 0.291750563971653,
+          "mean_skin_change": 0.33715495467185974,
+          "identity_or_unchanged_skin_mae": 0.33100301027297974,
+          "unchanged_gradient_mae": 0.12457275076977777,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 147211,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "c28ca5c2ce7bb019971d84e0db9900c4bd3236f739451387efe8b493c0f682fc",
+            "fusion-view.png": "593f813aececf3cb9b6276a4c594599269d6bca44d79df6e775a166629cb334a",
+            "fusion.png": "17b328b0980dd9a06624929244d7641b09a6aa62f5fd0fa7385bd3819c898030",
+            "input-view.png": "e5dea2642499341c028a374827862670cff9eaf387d42ed8f60afc696727818e",
+            "native-view.png": "48d2e741cb2436097311434909722ec689dbb521186c830bed2439e034c94b18",
+            "spots-native.png": "07e9de8697fc249c63b23ca9f3b0f67f40fc4dc0257aa6d268c7cd401e1094c7"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_mae_before": 6.023169040679932,
+          "introduced_mae_after": 5.246263027191162,
+          "introduced_error_reduction": 0.12898625428601085,
+          "native_introduced_error_reduction": 0.2824792556324066,
+          "mean_skin_change": 0.3116900622844696,
+          "identity_or_unchanged_skin_mae": 0.3079046905040741,
+          "unchanged_gradient_mae": 0.11457833245912072,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 141672,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "dbf03f35f66a9af23dbcc151d9ca9d9d7ae1d655ee6d73b9b4e64e49bb15b689",
+            "fusion-view.png": "9f62174621a624b248f43169bc7f2797a7ab1023aa29bd98c40e9fa510dcc264",
+            "fusion.png": "1b6300970aeb7793fda39490aee7fbb7ecc906a394eefae822b14e58e7fc0c96",
+            "input-view.png": "16d99756df63fe4a5b9aba7ede560a63229b940791eb5cf24b119fbbe3b62410",
+            "native-view.png": "ee24a1cfe2193fbd30d7f2e9e873ab899d23ae38125f38ddc7b5da150659b706",
+            "spots-native.png": "8e2bbaed33a7a02aa9652e85777b876889f04a767ed0a792ff5271b069c9cefc"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_mae_before": 3.892134428024292,
+          "introduced_mae_after": 3.5508179664611816,
+          "introduced_error_reduction": 0.08769390366004592,
+          "native_introduced_error_reduction": 0.16009199502964666,
+          "mean_skin_change": 0.45305386185646057,
+          "identity_or_unchanged_skin_mae": 0.3854696452617645,
+          "unchanged_gradient_mae": 0.13511007154133947,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 183950,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "27f6309d75001fcb036c5c5e01b97250ccd6c100f2509a53c378569f0cb850d6",
+            "fusion-view.png": "38e88e90a6a9697ffc2a9c26d94276aee055fca2aff1c96b8a3da9b98771e5d8",
+            "fusion.png": "24d3ff9960190707e338a03c4973e8fb3d4260fa4a53588ac7eb92f0615782cf",
+            "input-view.png": "898410d7d2251858d4b0cde75b989989fb54eebea35b0207a4b56ef5d36127f7",
+            "native-view.png": "5bbacb4c827f58c29942a5ce2446d5caaa4681e633321f66f2e24ab138b8e318",
+            "spots-native.png": "27203b04f5f3a4db214968d29d26a6edfaa3c00e0779af81574edef3fd55be17"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_mae_before": 6.003114700317383,
+          "introduced_mae_after": 4.636013031005859,
+          "introduced_error_reduction": 0.22773205869933577,
+          "native_introduced_error_reduction": 0.11276470986327913,
+          "mean_skin_change": 0.37400010228157043,
+          "identity_or_unchanged_skin_mae": 0.3192191421985626,
+          "unchanged_gradient_mae": 0.11740432526936725,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "gated-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "context_gate_pixels": 156796,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Gate uses neural correction amplitude, not calibrated blemish confidence."
+          },
+          "files_sha256": {
+            "context-view.png": "84bc7d0611bda82437c0d754e94945a9e740624aa1392f4fdd89b73845dad7cc",
+            "fusion-view.png": "45561ec24946e8d89a74b69614edf7c83120a3951148dc33b644a3e2f1fac6b3",
+            "fusion.png": "5d35e6e37390b0dc6240ccbc7ab7079092814413b6d54d6ebfcfac92b2a05769",
+            "input-view.png": "e9d50c09d23021822e2d058ceac13a5c855d0c6d46e457c0d261e43230f9ff96",
+            "native-view.png": "18889d30fe8739d52813ae9be68cecc94daf8627a2fe9e9e8515f2a5c9a26445",
+            "spots-native.png": "69dd2641031dd48f9f0d6f79685bd28f61694cc76fab3b0185fd7b77404428f3"
+          }
+        }
+      ],
+      "statistics": {
+        "mean_introduced_error_reduction": 0.21471525778462147,
+        "worst_introduced_error_reduction": 0.08769390366004592,
+        "mean_identity_change_rgb8": 0.3176490515470505,
+        "worst_identity_change_rgb8": 0.3240243196487427,
+        "mean_unchanged_skin_error_rgb8": 0.3562873750925064,
+        "cases_improved_over_native": 3,
+        "by_radius_scale": {
+          "1": 0.17407758826379774,
+          "3": 0.25535292730544523
+        }
+      },
+      "exploratory_gate_passed": false,
+      "source_hashes": {
+        "scripts/benchmark_retouchformer_fusion.py": "bd018c3f1b36bcc4c5879e0422f717dc725af8d7b9418fa018db6ca999e4bd15",
+        "beautystudio/retouch_fusion.py": "2a3e95444c2397128afbdeb874dc5298a697383161474d94fa8346d94b7b3ace",
+        "beautystudio/retouch_dominance.py": "dd426a298f23c9da5eadfa25cb259f4438c355dbda0635a752d2661924733c98"
+      },
+      "new_inference_calls": 0,
+      "training_performed": false,
+      "production_enabled": false,
+      "limitation": "Exploratory recombination of already evaluated face-scale outputs; not independent validation. Amplitude is not confidence; no real-defect or professional targets."
+    },
+    {
+      "report_sha256": "622612ce902fd04e7d6c3fc62e88bde99587119ebec96ff43e68e9cafd8e6fa1",
+      "protocol": "retouchformer-fusion-v1",
+      "plan_sha256": "84df4e890d4507e3696bd1707e6f67995005cab182f8ddc611da095d6490511c",
+      "source_study_report_sha256": "a99189c5d5f21b31abd48c725878df1b25ce9f0e98152d715c7a706aac7470e9",
+      "rows": [
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-identity-1",
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "native_introduced_error_reduction": null,
+          "mean_skin_change": 0.3182990550994873,
+          "identity_or_unchanged_skin_mae": 0.3182990550994873,
+          "unchanged_gradient_mae": 0.11082864229455336,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 85115,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "8a824794e85610520d99e1b02976e1fc9da3492788a77c64dd5f7d761c124bcb",
+            "fusion-view.png": "5a1078a18f2571378af6e0552b337ead3c32968419805ba3a20ddb3e9e1b549c",
+            "fusion.png": "cd9c2a7c3a748ca8ad9414663731207d2228a80cf77e34664d327443ae4db7fc",
+            "input-view.png": "c7e9b02ab7286c5f459abc549d9fb79d00df156c95a6bddf8446d25871ef2244",
+            "native-view.png": "2e3b899c4bfe326f4b993937ac43000dce34ba10a27ab0bd36a6a76e5537a86b"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_mae_before": 3.973595142364502,
+          "introduced_mae_after": 3.072218418121338,
+          "introduced_error_reduction": 0.2268416111729985,
+          "native_introduced_error_reduction": 0.4763446551896485,
+          "mean_skin_change": 0.4028911888599396,
+          "identity_or_unchanged_skin_mae": 0.39103370904922485,
+          "unchanged_gradient_mae": 0.12829147859461418,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 110319,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "06cb0963af143afeb7feb18903a934cf1d58964b0c0d3849e290aa8f46b1117f",
+            "fusion-view.png": "200aeae757fab6444a79fbd8c1c05d0570d57ca85d5322526249fdd31438eb9b",
+            "fusion.png": "6771409487c042332e1acae3906a5d42b646774c273d8044895b1b7adea7ba9b",
+            "input-view.png": "ad1b1225ea2a734c7672d4c673a2b3dd61d343c538f947f39996db6aa958d9a8",
+            "native-view.png": "a31800ef1c0403c78b252f4baf91915520631b743a10a9733f7bc8737a2ec656",
+            "spots-native.png": "0141b7b8f45439b680326eef364fb9eada681519ff028da2f40e6564b8609eb5"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_mae_before": 5.405325889587402,
+          "introduced_mae_after": 3.813811779022217,
+          "introduced_error_reduction": 0.2944344417107233,
+          "native_introduced_error_reduction": 0.3052482006106323,
+          "mean_skin_change": 0.3381544053554535,
+          "identity_or_unchanged_skin_mae": 0.33092987537384033,
+          "unchanged_gradient_mae": 0.11468716477898051,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 91364,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "bf2c16ac7059d29b5d8d1058e002988678862fcaeebae32c583aea406fc4603c",
+            "fusion-view.png": "dbdaa6068352b8d78e4c4109a894e6b4f858b631bf51b6f695501605403a163f",
+            "fusion.png": "30f668ff3b5963f0ab2173933b3df2665d869560032ecbe2a540c4d26c03618d",
+            "input-view.png": "a5a4bb951502da8d1e1dc508a09a97e8dc9f77a058350ed66edaf14177183226",
+            "native-view.png": "23e1a11a6e5721519a77511f988d2be879326c0e45824a0b3a97d303b62cd288",
+            "spots-native.png": "5fb7a452245d27da41531370143b970051d379e05819836459a563b7c132fd0c"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_mae_before": 3.9841034412384033,
+          "introduced_mae_after": 2.9063808917999268,
+          "introduced_error_reduction": 0.2705056646580144,
+          "native_introduced_error_reduction": 0.20903697851553704,
+          "mean_skin_change": 0.5311403870582581,
+          "identity_or_unchanged_skin_mae": 0.4395170509815216,
+          "unchanged_gradient_mae": 0.13262192694204522,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 138590,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "62d00d88ebecbbb43f98e651fd67f4af8da52976f94def8b54f2135a4a0654ad",
+            "fusion-view.png": "299f46e1cdde9f1333a3a5b87682c2eee4550aae22b67a60d926f20bd13b5ce6",
+            "fusion.png": "80cdeddeb204a767e273dbf1bff247ed93f4e263a71c96ed7e376fc8f9f0ad59",
+            "input-view.png": "cbcada43349ec621c4de1d52b0cba8a75ecfd6aa24ae282c84ea9514e239c963",
+            "native-view.png": "500446d5ac9aef631266c8d78f24b426acebf4dea717584beec69e12c499c65e",
+            "spots-native.png": "b11066b2b77d02d401b73ee2e719b4a97b6ebe8887e9e48e85f0e46a24469359"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_mae_before": 5.413014888763428,
+          "introduced_mae_after": 3.058229684829712,
+          "introduced_error_reduction": 0.43502285737692714,
+          "native_introduced_error_reduction": 0.06015055609560149,
+          "mean_skin_change": 0.37946853041648865,
+          "identity_or_unchanged_skin_mae": 0.32005128264427185,
+          "unchanged_gradient_mae": 0.11294488889832653,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 92704,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "c2b2641f0cdfa14a2c87250e2e92f5f1fcdb3d239f4bfcaf809644bd7a7a878d",
+            "fusion-view.png": "0e009441cdadaa4074c39d767928212c0d316e6c48502d6d977e686d7b329ca0",
+            "fusion.png": "91f0810e6620db17e6c2b55883678da6a2375266a85cedce65fd8a7c500121df",
+            "input-view.png": "17579ec65524f289ec9db17c9993a437df81aa937132e98a7be33cc2cdd5909b",
+            "native-view.png": "f049f9770eadcacacb671f6b93032feb36cab2a07b53c2a8b2560372032813ad",
+            "spots-native.png": "5a4c95f1a73e854425398d8a93be0a3c0f232f4b1db2ee23a115be6b3ad7cc00"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-identity-1",
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "native_introduced_error_reduction": null,
+          "mean_skin_change": 0.30812638998031616,
+          "identity_or_unchanged_skin_mae": 0.30812638998031616,
+          "unchanged_gradient_mae": 0.1167615596963423,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 136869,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "d79e34702752bba13d3cbec39a4c386fba1f40ab9e6744ee8039513eb70dbbf5",
+            "fusion-view.png": "72d63284d07fba3b21e50fbbc1c70bf5b79c0676a46492cd0725650a6b43d96e",
+            "fusion.png": "eb033bf370d8d43d6e6394e7ee5f2f451b7887b83b3a627ae99a5f816c80787e",
+            "input-view.png": "bc8077925482f8120e8452ab965316bad069860e76cd15249ee238aa2756ce7a",
+            "native-view.png": "b0f0c56c57a72cac2d083603016933019cb60ca27d253585ebde79c9682e9bdb"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_mae_before": 3.895739793777466,
+          "introduced_mae_after": 2.988041877746582,
+          "introduced_error_reduction": 0.23299757275388855,
+          "native_introduced_error_reduction": 0.291750563971653,
+          "mean_skin_change": 0.3348081707954407,
+          "identity_or_unchanged_skin_mae": 0.32766106724739075,
+          "unchanged_gradient_mae": 0.12430855800906064,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 144738,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "1189a6f8100872fa3573e8978b8ebf7d34b3a32de4084c474aec9119ece57638",
+            "fusion-view.png": "6f39b6ab22b6aea4f1decfee71626aabe90d9bafe828fa5723aa7d43e6e2f152",
+            "fusion.png": "a546ad6a077bc95de2759f7e4124aaffce020fa0bff39d2f60439fca3b77d4d4",
+            "input-view.png": "17373b379dd9225d0d320f8b991f022f6468695186a10b556e4d334e6f77b41e",
+            "native-view.png": "8f72e870241ad29d90f3182798431d8af42d34b2c11b2efeea1bd0d348945dcb",
+            "spots-native.png": "5f90190445ff101668889fd490b55dbc20cd5a734f43d37ac9cb83a1ce86969c"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_mae_before": 6.023169040679932,
+          "introduced_mae_after": 4.466928482055664,
+          "introduced_error_reduction": 0.2583757068934246,
+          "native_introduced_error_reduction": 0.2824792556324066,
+          "mean_skin_change": 0.30946749448776245,
+          "identity_or_unchanged_skin_mae": 0.304409384727478,
+          "unchanged_gradient_mae": 0.11437864470656935,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 139819,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "13928ae86fbf2304712f52c68f2493bfb28590f3943e1b31503a14d8ef7409fd",
+            "fusion-view.png": "e9d5e7be8373814cd17e4d7a5792d9c6b3df21f541bc6cf117123069ab1c80ee",
+            "fusion.png": "ca72eefda02671a46ceb94c8e9617d113281acbd52cab65e4b2034e5d80e36ee",
+            "input-view.png": "abd8879ea9f82b658b8d0752fdf9bb0b629d574d1825a854cec8686ecda415ce",
+            "native-view.png": "8d21ea503bb797c47bbce9057da561ae87b1c12f0de4c414a32fc514daf05c4d",
+            "spots-native.png": "89764bd32c74b0d35ef247008985af399becfe6edd961173a41a6c7c6c36d63a"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_mae_before": 3.892134428024292,
+          "introduced_mae_after": 3.5746023654937744,
+          "introduced_error_reduction": 0.08158301528441858,
+          "native_introduced_error_reduction": 0.16009199502964666,
+          "mean_skin_change": 0.4503523111343384,
+          "identity_or_unchanged_skin_mae": 0.3818480372428894,
+          "unchanged_gradient_mae": 0.13496489887660135,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 182405,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "08682284d724fcc48538ce81971d518cd988493061e3945251bd71feff682648",
+            "fusion-view.png": "c2a0d3d53ddde0b9d553c48802da730faf48991868f628099ea8060addbd3d8c",
+            "fusion.png": "d775ff27364931ad4ebe320e46559aa731be2364e103d086699a3d2ab37c0694",
+            "input-view.png": "b774fd31527c001f3a5f0ff8e40d534c12e8d6ca76a338c4e5812cf64da36fba",
+            "native-view.png": "ff54a65ffb291bacd7c96cd2cb50e7b7c6bf82cc0c966fa1a858f123f06ad18a",
+            "spots-native.png": "db7c35278ab78c8febf4996874b155e113a1038fd3bf6e4e8da924fb88daadb3"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_mae_before": 6.003114700317383,
+          "introduced_mae_after": 4.419188499450684,
+          "introduced_error_reduction": 0.26385073081861277,
+          "native_introduced_error_reduction": 0.11276470986327913,
+          "mean_skin_change": 0.373598575592041,
+          "identity_or_unchanged_skin_mae": 0.3157133162021637,
+          "unchanged_gradient_mae": 0.11720048908170155,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 155138,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "08a0a657920b4fb34a4b292dea6c9c65d6f4afddbed978f69ef7e4b1ca8e868b",
+            "fusion-view.png": "33c8d19a6c00436b6a453c955507db9feb5ed0e07281d0694f02a0e7d332de58",
+            "fusion.png": "ee467f669490b329bc9a4f6f4b95bc8d48894c6a03e537dcd5f0c04cac5d59ab",
+            "input-view.png": "8adc4e62f2ed0e8c4bf4bf77308c1c7cc15f265b3e6e53c7ec0dae0a2d308b14",
+            "native-view.png": "7aee0d354fa56c437e9c7ceb4add61793453d1f913fa077f8c7a00d9aa172ab8",
+            "spots-native.png": "4f7c2d7be10d610331a8f7abd56bb0fd0e4442e331761b1ce29249b946e67052"
+          }
+        }
+      ],
+      "statistics": {
+        "mean_introduced_error_reduction": 0.25795145008362597,
+        "worst_introduced_error_reduction": 0.08158301528441858,
+        "mean_identity_change_rgb8": 0.31321272253990173,
+        "worst_identity_change_rgb8": 0.3182990550994873,
+        "mean_unchanged_skin_error_rgb8": 0.35139546543359756,
+        "cases_improved_over_native": 3,
+        "by_radius_scale": {
+          "1": 0.2531623331327587,
+          "3": 0.2627405670344932
+        }
+      },
+      "exploratory_gate_passed": true,
+      "source_hashes": {
+        "scripts/benchmark_retouchformer_fusion.py": "bd018c3f1b36bcc4c5879e0422f717dc725af8d7b9418fa018db6ca999e4bd15",
+        "beautystudio/retouch_fusion.py": "2a3e95444c2397128afbdeb874dc5298a697383161474d94fa8346d94b7b3ace",
+        "beautystudio/retouch_dominance.py": "dd426a298f23c9da5eadfa25cb259f4438c355dbda0635a752d2661924733c98"
+      },
+      "new_inference_calls": 0,
+      "training_performed": false,
+      "production_enabled": false,
+      "limitation": "Second exploratory fusion, designed after observing v1 regressions on small artificial spots. Same images and controls, not independent validation. Amplitude is not confidence; no real-defect or professional targets."
+    },
+    {
+      "report_sha256": "9ec3b5c5cef23fae9a0eb03accc55a4ed2b7bdf767e5b6d6df9999cb2e7d448a",
+      "protocol": "retouchformer-fusion-v1",
+      "plan_sha256": "c12d8424697809af7ac7dcfd655cf51032dbb28d0d85dd0a2f937b6b511506ad",
+      "source_study_report_sha256": "2e5ed27082453097e9d6d4f8491f62ddc35f0e6ee5cfb25b11b2b16403aae60b",
+      "rows": [
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-identity-1",
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "native_introduced_error_reduction": null,
+          "mean_skin_change": 0.3182990550994873,
+          "identity_or_unchanged_skin_mae": 0.3182990550994873,
+          "unchanged_gradient_mae": 0.11082864229455336,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 85115,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "ea467f881e4b737ee800b0a92cad1a7f0623ea9b1181297b4f5e83e4357ef940",
+            "fusion-view.png": "b8a6859395e490dc19a58ad65db761ea20f3403f2b397af3781f2af6c6a702d7",
+            "fusion.png": "cd9c2a7c3a748ca8ad9414663731207d2228a80cf77e34664d327443ae4db7fc",
+            "input-view.png": "ff465bca32ade2ff17172027efee9b77696f0dc27d13aa1f952f2beb219ca9a7",
+            "native-view.png": "66d2533162171bef7815dbebe7b9381091eecf53a706fe61bde48ff8d2fe4720"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-red_spots-1",
+          "introduced_mae_before": 4.258498668670654,
+          "introduced_mae_after": 2.219940662384033,
+          "introduced_error_reduction": 0.4787034504164782,
+          "native_introduced_error_reduction": 0.544227150132033,
+          "mean_skin_change": 0.41275039315223694,
+          "identity_or_unchanged_skin_mae": 0.4029475450515747,
+          "unchanged_gradient_mae": 0.13243678353071883,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 116325,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "bb7544147764cea748b48a4805babefab5f5f9099f598f63598098b3c795adbf",
+            "fusion-view.png": "52895d651505bf5b727974517b438ed65576fbc6557272aeaf993605a54835b7",
+            "fusion.png": "f2106673390f700b2a1a5ef75b783773643a7bb73c69dfd9d26276ffaa470f81",
+            "input-view.png": "aed3bca1b1585e0d6e6d4fdd229a9fb746cf835b09ad477d80bee4b2891453e7",
+            "native-view.png": "e62e9b24b004bd79876ebde83c0c9351e4298208868d9b8ee0514bec6268a781",
+            "spots-native.png": "d2eed83da9cf2ca527e411e173e4129ee5fac506a92b6b50868de92964607b37"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "directory": "first-rgb8-bright_core-1",
+          "introduced_mae_before": 5.411818504333496,
+          "introduced_mae_after": 3.348391532897949,
+          "introduced_error_reduction": 0.38128162830724355,
+          "native_introduced_error_reduction": 0.35872683557183527,
+          "mean_skin_change": 0.3410774767398834,
+          "identity_or_unchanged_skin_mae": 0.33402958512306213,
+          "unchanged_gradient_mae": 0.11363770924864651,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 97921,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "0b9c308001efe50723f3dcc92ab9a6f813f262262fe5a6f9a57765d0711d886e",
+            "fusion-view.png": "58713fbe59e6edce44743a07bab077367a6c4ee85815378a2fc35ca8aef95796",
+            "fusion.png": "cf50fecfb57f207203ae268ff69d13c961c50bcf40a0c970b78817d466cd7946",
+            "input-view.png": "7e7154e4b0dfcaf34cc370cf30eaaa02c0e017fef246be7e673090478df3cb17",
+            "native-view.png": "38bbd6f388ada53a7d036f15686606e9e3e77d6e8e66b3ac8d94953279faf02f",
+            "spots-native.png": "9376bb7c6379af21b9626eb2bda26f7e7162ff409bf26fcc7b6acf42db7ac31a"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "directory": "first-rgb8-red_spots-3",
+          "introduced_mae_before": 4.28163480758667,
+          "introduced_mae_after": 2.889061689376831,
+          "introduced_error_reduction": 0.3252433196176202,
+          "native_introduced_error_reduction": 0.17317703649496352,
+          "mean_skin_change": 0.4979269504547119,
+          "identity_or_unchanged_skin_mae": 0.41519999504089355,
+          "unchanged_gradient_mae": 0.12558286747035352,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 132517,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "0a1fa7963eb633c90318516bcedb5ccf50e8c1fc0737f0a376689d0f3c0b28d7",
+            "fusion-view.png": "dc9fa22f8a64ee18b124b1c7b7322decb2e7e02aa02e43fb595e337f594f7f20",
+            "fusion.png": "296ef77312115edbfb653963ed804d412930e5fd66416718c959065c68d73135",
+            "input-view.png": "da630799f37aeb6cb0f4311c18c3ffc78afc4262d2da9a9b667ccc04428bdf89",
+            "native-view.png": "3b62169ddbbd43bcdc8fa4666b660f338cec05cd6d113d02ea389f37c0f462af",
+            "spots-native.png": "fb368d0a55ce9db5d397ac4a85c807983130e7602c65c27ea010a81c3d66eb29"
+          }
+        },
+        {
+          "source": "first-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "directory": "first-rgb8-bright_core-3",
+          "introduced_mae_before": 5.4148850440979,
+          "introduced_mae_after": 2.7604758739471436,
+          "introduced_error_reduction": 0.49020600595094843,
+          "native_introduced_error_reduction": 0.06477470573062993,
+          "mean_skin_change": 0.3857942521572113,
+          "identity_or_unchanged_skin_mae": 0.3107214570045471,
+          "unchanged_gradient_mae": 0.10750311809369598,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 93179,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "de9a80de0c7d006e7d36af4fbbd9ebd1110e7748e125a357e4edd3107ed76cbe",
+            "fusion-view.png": "8d5f5025b667948b28ac5ba597b0cf076d66d47fe0ca9d75a74d112bf612ba52",
+            "fusion.png": "961463d59cd5401270a88f4eaa294d88d6dc5badcfeb416c30f387e95b0f8640",
+            "input-view.png": "5a6d0fdf1d322e47eca49c41650e5b6663e93f52b66c6457ef1a804da70b7c92",
+            "native-view.png": "9f3a5e2e83b35504910431872c5e4df31c6aec74d1c10dc427610aeea57df903",
+            "spots-native.png": "c8491fd8996bc4c673bb891ded9856ad716d9618f3b1485ca5334e8c812248c3"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "identity",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-identity-1",
+          "introduced_mae_before": 0.0,
+          "introduced_mae_after": 0.0,
+          "introduced_error_reduction": null,
+          "native_introduced_error_reduction": null,
+          "mean_skin_change": 0.30812638998031616,
+          "identity_or_unchanged_skin_mae": 0.30812638998031616,
+          "unchanged_gradient_mae": 0.1167615596963423,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 136869,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "b60f76589033c3c36bc4648ea1c263124d918642bf56d878804766af83c250b0",
+            "fusion-view.png": "7cd648efeb13972b830015fdb09154fa5764187a89c75d8c44b561fa4d8e0329",
+            "fusion.png": "eb033bf370d8d43d6e6394e7ee5f2f451b7887b83b3a627ae99a5f816c80787e",
+            "input-view.png": "467e12e9840ee64ba057f7b3bdfec77bc1482cbfea4c524437176e4f2ab61f2b",
+            "native-view.png": "78ad0944440183306c463e204ce9ee6fadf34a3f174d387fb1531f748b575151"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-red_spots-1",
+          "introduced_mae_before": 3.94492244720459,
+          "introduced_mae_after": 3.593803882598877,
+          "introduced_error_reduction": 0.0890051881386208,
+          "native_introduced_error_reduction": 0.30620999233419344,
+          "mean_skin_change": 0.3175549805164337,
+          "identity_or_unchanged_skin_mae": 0.3138791620731354,
+          "unchanged_gradient_mae": 0.12175275328027035,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 137540,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "42f7344a728dedd59e5cfe91f1186a3257f44e0b76210b749b61c4d6e40ddfc6",
+            "fusion-view.png": "791efd967ac94b4fbb89eae6a5cbba42d1d1ed834304145882fbcda0e5535a63",
+            "fusion.png": "3f9bb2ae50235a0680bf2d7b85430b4c354d65a3eb884171bbe97244a1043917",
+            "input-view.png": "35174ec80172df773d1ed9959a6ac76fb483cf491e2e7bf8be931973042ab474",
+            "native-view.png": "0cbb0d1fc6d20ec148dbf4e003e78c88cbb1b94402af58c188e90accd7d27b53",
+            "spots-native.png": "008eeb080fd30ad30da4e9924eaa17f0cea4d2dc14ec80fbefc9ca70c5b05ed8"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 1
+          },
+          "directory": "second-rgb8-bright_core-1",
+          "introduced_mae_before": 7.529546737670898,
+          "introduced_mae_after": 6.547332286834717,
+          "introduced_error_reduction": 0.13044801832786135,
+          "native_introduced_error_reduction": 0.24836174727705163,
+          "mean_skin_change": 0.30567142367362976,
+          "identity_or_unchanged_skin_mae": 0.30071356892585754,
+          "unchanged_gradient_mae": 0.11715836213888571,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 132991,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "f258ea1646e275161035cbcd867c994cde42c75bfcc36047fe0159e75dfc6949",
+            "fusion-view.png": "6062cecf279a8aa148989127cfea04357cf73081c155ac829c238f4ade67c68a",
+            "fusion.png": "6dd4869f080b59169f853a9d69819c74ae8e6612abbc37ab7b2764080b25126f",
+            "input-view.png": "ae046b9d703dafbe85b38ae46b9f13a31861868b3972f5efc84794ca1c6ed8b1",
+            "native-view.png": "98651f9c41b9e2b504c038e62922d3a573c5fc6c0937642e0064a6f6498a39d5",
+            "spots-native.png": "6b54891ade039588a2b51a53d3ac623392a787b854088dec35bcef7a224a087c"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "red_spots",
+            "radius_scale": 3
+          },
+          "directory": "second-rgb8-red_spots-3",
+          "introduced_mae_before": 4.026327610015869,
+          "introduced_mae_after": 3.436530351638794,
+          "introduced_error_reduction": 0.14648516352963903,
+          "native_introduced_error_reduction": 0.1132742510766157,
+          "mean_skin_change": 0.36886999011039734,
+          "identity_or_unchanged_skin_mae": 0.3357497751712799,
+          "unchanged_gradient_mae": 0.12442177312172256,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 164340,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "8fd52f7f6d3826d22232fd037ae9d8ec1b7ff5ecc5167a808a87f01db314bf00",
+            "fusion-view.png": "007364d145592d2a5f6a4a8e8f82da3bef091ce1674a3652d21c5a1a310cbea0",
+            "fusion.png": "de3a77f84526626b224b6700efdcdeef2a04917156d179f787df002ba76eba3a",
+            "input-view.png": "0871cbcf683c1115371c8606a5754d973923b1d1ca0c3ba780492f2cab53bd2a",
+            "native-view.png": "9d759674ec270c04d34fe196db6cda75055ee88058574e56ddfd1185300d56ec",
+            "spots-native.png": "f1aacb3b3d1b3394d5741d5e4b0bd254eb7cbef7fc44611e9f230afe206f282c"
+          }
+        },
+        {
+          "source": "second-rgb8",
+          "control": {
+            "variant": "bright_core",
+            "radius_scale": 3
+          },
+          "directory": "second-rgb8-bright_core-3",
+          "introduced_mae_before": 7.380092144012451,
+          "introduced_mae_after": 5.986757278442383,
+          "introduced_error_reduction": 0.18879640502869544,
+          "native_introduced_error_reduction": 0.09488734216677142,
+          "mean_skin_change": 0.3110444247722626,
+          "identity_or_unchanged_skin_mae": 0.2773066759109497,
+          "unchanged_gradient_mae": 0.10840795994352606,
+          "outside_max_error": 0,
+          "protected_max_error": 0,
+          "inference": {
+            "method": "dominant-neural-scale-fusion-v1",
+            "gate_low_rgb8": 1.0,
+            "gate_high_rgb8": 4.0,
+            "dominance_ramp_rgb8": 2.0,
+            "context_gate_pixels": 132454,
+            "source_rgb_resampled_for_output": false,
+            "strength": 1.0,
+            "limitation": "Correction amplitude is not defect confidence; this heuristic needs independent quality evaluation."
+          },
+          "files_sha256": {
+            "context-view.png": "253af5ff86c5f243944b1da95d52738f0410abd5a682aa04b190d225d6a581c8",
+            "fusion-view.png": "5015cc573e93eb78b402080677f19a426c831607f6e0244dbacc5e4954c50c43",
+            "fusion.png": "44c98fd7fcf61e44c1d7e0b38babaf5f987926848ec3411af0d9d6117336f237",
+            "input-view.png": "214aa89c1623d5bddec1ccd9ff87c715821bf84b66ca80cbd5f6f419fd40ec13",
+            "native-view.png": "701e4652b29348257708720071f0b760af4b7050c3e2afd20e13dc7f0e54658b",
+            "spots-native.png": "dfda502ca32365ea3074cf8ac30b2199d9fd41c1dae9f6dc273aa6187045e1cf"
+          }
+        }
+      ],
+      "statistics": {
+        "mean_introduced_error_reduction": 0.2787711474146384,
+        "worst_introduced_error_reduction": 0.0890051881386208,
+        "mean_identity_change_rgb8": 0.31321272253990173,
+        "worst_identity_change_rgb8": 0.3182990550994873,
+        "mean_unchanged_skin_error_rgb8": 0.3363184705376625,
+        "cases_improved_over_native": 5,
+        "by_radius_scale": {
+          "1": 0.269859571297551,
+          "3": 0.28768272353172575
+        }
+      },
+      "exploratory_gate_passed": true,
+      "source_hashes": {
+        "scripts/benchmark_retouchformer_fusion.py": "bd018c3f1b36bcc4c5879e0422f717dc725af8d7b9418fa018db6ca999e4bd15",
+        "beautystudio/retouch_fusion.py": "2a3e95444c2397128afbdeb874dc5298a697383161474d94fa8346d94b7b3ace",
+        "beautystudio/retouch_dominance.py": "dd426a298f23c9da5eadfa25cb259f4438c355dbda0635a752d2661924733c98"
+      },
+      "new_inference_calls": 0,
+      "training_performed": false,
+      "production_enabled": false,
+      "limitation": "New artificial placement seed on the same two photographs. Not independent subjects; identity controls are repeated, not new evidence. Amplitude is not confidence; no real-defect or professional targets."
+    }
+  ],
+  "fusion_v1_refactor_full_outputs_and_spot_sheets_byte_identical": true,
+  "fusion_v1_refactor_preview_pixels_identical": true,
+  "preview_icc_creation_dates_differed": 40,
+  "identity_repeats_identical": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "new_placement_size_checks": {
+    "1": {
+      "fusion": 0.269859571297551,
+      "native": 0.36438143132877837,
+      "nonregression": false
+    },
+    "3": {
+      "fusion": 0.28768272353172575,
+      "native": 0.11152833386724514,
+      "nonregression": true
+    }
+  },
+  "new_placement_gate_passed": false,
+  "repeat_audits": [
+    {
+      "report_sha256": "00da69d3f9ef14c3c9f11151a6b0010eb18df6b585941da15071033619b05637",
+      "protocol": "retouchformer-repeat-audit-v1",
+      "input_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "crop_xy": [
+        2300,
+        800
+      ],
+      "dtype": "uint16",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "initial_state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+      "initial_cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+      "requested_device": "cuda",
+      "force_fallback": false,
+      "fallback": null,
+      "forward_calls": [
+        "cuda",
+        "cuda",
+        "cuda"
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "device": "cuda",
+          "seconds": 2.728396899998188,
+          "output_sha256": "cb5273842b45d6f96215ddc7c30824d881ba4e4ba3cafcb01007fe080795af66",
+          "output_file": "prediction-1.npy",
+          "raw_max_difference_from_first": 0.0,
+          "raw_mean_difference_from_first": 0.0,
+          "native_max_difference_from_first": 0,
+          "native_changed_channels": 0,
+          "state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+          "cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+          "modules_in_training_mode": 0,
+          "forward_calls_so_far": [
+            "cuda"
+          ]
+        },
+        {
+          "index": 2,
+          "device": "cuda",
+          "seconds": 0.5566097999981139,
+          "output_sha256": "cb5273842b45d6f96215ddc7c30824d881ba4e4ba3cafcb01007fe080795af66",
+          "output_file": "prediction-2.npy",
+          "raw_max_difference_from_first": 0.0,
+          "raw_mean_difference_from_first": 0.0,
+          "native_max_difference_from_first": 0,
+          "native_changed_channels": 0,
+          "state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+          "cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+          "modules_in_training_mode": 0,
+          "forward_calls_so_far": [
+            "cuda",
+            "cuda"
+          ]
+        },
+        {
+          "index": 3,
+          "device": "cuda",
+          "seconds": 0.5623598000020138,
+          "output_sha256": "cb5273842b45d6f96215ddc7c30824d881ba4e4ba3cafcb01007fe080795af66",
+          "output_file": "prediction-3.npy",
+          "raw_max_difference_from_first": 0.0,
+          "raw_mean_difference_from_first": 0.0,
+          "native_max_difference_from_first": 0,
+          "native_changed_channels": 0,
+          "state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+          "cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+          "modules_in_training_mode": 0,
+          "forward_calls_so_far": [
+            "cuda",
+            "cuda",
+            "cuda"
+          ]
+        }
+      ],
+      "strict_repeat_passed": true,
+      "network_attempts": [],
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "source_hashes": {
+        "scripts/audit_retouchformer_repeat.py": "3a505818e01c339a9bd58ad1f937400804cba03d472b3f0b7359cf68c5fbe3f3",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339"
+      },
+      "limitation": "Finite repeat audit on one engineering crop. A passing run does not explain an earlier unrecorded discrepancy or prove determinism on all machines/inputs."
+    },
+    {
+      "report_sha256": "9db5c7ce2a5d567ebb59136127cf30d79fa0ee1867ed841db64def50421a9fdd",
+      "protocol": "retouchformer-repeat-audit-v1",
+      "input_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "crop_xy": [
+        2300,
+        800
+      ],
+      "dtype": "uint16",
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "initial_state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+      "initial_cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+      "requested_device": "cuda",
+      "force_fallback": true,
+      "fallback": "CUDA execution failed: RuntimeError; using CPU.",
+      "forward_calls": [
+        "cuda",
+        "cpu",
+        "cpu",
+        "cpu"
+      ],
+      "rows": [
+        {
+          "index": 1,
+          "device": "cpu",
+          "seconds": 40.576975399999355,
+          "output_sha256": "f24f834fa9cea947764d0486f6c637fa2dd9c0582c2c9856a3aecec22125cd42",
+          "output_file": "prediction-1.npy",
+          "raw_max_difference_from_first": 0.0,
+          "raw_mean_difference_from_first": 0.0,
+          "native_max_difference_from_first": 0,
+          "native_changed_channels": 0,
+          "state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+          "cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+          "modules_in_training_mode": 0,
+          "forward_calls_so_far": [
+            "cuda",
+            "cpu"
+          ]
+        },
+        {
+          "index": 2,
+          "device": "cpu",
+          "seconds": 37.092601399999694,
+          "output_sha256": "f24f834fa9cea947764d0486f6c637fa2dd9c0582c2c9856a3aecec22125cd42",
+          "output_file": "prediction-2.npy",
+          "raw_max_difference_from_first": 0.0,
+          "raw_mean_difference_from_first": 0.0,
+          "native_max_difference_from_first": 0,
+          "native_changed_channels": 0,
+          "state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+          "cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+          "modules_in_training_mode": 0,
+          "forward_calls_so_far": [
+            "cuda",
+            "cpu",
+            "cpu"
+          ]
+        },
+        {
+          "index": 3,
+          "device": "cpu",
+          "seconds": 35.921971699994174,
+          "output_sha256": "f24f834fa9cea947764d0486f6c637fa2dd9c0582c2c9856a3aecec22125cd42",
+          "output_file": "prediction-3.npy",
+          "raw_max_difference_from_first": 0.0,
+          "raw_mean_difference_from_first": 0.0,
+          "native_max_difference_from_first": 0,
+          "native_changed_channels": 0,
+          "state_sha256": "3b4d254d6bc28d17e5f02a7f12351cc18faa7adb45b125353a3778012adee60b",
+          "cpu_rng_sha256": "9b1096d07686f05fceb4d79229a91d778060858095ebeaa5822581e3121a47c6",
+          "modules_in_training_mode": 0,
+          "forward_calls_so_far": [
+            "cuda",
+            "cpu",
+            "cpu",
+            "cpu"
+          ]
+        }
+      ],
+      "strict_repeat_passed": true,
+      "network_attempts": [],
+      "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+      "source_hashes": {
+        "scripts/audit_retouchformer_repeat.py": "3a505818e01c339a9bd58ad1f937400804cba03d472b3f0b7359cf68c5fbe3f3",
+        "training/retouchformer_native.py": "87420cb8d761bd92db6c3bf7f3f1474fc642b052e8647e0bf3718524c5e2ca2c",
+        "training/retouchformer_reference.py": "030db2c2fdac300e48fd07d349fdc8c9fcfbf7b7fd180f58137bacf515ccd339"
+      },
+      "limitation": "Finite repeat audit on one engineering crop. A passing run does not explain an earlier unrecorded discrepancy or prove determinism on all machines/inputs."
+    }
+  ],
+  "cross_device_comparison_rgb16": {
+    "normalized_max_difference": 0.0012359619140625,
+    "rgb16_max_difference": 81,
+    "rgb16_changed_channels": 678470
+  },
+  "earlier_fallback_failure_unexplained": true,
+  "browser_report_sha256": "3b9911002506f909b1b369c9faa803df56b359b07d6dac668b59423320576583",
+  "browser": [
+    {
+      "report": "retouchformer-face-scale-v1",
+      "images_loaded": 30,
+      "local_links": 41,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "retouchformer-face-scale-v2",
+      "images_loaded": 30,
+      "local_links": 41,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "retouchformer-fusion-v1b",
+      "images_loaded": 48,
+      "local_links": 19,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "retouchformer-fusion-v2",
+      "images_loaded": 48,
+      "local_links": 19,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "retouchformer-fusion-v3",
+      "images_loaded": 48,
+      "local_links": 19,
+      "javascript_errors": [],
+      "external_requests": []
+    }
+  ],
+  "new_photographs_acquired": false,
+  "training_performed": false,
+  "reserved_test_inferred": false,
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "limitations": [
+    "Two existing identities; the second seed changes artificial blemish placement, not the underlying photographs.",
+    "Fusions were designed after viewing development results. No real blemish targets or expert pore-preservation labels.",
+    "At inspected large white-core controls, some residual colored circles and uncorrected spots remain.",
+    "Three identical calls per device/fallback do not explain the earlier unrecorded failure or prove universal determinism.",
+    "Reference source redistribution permission remains unconfirmed; original code and weights remain excluded from the source ZIP."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-12-22",
+  "model_card_revision": "08c3930bb641abf786ba44ce92547507ebefbc16",
+  "model_card_declared_license": "CreativeML Open RAIL++-M",
+  "model_card_license_url": "https://huggingface.co/stabilityai/stable-diffusion-2/blob/main/LICENSE-MODEL",
+  "linked_original_raw_file_and_api_http_status": 401,
+  "author_repository_license": {
+    "url": "https://github.com/prs-eth/Marigold/blob/2bfbdeae5d10a50b71f1ba20c865d46e480f6010/LICENSE-MODEL.txt",
+    "sha256": "c6eb688db91701503e4378447f33a0bb23b05b9d7eae7e26bfe8153d49327b3e",
+    "finding": "The published file contains unfilled preamble and Attachment A placeholders. Do not interpret that omission as absence of the base model's restrictions."
+  },
+  "license_family_reference_only": {
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/LICENSE.md",
+    "sha256": "19b6998b569b53ac1fc2158a8a3202c8699a9a4605b47075715d9c96be7fb6d0",
+    "scope": "Official Stability AI RAIL++-M example, not substituted for the unavailable SD2 license and not a complete license clearance for Marigold."
+  },
+  "local_use": "Benign offline engineering evaluation on existing public NASA portraits; no training, medical interpretation, face identification or publication of model weights.",
+  "model_weights_redistributed": false,
+  "commercial_distribution_clearance_claimed": false,
+  "production_enabled": false,
+  "excluded_candidate": {
+    "name": "Ordinal Shading / Intrinsic",
+    "url": "https://github.com/compphoto/Intrinsic",
+    "reason": "Author README specifies academic use only. No weights or executable source acquired."
+  }
+}

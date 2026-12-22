@@ -1,0 +1,38 @@
+{
+  "protocol": "native-masked-repair-data-v1",
+  "source_manifest_sha256": "cfaeacb0a57ddcdfe8c60d4e6c1e7c630feb3034b216900dcaa9ed971dabac66",
+  "source": "data/local/photometric-portraits-v2/manifest.json",
+  "photos": 544,
+  "patches_per_photo": 2,
+  "native_patch_size": {
+    "train": 256,
+    "val": 512
+  },
+  "training_crop_size": 128,
+  "validation_radii": [
+    3,
+    6,
+    12
+  ],
+  "validation_holes": 3,
+  "selection": "Seeded source annotation class 2 eroded by 13px, one patch center drawn twice without quality/model-output selection. Crops may overlap.",
+  "target": "Original native RGB8 pixels, unmodified except lossless crop. Missing RGB is excluded inside the network graph.",
+  "annotation_scope": "Published facial skin labels restrict random holes, not cosmetic defect labels. Existing defects remain legitimate original pixels.",
+  "seed_namespace": "beauty-native-repair-v1:",
+  "reserved_test_images_opened": false,
+  "professional_targets": false,
+  "dataset": {
+    "id": "easyportrait-photometric-v1",
+    "source": "https://github.com/hukenovs/easyportrait",
+    "revision": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+    "authors": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+    "license": "EasyPortrait public license with attribution and conditions reserved (custom)",
+    "changes": "Subset selection only; original photo and annotation bytes retained.",
+    "purpose": "Local synthetic photometric pretraining and separate validation/test controls.",
+    "rights_note": "Custom license is not CC BY-SA. Retain attribution, terms and change notices; personal rights and trademarks are not granted. No claim of cleared commercial deployment."
+  },
+  "code_sha256": {
+    "scripts/prepare_local_repair.py": "a02e84d8d81cdf27eb1f5367368a6a79e231aef281ee747dc6a383b29a38c7a0",
+    "training/repair_data.py": "1ed5d420dae352af4f1904c3c0b9ef5cd381ac27fab0d93f41ed77c76658cc93"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "completed": true,
+  "summary_sha256": "d5939f2f904ecef3f840d141aad4c724b83246a2375a4654ebe55dd19e53cf51",
+  "selections": [
+    {
+      "name": "continuation-004500",
+      "card_sha256": "4e0961f94430807f655268a8543434d5497d1d2142ea0148bdb033030cc79b7d",
+      "onnx_sha256": "bb7834acf02247e57263c66a0a6db774f77d2c96282e93accbcd44756fa3eb25",
+      "checks": [
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 1.1920928955078125e-06,
+          "cpu_dml_max_abs": 1.2516975402832031e-06,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 1.990795135498047e-05,
+          "cpu_dml_max_abs": 1.9848346710205078e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 7.748603820800781e-07,
+          "cpu_dml_max_abs": 7.748603820800781e-07,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 2.586841583251953e-05,
+          "cpu_dml_max_abs": 2.586841583251953e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        }
+      ],
+      "fresh_cpu_recovery_exact": true,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 1472,
+        "CPUExecutionProvider": 113
+      },
+      "profiles": [
+        {
+          "path": "continuation-004500-dml_2026-12-22_10-22-54.json",
+          "sha256": "af8a7eab869fc2a0f56e0faf3beb6a0ba7689ddebe334ae058f221c154b0556e"
+        },
+        {
+          "path": "continuation-004500-cpu_2026-12-22_10-22-57.json",
+          "sha256": "8e2ad4e452f3bdace1ce14b480bddf0a2640f852a76034aad51442fd3c4f687a"
+        }
+      ]
+    },
+    {
+      "name": "continuation-000000",
+      "card_sha256": "b6d8dd6f90764f6244269cbb6124b87b0728d1018eaa25f6582812dbd62a9637",
+      "onnx_sha256": "60aba8d876c63a3290ae81cc3c952b8978dfc6c128b243f56a801bb32bfd1436",
+      "checks": [
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 1.3113021850585938e-06,
+          "cpu_dml_max_abs": 1.2516975402832031e-06,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 1.9550323486328125e-05,
+          "cpu_dml_max_abs": 1.9669532775878906e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 8.940696716308594e-07,
+          "cpu_dml_max_abs": 8.344650268554688e-07,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 1.519918441772461e-05,
+          "cpu_dml_max_abs": 1.52587890625e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        }
+      ],
+      "fresh_cpu_recovery_exact": true,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 1472,
+        "CPUExecutionProvider": 113
+      },
+      "profiles": [
+        {
+          "path": "continuation-000000-dml_2026-12-22_10-22-57.json",
+          "sha256": "1d78b4d291255d141716ec090f653c8c2c796c29f2a4927d8c62188b7a83dce1"
+        },
+        {
+          "path": "continuation-000000-cpu_2026-12-22_10-23-00.json",
+          "sha256": "14fdaf3eab6770b358eabb76af33b5a0d56fab3b617210ffce8c9cb0b1d68104"
+        }
+      ]
+    },
+    {
+      "name": "energy-003500",
+      "card_sha256": "6cce01c0de7e8e11c80d90e4bf27dc34390ed0f1289075aab8007606de5920ea",
+      "onnx_sha256": "8f00a88aaf136ecd89831b618c3cdaf8fa1083b5701bcef280377f46b1c30c5c",
+      "checks": [
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 1.3709068298339844e-06,
+          "cpu_dml_max_abs": 1.3113021850585938e-06,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 1.7523765563964844e-05,
+          "cpu_dml_max_abs": 1.7702579498291016e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 7.748603820800781e-07,
+          "cpu_dml_max_abs": 6.556510925292969e-07,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 4.7326087951660156e-05,
+          "cpu_dml_max_abs": 4.738569259643555e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        }
+      ],
+      "fresh_cpu_recovery_exact": true,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 1472,
+        "CPUExecutionProvider": 113
+      },
+      "profiles": [
+        {
+          "path": "energy-003500-dml_2026-12-22_10-23-00.json",
+          "sha256": "f6784a0b5c204133ae8ff4a0094c4a486b05240fe5cc27d9980927099045434d"
+        },
+        {
+          "path": "energy-003500-cpu_2026-12-22_10-23-03.json",
+          "sha256": "556e03ea8878e412a07c5212b266591a73618255f0b19c8837821a1fa7a67004"
+        }
+      ]
+    },
+    {
+      "name": "energy-006000",
+      "card_sha256": "94030d7da2bd9a36279a11051e7f2099fd9241fd253c002935449096a8e1e3f2",
+      "onnx_sha256": "e46dbb1cc28db91e00801487c79d08560711cb320f65513fb6efc91d2d519ca0",
+      "checks": [
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 1.0132789611816406e-06,
+          "cpu_dml_max_abs": 1.0728836059570312e-06,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 1.8835067749023438e-05,
+          "cpu_dml_max_abs": 1.8775463104248047e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 128,
+          "hidden_pixels": 441,
+          "torch_onnx_cpu_max_abs": 8.344650268554688e-07,
+          "cpu_dml_max_abs": 7.748603820800781e-07,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        },
+        {
+          "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+          "side": 512,
+          "hidden_pixels": 1323,
+          "torch_onnx_cpu_max_abs": 1.239776611328125e-05,
+          "cpu_dml_max_abs": 1.245737075805664e-05,
+          "gpu_repeat_max_abs": 0.0,
+          "hidden_rgb_leak_max_abs": 0.0,
+          "zero_mask_max_abs": 0.0
+        }
+      ],
+      "fresh_cpu_recovery_exact": true,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 1472,
+        "CPUExecutionProvider": 113
+      },
+      "profiles": [
+        {
+          "path": "energy-006000-dml_2026-12-22_10-23-03.json",
+          "sha256": "023e05ebf7f4d6c7a5fb084e3e7d7642bf0fe4e7a46966cdb9f95411ec6810fd"
+        },
+        {
+          "path": "energy-006000-cpu_2026-12-22_10-23-06.json",
+          "sha256": "854fb922c9f76ab7458c8d9baea225d1b6227f93cc086f0e230353adc0bcd08e"
+        }
+      ]
+    }
+  ],
+  "code_sha256": "9b14e870b20c3cf63ec2ad8ac83eaf9df9e88968c62e54b0bd00df97faf1480c",
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

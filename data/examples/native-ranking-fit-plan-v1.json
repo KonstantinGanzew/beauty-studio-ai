@@ -1,0 +1,47 @@
+{
+  "protocol": "native-ranking-fit-v1",
+  "training_plan_sha256": "d0bea6812599e0163bbc07db21a2f9918eb8d705d019464331a0cb14b0d73f23",
+  "training_report_sha256": "63e6ce39c84e7b466e8f73f9c1fe0b17aa387600441f329994f910a2ce6881f1",
+  "data_manifest_sha256": "1ae1b14433fd558d63d3f8ce21c4b9233db36bfdf06af1f2c5d4d94012843bb8",
+  "models": [
+    {
+      "name": "parent-13000",
+      "checkpoint": "runs/native-dense-ranking-v2/cost/checkpoint-002000.pt",
+      "sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428",
+      "reference_variant": "control",
+      "reference_step": 0
+    },
+    {
+      "name": "control-16000",
+      "checkpoint": "runs/native-context-ranking-v1/control/checkpoint-003000.pt",
+      "sha256": "7ed0eb810b23a03378dce82895efa6149ad5fa334e6202f1683be38c9ad519c0",
+      "reference_variant": "control",
+      "reference_step": 3000
+    },
+    {
+      "name": "context-16000",
+      "checkpoint": "runs/native-context-ranking-v1/context/checkpoint-003000.pt",
+      "sha256": "f2a8c431e908462aaf20ecb699a6bc210c66f08daa1bd909b2c492d39041728b",
+      "reference_variant": "context",
+      "reference_step": 3000
+    }
+  ],
+  "groups": 3645,
+  "candidates": 615184,
+  "precision": "FP32; deterministic; TF32 disabled",
+  "batch_candidates": 384,
+  "threads": 2,
+  "subset_seed": 20261223,
+  "subset_candidates": 32,
+  "full_metrics": "Equal-component soft-target KL and cross entropy at temperature 1, cost regret, top-1/top-5 quality, expected costs, entropy, texture feasibility and score/cost correlation. Separately report train/validation and each radius.",
+  "subset_diagnostic": "One fixed target-assisted subset per group, using the previous training sampler and reusing full-set logits. Includes true minimum-cost and minimum-cost texture-feasible candidates. This artificial offline measurement is NOT an inference method or an independent validation result, including when applied to validation groups.",
+  "checkpoint_rule": "Parent and final trained states only, chosen before this diagnostic. Do not select or promote a model from these diagnostic results.",
+  "visual_rule": "Final context model: highest training cost regret at each radius, plus the previously observed validation bright insertion. Reference-assisted oracle is labeled nondeployable.",
+  "code_sha256": {
+    "training/ranking_diagnostics.py": "5e844feab97bfe881f743db8fd5af418b79a18e5aaefcd0f833be2f02b5add8a",
+    "scripts/diagnose_ranking_fit.py": "82ab375afdc4fb2e3cde94153d3db354671391c3556cbae060e29d756cbdd6f9"
+  },
+  "reserved_test_images_opened": false,
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

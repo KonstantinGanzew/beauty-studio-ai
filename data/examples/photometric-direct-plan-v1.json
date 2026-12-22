@@ -1,0 +1,77 @@
+{
+  "protocol": "photometric-local-direct-v1",
+  "created_on": "2026-12-22",
+  "hypothesis": "Direct squared field supervision with the stable normalized local-contrast architecture learns useful corrections where rendered Huber supervision stayed near identity.",
+  "only_changed_training_factor": "Loss: balanced rendered Huber to direct squared photometric field supervision.",
+  "architecture": "retouch-field-local-contrast-v4",
+  "runs": [
+    {
+      "module": "skin_tone",
+      "manifest": "data/local/portrait-skin-tone-mixture-v2/manifest.json",
+      "manifest_sha256": "d214a2d8ce21d4b0d287dd9c8f6ab74168e75f518a6654657e25863c2bbf438d",
+      "baseline": "runs/photometric-skin-tone-512-local-v4",
+      "baseline_history_sha256": "9634a44d9d68b873db7f1fc159a36a1b94761386240824b5c9ab4c3306ebe101",
+      "baseline_checkpoint_sha256": "d5cb48e3766b50b89900c7810cc6d7bec4156ec6cf7ec48f27352485b45464e8",
+      "output": "runs/photometric-skin-tone-512-local-direct-v1",
+      "epochs": 16,
+      "settings": {
+        "tile": 384,
+        "steps": 256,
+        "batch_size": 8,
+        "seed": 42,
+        "lr": 0.0003,
+        "smoothness": 0.001,
+        "limit": 0.8,
+        "module": "skin_tone",
+        "max_validation_error_ratio": 10.0,
+        "loss": "direct-photometric-field-v1"
+      },
+      "dataset_fingerprint": "6fa57ba82c319fe095417f59256a8cef7f9252cf17ccf3fd6cc840f6ff2a1bba"
+    },
+    {
+      "module": "dodge_burn",
+      "manifest": "data/local/portrait-dodge-burn-mixture-v2/manifest.json",
+      "manifest_sha256": "28c54243544729126988ece024e620b5cb98e38083af004eb6e150383a47007d",
+      "baseline": "runs/photometric-dodge-burn-512-local-v4",
+      "baseline_history_sha256": "d5798cdb8347cdb477f70b989897cb6a07d232eee5f30c245ac88982ef74a165",
+      "baseline_checkpoint_sha256": "bc18474fa34fb715b9f871e95a1746f964d812db8b7c631cfce1c6ff6a8599a2",
+      "output": "runs/photometric-dodge-burn-512-local-direct-v1",
+      "epochs": 16,
+      "settings": {
+        "tile": 384,
+        "steps": 256,
+        "batch_size": 4,
+        "seed": 42,
+        "lr": 0.0003,
+        "smoothness": 0.001,
+        "limit": 0.8,
+        "module": "dodge_burn",
+        "max_validation_error_ratio": 10.0,
+        "loss": "direct-photometric-field-v1"
+      },
+      "dataset_fingerprint": "ddadf30ab419ad706902489c8d3153c1fc78963fd6d608bbd66a2414d26489a1"
+    }
+  ],
+  "source_hashes": {
+    "training/paired.py": "4502c65fe1c96d78a575706cfb4f4eea91d12f7c3ce75de1550a90eee6e7e05e",
+    "training/field_network.py": "749bfc5da7379921589f0037043ecb4057501df0e374b2cae80c2667d8b29442",
+    "training/field_inference.py": "adb53ca51599a6d1980991525970978f21eac954ad6e4ac612588e6409bd34dd",
+    "training/paired_data.py": "0b4a73a30ea1549d9cdc9635ad26451b65656d2b9521b2236dcb8f7e744dadfe",
+    "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa"
+  },
+  "validation_policy": "Lowest mean validation error, ties choose earliest epoch; assess correction and identity groups separately.",
+  "component_gate": {
+    "correction_pairs_min": 16,
+    "identity_controls_min": 8,
+    "correction_error_improvement_min": 0.1,
+    "mean_identity_rgb8_change_max": 0.5,
+    "worst_identity_mean_rgb8_change_max": 1.0,
+    "outside_mask_max_error": 0,
+    "protected_max_error": 0
+  },
+  "test_policy": "No test inference unless a frozen candidate passes the validation component gate; no optimizer input from validation/test.",
+  "new_photos_downloaded": false,
+  "professional_targets_available": false,
+  "passing_synthetic_gate_does_not_prove_professional_quality": true,
+  "production_enabled": false
+}

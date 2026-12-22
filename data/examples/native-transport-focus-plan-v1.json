@@ -1,0 +1,46 @@
+{
+  "protocol": "native-transport-focus-continuation-v1",
+  "parent_plan_sha256": "04b32b1b725b4061e64dba4c4ca2f2ad07831b95d1c9b3e1a43006290cbcde37",
+  "parent_report_sha256": "323a93f06259c61ffe102a2d702afa4d08d8cd3e6c4ce8943239b016ccc15886",
+  "parent_summary_sha256": "73621f3c2ce0473a29144940956764c39ae36fc37095fe1119c38d11a4339bb1",
+  "initial_checkpoint": "checkpoint-005500.pt",
+  "initial_checkpoint_sha256": "31d6e0b4655abead15328c5cf82f52e4ada4d74c7f667ee365a2aa05ea7e90f1",
+  "initial_steps": 5500,
+  "additional_steps": 6000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "continuation": "native-skin-donor-ranker-48-v1",
+    "focused": "native-skin-donor-ranker-focused-48-v1"
+  },
+  "initialization": "Same parent encoder/global head, shared AdamW moments and RNGs. Focused branch adds 128 zero-initialized weights with fresh optimizer state; initial scores must be identical.",
+  "focus": "Separate weighted means of 6x6 learned feature map over the downsampled hole and two-pixel observed ring; global branch preserved.",
+  "precision": "Float32 tensors; cuDNN and matmul TF32 disabled for both training and evaluation.",
+  "batch_groups": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "temperature_rgb8": 1.0,
+  "threads": 2,
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "augmentation": "Per-group random horizontal reflection and 0/90/180/270 rotation, shared across every candidate; native pixels only.",
+  "code_sha256": {
+    "training/focused_transport_ranker.py": "c0a9e66a179109a286cdeaa79882166e5363a5b95d3da1f388b60855344426c4",
+    "training/train_focused_transport.py": "551b1fe22af63c291344fd3d8bbae36107e79d709eb6311b9ecf248f87cd682d"
+  },
+  "limitations": [
+    "Previous development subjects; not fresh final test data.",
+    "Target-assisted selection reads hidden pixels and is not a deployable method.",
+    "Finite donor set does not bound arbitrary learned spatial transport.",
+    "Original pixels are reconstruction targets, not professional beauty retouch labels.",
+    "Donor copying may reproduce inappropriate marks; no semantic or professional qualification."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

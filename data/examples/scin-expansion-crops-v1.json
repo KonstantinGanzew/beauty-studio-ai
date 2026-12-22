@@ -1,0 +1,22 @@
+{
+  "protocol": "scin-training-expansion-native-v1",
+  "selection_plan": "data/examples/scin-expansion-selection-v1.json",
+  "selection_sha256": "c920f050f27d8c0325317722f4a06abb03f048ad2ca0ab016cc307771de7932d",
+  "previous_manifest": "data/local/scin-partial-skin-v1/manifest.json",
+  "previous_manifest_sha256": "21a99e4c5b3c6c1e43ab05f7dc85843598eccb00c531d178b32f0daa348ca2e1",
+  "size": 384,
+  "selection_note": "Native crops chosen from source images before expanded-pilot neural inference; all prior train and validation crops kept byte-for-byte.",
+  "crops": [
+    {"id":"scin-0006-native","source_id":"scin-0006","origin_xy":[0,500]},
+    {"id":"scin-0007-native","source_id":"scin-0007","origin_xy":[100,80]},
+    {"id":"scin-0009-native","source_id":"scin-0009","origin_xy":[300,150]},
+    {"id":"scin-0012-native","source_id":"scin-0012","origin_xy":[320,380]},
+    {"id":"scin-0013-native","source_id":"scin-0013","origin_xy":[280,140]},
+    {"id":"scin-0014-native","source_id":"scin-0014","origin_xy":[150,696]},
+    {"id":"scin-0017-native","source_id":"scin-0017","origin_xy":[140,180]},
+    {"id":"scin-0020-native","source_id":"scin-0020","origin_xy":[180,150]},
+    {"id":"scin-0023-native","source_id":"scin-0023","origin_xy":[120,220]},
+    {"id":"scin-0024-native","source_id":"scin-0024","origin_xy":[340,450]},
+    {"id":"scin-0025-native","source_id":"scin-0025","origin_xy":[300,240]}
+  ]
+}

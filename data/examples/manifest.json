@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "dataset": {
+    "id": "example-only-no-images-bundled",
+    "source": "replace-with-official-source",
+    "license": "replace-with-actual-license",
+    "use_scope": "unknown",
+    "rights_note": "Fill in permitted uses and author attribution.",
+    "subject_groups_reviewed": false
+  },
+  "samples": [
+    {
+      "id": "portrait-001",
+      "image": "images/portrait-001.png",
+      "defect_mask": "masks/portrait-001-defect.png",
+      "protected_mask": "masks/portrait-001-protected.png",
+      "subject_id": "person-001",
+      "session_id": "shoot-001",
+      "split": "train",
+      "annotation_kind": "human"
+    }
+  ]
+}

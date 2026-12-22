@@ -1,0 +1,36 @@
+{
+  "protocol": "native-full-ranking-review-v1",
+  "training_plan_sha256": "e3af3592fe0517a7dda166baf36837c097934dbc72f53903115013323198634d",
+  "training_report_sha256": "410517d1fe3274b974003a0f84be5be23f8fda7277c2cc8dc1e51d5d1516b91a",
+  "selections": [
+    {
+      "name": "full-000000",
+      "variant": "full",
+      "step": 0,
+      "checkpoint": "checkpoint-000000.pt",
+      "checkpoint_sha256": "4225f9926a4bee6bd4425b5b678a85b80c60a0c799bdc593cd63fdf849334fac"
+    }
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "runtime_score_max_abs": 0.001,
+  "known_failure": [
+    "d88e1c52-3d6b-4514-8aa9-e9d18dc35858-0",
+    12,
+    1
+  ],
+  "review_rule": "All 192 cases scored; top three MAE regressions versus LaMa for each selected checkpoint, plus first small case and previously observed bright insertion. Visual review is post-selection on development data.",
+  "export_policy": "No deployment export for a model failing quality gates. Passing models require separate CPU/DirectML export validation before any product integration.",
+  "code_sha256": {
+    "scripts/review_full_ranker.py": "50c3c5669f375e331a5e5b12cb615c4c445de51c2edab769669abbd71e100a34",
+    "training/context_transport_ranker.py": "45ce786c1eaa7b3ae29b642598e88d4be2abcefb60327bffbd063f1e183c2366",
+    "training/transport_batching.py": "cf9d4d7a89b1ac364ad91d69ce652bd751e7a25e537dd3d12ec0763d9ca36d8f"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

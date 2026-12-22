@@ -1,0 +1,114 @@
+{
+  "protocol": "pixelmaster-audit-assets-v1",
+  "repository": "chocotan2026/pixelmaster",
+  "revision": "d5d755bdb0d8986767365370ca9313b7c2d5292d",
+  "code_revision": "2de19727ac8ea3d39d769b8aea0680d0e5a7ce89",
+  "assets": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/README.md?download=true",
+      "bytes": 3053,
+      "sha256": "6a42040a9935b9950467cee2e101b602ba59c432d525467e733442006d48b2e7",
+      "kind": "metadata"
+    },
+    {
+      "path": "ml/exports/retouch/neutral_gray.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/neutral_gray.onnx?download=true",
+      "bytes": 4944347,
+      "sha256": "eb3a6170e17da6e64700a752e80cc25e597c1c4324d7c7e9642d343e07e82a5e",
+      "kind": "weights"
+    },
+    {
+      "path": "ml/exports/retouch/neutral_gray.onnx.export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/neutral_gray.onnx.export.json?download=true",
+      "bytes": 210665,
+      "sha256": "7aab1f8b8c7f2511f1cceef1aec9aa681b926c45b6db4e994d84c5467df8a9a5",
+      "kind": "metadata"
+    },
+    {
+      "path": "ml/exports/retouch/face_skin_unify.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/face_skin_unify.onnx?download=true",
+      "bytes": 4944347,
+      "sha256": "d79a3686c607d62144c213b8a066e0f97bcc1a4780a70bd1b6f61641a3af770f",
+      "kind": "weights"
+    },
+    {
+      "path": "ml/exports/retouch/face_skin_unify.onnx.export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/face_skin_unify.onnx.export.json?download=true",
+      "bytes": 572365,
+      "sha256": "5bb00c321d51325c487f2732dd45cb9b44ee9e5f286060f7022548e7b45788ad",
+      "kind": "metadata"
+    },
+    {
+      "path": "ml/exports/retouch/qyg.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/qyg.onnx?download=true",
+      "bytes": 8843733,
+      "sha256": "d3d22ef76bf8299b5a2b00ef31ff76372b0c036a87e996c483abe5668be13cc4",
+      "kind": "weights"
+    },
+    {
+      "path": "ml/exports/retouch/qyg.onnx.export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/qyg.onnx.export.json?download=true",
+      "bytes": 1194,
+      "sha256": "345a2ee286648096a960f13597a68a28de59a666eaa607fd4c5e3805678cd26b",
+      "kind": "metadata"
+    },
+    {
+      "path": "ml/exports/retouch/blemish.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/blemish.onnx?download=true",
+      "bytes": 8820884,
+      "sha256": "7a473132940fdcb8bfcb8a480fd1f55b76773502a1ea94f591bd3ecd3e89d4a3",
+      "kind": "weights"
+    },
+    {
+      "path": "ml/exports/retouch/blemish.onnx.export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/blemish.onnx.export.json?download=true",
+      "bytes": 2416,
+      "sha256": "3f68ebd7619ff9e5e9d7ec424ef5b5e5329956d7e510d9385f8e6bcc612bfd79",
+      "kind": "metadata"
+    }
+  ],
+  "references": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/LICENSE",
+      "bytes": 34674,
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+    },
+    {
+      "path": "ml/README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/README.md",
+      "bytes": 24928,
+      "sha256": "c9e3b0719bdb1b87f472f0ee5b343d185b66f81d3da5d6268a808745bc48f3a2"
+    },
+    {
+      "path": "ml/models/neutral_gray/README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/models/neutral_gray/README.md",
+      "bytes": 5424,
+      "sha256": "bfce1e97081c0e73d7c152e7062f9055069bff93c3bab5f351e4c6c927d52cb2"
+    },
+    {
+      "path": "ml/models/face_skin_unify/README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/models/face_skin_unify/README.md",
+      "bytes": 5572,
+      "sha256": "39fa34367fc6ede10254fc7108258ec0806349f385b5e006f94cd16fea551831"
+    },
+    {
+      "path": "ml/models/qyg/README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/models/qyg/README.md",
+      "bytes": 6384,
+      "sha256": "8f2a4ddc0772bdb32e703c6bd352517c8abb7d1ddd8aa47f6ea89a58a48a1453"
+    },
+    {
+      "path": "ml/models/blemish/README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/models/blemish/README.md",
+      "bytes": 6773,
+      "sha256": "98c27b3b10ffff95f799a81b7a67504e5648d7c0f5321bca11b5f2f7847bb643"
+    }
+  ],
+  "published_weight_license": "GPL-3.0-or-later",
+  "production_enabled": false,
+  "training_data_rights_verified": false,
+  "training_images_downloaded": false,
+  "scope": "Independent local evaluation; no upstream code execution or redistribution of weights."
+}

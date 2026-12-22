@@ -1,0 +1,24 @@
+{
+  "protocol": "retouchformer-fusion-v1",
+  "created_on": "2026-12-22",
+  "phase": "New artificial placement seed on the same two photographs. Not independent subjects; identity controls are repeated, not new evidence.",
+  "source_study": ".artifacts/retouchformer-face-scale-v2",
+  "source_plan": "data/examples/retouchformer-face-scale-plan-v2.json",
+  "variant": "dominant_coarse",
+  "hypothesis": "The first fusion replaces useful native corrections on small defects. Retain the native correction unless the context amplitude exceeds the native coarse amplitude.",
+  "method": "native_delta + amplitude_gate * clip((context_amplitude-native_coarse_amplitude)/2,0,1) * (context_delta-native_coarse_delta)",
+  "gate": {
+    "low_rgb8": 1.0,
+    "high_rgb8": 4.0,
+    "dominance_ramp_rgb8": 2.0,
+    "signal": "neural correction amplitude, not calibrated confidence"
+  },
+  "cases": "All ten original face-scale source/control combinations. No exclusions or threshold sweep.",
+  "gate_requirement": "Retain the original component/mean gain checks and additionally require that neither size group has lower mean gain than native tiles. Evaluate once, without changing fusion parameters.",
+  "new_model_inference": false,
+  "training_allowed": false,
+  "production_enabled": false,
+  "require_each_size_group_nonregression": true,
+  "selection_source_report": ".artifacts/retouchformer-fusion-v2/report.json",
+  "selection_source_report_sha256": "622612ce902fd04e7d6c3fc62e88bde99587119ebec96ff43e68e9cafd8e6fa1"
+}

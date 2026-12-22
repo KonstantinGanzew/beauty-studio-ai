@@ -1,0 +1,193 @@
+{
+  "protocol": "scin-threshold-consensus-v1",
+  "previous_report": "runs/scin-case-held-out-v1/report.json",
+  "previous_report_sha256": "0c4118dd07885e7e9b55dae532ecc657b8b1584fd48532cc705959ab8ac0517f",
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "scin-0000-native",
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0004-native",
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0007-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0017-native",
+        "scin-0020-native",
+        "scin-0023-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0008-native",
+        "scin-0018-native",
+        "scin-0022-native"
+      ],
+      "held_out": [
+        "scin-0001-native",
+        "scin-0009-native",
+        "scin-0014-native",
+        "scin-0024-native"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "scin-0001-native",
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0007-native",
+        "scin-0009-native",
+        "scin-0013-native",
+        "scin-0018-native",
+        "scin-0022-native",
+        "scin-0023-native",
+        "scin-0024-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0012-native",
+        "scin-0014-native",
+        "scin-0017-native"
+      ],
+      "held_out": [
+        "scin-0000-native",
+        "scin-0004-native",
+        "scin-0008-native",
+        "scin-0020-native"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "scin-0001-native",
+        "scin-0004-native",
+        "scin-0006-native",
+        "scin-0008-native",
+        "scin-0009-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0014-native",
+        "scin-0017-native",
+        "scin-0018-native",
+        "scin-0020-native",
+        "scin-0024-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0000-native",
+        "scin-0005-native",
+        "scin-0007-native"
+      ],
+      "held_out": [
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0022-native",
+        "scin-0023-native"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "scin-0000-native",
+        "scin-0001-native",
+        "scin-0004-native",
+        "scin-0007-native",
+        "scin-0008-native",
+        "scin-0009-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0014-native",
+        "scin-0018-native",
+        "scin-0020-native",
+        "scin-0022-native",
+        "scin-0024-native"
+      ],
+      "validation": [
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0023-native"
+      ],
+      "held_out": [
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0017-native",
+        "scin-0025-native"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "scin-0000-native",
+        "scin-0001-native",
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0004-native",
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0009-native",
+        "scin-0014-native",
+        "scin-0017-native",
+        "scin-0022-native",
+        "scin-0023-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0008-native",
+        "scin-0020-native",
+        "scin-0024-native"
+      ],
+      "held_out": [
+        "scin-0007-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0018-native"
+      ]
+    }
+  ],
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "views": [
+    "identity",
+    "flip_horizontal",
+    "rotate90"
+  ],
+  "policies": [
+    "identity_fixed",
+    "mean3_fixed",
+    "identity_calibrated",
+    "mean3_calibrated"
+  ],
+  "consensus": "Inverse-map native geometric predictions, average three probabilities in float64, store float32. Never resample or retouch source RGB.",
+  "calibration": "For each fold and map variant, use only its three inner-validation retained-label probabilities. Choose smallest float32 threshold with pooled FPR <= 2% and each inner-case FPR <= 5%; saturated ties may force explicit abstention. Reuse this GPU-chosen threshold unchanged on held-out cases and CPU.",
+  "calibration_pooled_max": 0.02,
+  "calibration_each_max": 0.05,
+  "identity_reproduction_tolerance": 1e-06,
+  "cpu_probability_tolerance": 0.01,
+  "cpu_tolerance_basis": "Previous selected models showed maximum CPU/GPU probability difference 0.00595370. This new experiment predeclares 0.01; decision differences are reported separately, not hidden by tolerance.",
+  "selection": "Do not change pretrained fold weights, selected steps, thresholds using outer labels, policy list or gates after inference. Report all four policies and all folds, not a winning subset.",
+  "limitations": "Same twenty previously examined SCIN cases and assistant partial drafts. Earlier architecture and this follow-up design used development findings. Not independent external or person-disjoint testing; no out-of-sample risk guarantee from observed partial negatives.",
+  "new_training_steps": 0,
+  "production_enabled": false,
+  "reserved_test_pixels_read": false,
+  "code_sha256": {
+    "training/skin_calibration.py": "0285877ff4ea9b61c98a539be68bfd427b81b03ac47dea5a1f765c08052ee16b",
+    "scripts/evaluate_skin_calibration.py": "54c0dbf854f38c17593cd6c7b6aff96a5827f5eef6e5218217e598b87cc3b5b2",
+    "training/skin_context.py": "830d48072df611f04443bc674c0ed2a34b49d03809c1ec5fe77492275e856e7d",
+    "training/skin_transfer.py": "2a8c0aa228cf9bc6ff28ad5351e47b85c7d9e5ac2fcc8153f0c7f5aa9d4a18dd",
+    "training/partial_skin.py": "634eca04afea0b8643757372a9a1817f632f96e3b7e098cd8bb255affe9d623c",
+    "training/data.py": "038727c9e546993ee2348f0906eb569162819732d5c076d18a71dec53e5770a8",
+    "training/blemish_candidate.py": "9129435143353d80f7376cccc3d1eae19d8f9d0e0f54080925e643cd454371f4",
+    "training/blemish_network.py": "7a3ea3655b32a0f69d8d7fdda1ed22f8b79ce69f1b38ab86f93d7dcb5065664c",
+    "training/train_partial_skin.py": "4bf0a0f255fd0801ae2ff00f18352d23d7f74918dabdde72c96b511a3af15f13",
+    "training/train_skin_case_validation.py": "704e12e0568fb48d52911b850678442db9e2e4800c30cf6206fe37dab3f5953e"
+  }
+}

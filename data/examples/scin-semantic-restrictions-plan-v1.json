@@ -1,0 +1,51 @@
+{
+  "protocol": "scin-semantic-restrictions-v1",
+  "source_report": "runs/scin-input-augmentation-v1/report.json",
+  "source_report_sha256": "cc9d9c0d8eae54644699f09622346f399ff6f56197ba491847fa125b5cb5e389",
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "detector_threshold": 0.5,
+  "skin_threshold": 0.55,
+  "hair_exclusion_threshold": 0.5,
+  "device": "cpu",
+  "context": "full original source image",
+  "hair_model": ".artifacts/hair-model-audit-v1/hair_segmenter.tflite",
+  "variants": [
+    "detector",
+    "skin",
+    "hair",
+    "skin_hair",
+    "detail_hair"
+  ],
+  "selection": "No fitted parameters, threshold tuning or choice of a winning variant. Report every variant.",
+  "purpose": "Measure whether existing neural semantic masks remove known false positives and how many known true positives they also remove.",
+  "limits": "Sparse assistant drafts, 17 train and 3 reused development crops. Semantic intersections cannot recover missed defects. Not an independent or expert quality test.",
+  "expert_verified": false,
+  "independent_test": false,
+  "production_enabled": false,
+  "new_training": false,
+  "reserved_test_pixels_read": false,
+  "code_sha256": {
+    "training/skin_semantics.py": "8cb4255ee12fed7c9b0f98a060196e9f3f569c8b0ed86edaaaf4c805db6408da",
+    "scripts/evaluate_skin_semantics.py": "0672887de67f0b461db5049ce7452962f3eb5105bdc912e0613c865d5e5cefc8",
+    "training/partial_skin.py": "634eca04afea0b8643757372a9a1817f632f96e3b7e098cd8bb255affe9d623c",
+    "training/data.py": "038727c9e546993ee2348f0906eb569162819732d5c076d18a71dec53e5770a8",
+    "training/train_partial_skin.py": "4bf0a0f255fd0801ae2ff00f18352d23d7f74918dabdde72c96b511a3af15f13",
+    "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294",
+    "beautystudio/face_parser.py": "e5ce41b307032f2032514ab7a67c11fcbcddf2f59fcda48b1dc6a0198e408b3e",
+    "training/hair_analysis.py": "892d837b317392730ae68d7663cb11cf3bfa49d05eea2816feb3499f23293d13"
+  },
+  "assets_sha256": {
+    "models/manifest.json": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+    "models/selfie_multiclass_256x256.tflite": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+    "models/face_parser/model-card.json": "a002a8beb1e696bfa536e105c2f6059b2b6cecf55615614e8c23752fc17f483f",
+    "models/face_parser/easyportrait-fpn-1024.onnx": "1cd79977c9e13b3940e749998515636551c71090fc5fa16c4d4bc8a9df8e553f",
+    ".artifacts/hair-model-audit-v1/hair_segmenter.tflite": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84"
+  }
+}

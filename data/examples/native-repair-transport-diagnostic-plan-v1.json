@@ -1,0 +1,143 @@
+{
+  "protocol": "native-repair-transport-diagnostic-v1",
+  "cases": 192,
+  "subjects": 32,
+  "window": 48,
+  "offsets_xy": [
+    [
+      24,
+      0
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      0,
+      24
+    ],
+    [
+      -24,
+      24
+    ],
+    [
+      -24,
+      0
+    ],
+    [
+      -24,
+      -24
+    ],
+    [
+      0,
+      -24
+    ],
+    [
+      24,
+      -24
+    ],
+    [
+      36,
+      0
+    ],
+    [
+      36,
+      36
+    ],
+    [
+      0,
+      36
+    ],
+    [
+      -36,
+      36
+    ],
+    [
+      -36,
+      0
+    ],
+    [
+      -36,
+      -36
+    ],
+    [
+      0,
+      -36
+    ],
+    [
+      36,
+      -36
+    ],
+    [
+      48,
+      0
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      0,
+      48
+    ],
+    [
+      -48,
+      48
+    ],
+    [
+      -48,
+      0
+    ],
+    [
+      -48,
+      -48
+    ],
+    [
+      0,
+      -48
+    ],
+    [
+      48,
+      -48
+    ]
+  ],
+  "correction": "Per-channel median RGB8 difference on a two-pixel observed skin ring, rounded and bounded to +/-12.",
+  "donor_validity": "Entire dilated component must be observed source skin. No hidden RGB in donor patches, features or boundary score.",
+  "modes": [
+    "boundary",
+    "target-cost",
+    "target-texture-constrained"
+  ],
+  "target_assisted_modes": [
+    "target-cost",
+    "target-texture-constrained"
+  ],
+  "target_cost": "Missing RGB8 MAE plus 0.2 mean absolute gradient error including the boundary; training/diagnostic labels only.",
+  "texture_constraint": [
+    0.85,
+    1.15
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "extra_gate": "Boundary finite-difference error <= 1.05 LaMa, separately for each radius.",
+  "code_sha256": {
+    "training/repair_transport.py": "b3e1e893484f4a6bd232b18a2c0fe956f46b290508ec4a7b2f51d184d6f4246d",
+    "scripts/diagnose_repair_transport.py": "d6f9c85df87b63c1ed0868b5b6ea3bc10e0bb8de88d3d71d48d92df1f7f32b6e"
+  },
+  "prior_summary_sha256": "d5939f2f904ecef3f840d141aad4c724b83246a2375a4654ebe55dd19e53cf51",
+  "baseline_report_sha256": "979f230ef8bf72b01a22e007c32f93ef16a2f7149870d068b8c21e9084ed838a",
+  "limitations": [
+    "Previous development subjects; not fresh final test data.",
+    "Target-assisted selection reads hidden pixels and is not a deployable method.",
+    "Finite donor set does not bound arbitrary learned spatial transport.",
+    "Original pixels are reconstruction targets, not professional beauty retouch labels.",
+    "Donor copying may reproduce inappropriate marks; no semantic or professional qualification."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

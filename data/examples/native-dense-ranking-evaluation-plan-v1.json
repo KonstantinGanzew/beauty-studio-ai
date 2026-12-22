@@ -1,0 +1,50 @@
+{
+  "protocol": "native-dense-ranking-evaluation-v1",
+  "training_plan_sha256": "a4f3e3b0c2071c864a0e45356281b19738b7bdb6509246028a90bba0a2852ece",
+  "training_report_sha256": "276d114f706903aeb7e2a5b01e0ca6b10b7640b4c7ae3d94b24569f9e8038d78",
+  "selections": [
+    {
+      "name": "cost-002000",
+      "variant": "cost",
+      "architecture": "native-skin-donor-ranker-focused-48-v1",
+      "step": 2000,
+      "selectors": [
+        "best_step"
+      ],
+      "checkpoint": "checkpoint-002000.pt",
+      "checkpoint_sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428"
+    },
+    {
+      "name": "texture-000000",
+      "variant": "texture",
+      "architecture": "native-skin-donor-ranker-focused-48-v1",
+      "step": 0,
+      "selectors": [
+        "best_step"
+      ],
+      "checkpoint": "checkpoint-000000.pt",
+      "checkpoint_sha256": "639b35ea7df9c54c3c98994c25ec6f9481d21d0d652748ce948aef4bde1119eb"
+    }
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "runtime_score_max_abs": 0.001,
+  "runtimes": [
+    "torch-cuda-fp32",
+    "onnx-cpu",
+    "onnx-dml"
+  ],
+  "secondary_diagnostics": "Per-case maximum and 95th percentile absolute hidden RGB8 channel error; fixed review of worst MAE regressions against LaMa. These do not replace the original radius gates.",
+  "code_sha256": {
+    "scripts/evaluate_dense_ranker.py": "fe5ffce4bc4c0fbf5f177d3da981da12f7f942c6ebdbc107100d8b3e57a64d43",
+    "training/transport_focus_candidate.py": "6185f2ff4febd6f0793f5307e343d2108ed9ae04ae2ba0b994b44619e30af74c",
+    "training/transport_candidate.py": "55d7308c50e7ccc63dc1f04fc567ecb22419b26d3f5ff4c1eb209c00dcb7b66e"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

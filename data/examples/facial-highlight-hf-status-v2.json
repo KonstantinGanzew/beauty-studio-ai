@@ -1,0 +1,63 @@
+{
+  "protocol": "facial-highlight-hf-status-v2",
+  "models": [
+    {
+      "model": "AlbeRota/UnReflectAnything",
+      "url": "https://huggingface.co/api/models/AlbeRota/UnReflectAnything?blobs=true",
+      "revision": "3b7917f0bd55b03a296ba571c99cfd3adecf66ce",
+      "gated": false,
+      "declared_license": "mit",
+      "metadata_sha256": "eb9d41f1dea10667dfefbb2c352ef148a5d6b53540d4eac648d831ae550b27c2",
+      "weight_files": [
+        {
+          "path": "weights/diffuse_decoder.pt",
+          "bytes": 418170913,
+          "sha256": "aa9439fe313af1ba42e52a32dcd145873fbb1b95bf218de3812eef58d641be83"
+        },
+        {
+          "path": "weights/full_model_weights.pt",
+          "bytes": 3441741454,
+          "sha256": "12c0cf4518a39325b7bfe2bed04a96395189f2643c2f90b7b79360a659dc739b"
+        },
+        {
+          "path": "weights/full_model_weights_old.pt",
+          "bytes": 1992266786,
+          "sha256": "099c7796d085d2f21ca58a10e28cd828e058c06f1f91d6e4787602914a6be184"
+        },
+        {
+          "path": "weights/highlight_decoder.pt",
+          "bytes": 54845081,
+          "sha256": "f07a936ee90244a656813fddd4a272f5d817fb7a87d0e5dad385d18ec53752b0"
+        },
+        {
+          "path": "weights_v2/unreflectanything_v2.pt",
+          "bytes": 2264835541,
+          "sha256": "60d4a945c7f5270ad643432e3e911c1716b80235acc4cf00d07c586e3ef3ca2e"
+        }
+      ],
+      "metadata_file": ".artifacts/facial-highlight-source-survey-v1/AlbeRota--UnReflectAnything.json"
+    },
+    {
+      "model": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "url": "https://huggingface.co/api/models/facebook/dinov3-vitl16-pretrain-lvd1689m?blobs=true",
+      "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "gated": "manual",
+      "declared_license": "other",
+      "metadata_sha256": "8937aa3558474b49753b2c25257f4dd2d69cfc746513a46624e089e52f33ef93",
+      "weight_files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1212559808,
+          "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179"
+        }
+      ],
+      "metadata_file": ".artifacts/facial-highlight-source-survey-v1/facebook--dinov3-vitl16-pretrain-lvd1689m.json"
+    }
+  ],
+  "weights_downloaded": false,
+  "gated_access_requested": false,
+  "account_information_submitted": false,
+  "supersedes_inventory": "data/examples/facial-highlight-hf-status-v1.json",
+  "previous_report_sha256": "b76a7909c597b5cfa78f57c575cd02ddcd116d691e7a18ed23d3eb4214a12cb1",
+  "correction": "Include .pt and .ckpt extensions omitted by v1; reuse identical metadata snapshots. No new HTTP request or weight download."
+}

@@ -1,0 +1,64 @@
+{
+  "completed": true,
+  "model_card_sha256": "8237f2477a6d5c04301fa7cdb955bc25263b375a29300caf189e485cbed1e082",
+  "checks": [
+    {
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "side": 128,
+      "hidden_pixels": 441,
+      "torch_onnx_cpu_max_abs": 1.3113021850585938e-06,
+      "cpu_dml_max_abs": 1.2516975402832031e-06,
+      "gpu_repeat_max_abs": 0.0,
+      "hidden_rgb_leak_max_abs": 0.0,
+      "identity_max_abs": 0.0
+    },
+    {
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "side": 512,
+      "hidden_pixels": 1323,
+      "torch_onnx_cpu_max_abs": 1.9550323486328125e-05,
+      "cpu_dml_max_abs": 1.9669532775878906e-05,
+      "gpu_repeat_max_abs": 0.0,
+      "hidden_rgb_leak_max_abs": 0.0,
+      "identity_max_abs": 0.0
+    },
+    {
+      "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+      "side": 128,
+      "hidden_pixels": 441,
+      "torch_onnx_cpu_max_abs": 8.940696716308594e-07,
+      "cpu_dml_max_abs": 8.344650268554688e-07,
+      "gpu_repeat_max_abs": 0.0,
+      "hidden_rgb_leak_max_abs": 0.0,
+      "identity_max_abs": 0.0
+    },
+    {
+      "id": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1",
+      "side": 512,
+      "hidden_pixels": 1323,
+      "torch_onnx_cpu_max_abs": 1.519918441772461e-05,
+      "cpu_dml_max_abs": 1.52587890625e-05,
+      "gpu_repeat_max_abs": 0.0,
+      "hidden_rgb_leak_max_abs": 0.0,
+      "identity_max_abs": 0.0
+    }
+  ],
+  "fresh_cpu_recovery_exact": true,
+  "provider_kernel_events": {
+    "DmlExecutionProvider": 1472,
+    "CPUExecutionProvider": 113
+  },
+  "profiles": [
+    {
+      "path": "onnx-dml_2026-12-22_09-46-21.json",
+      "sha256": "a18b956e2cd7b43df7d3e06a494f03b864bf59205c12b74a05bd02979a20c35f"
+    },
+    {
+      "path": "onnx-cpu_2026-12-22_09-46-25.json",
+      "sha256": "75e61488a7dc01dff799a57120c6a8b156d098b96a519f0d5fae7d922cca32b0"
+    }
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "code_sha256": "6b1d21a8dc42bf3e5e0b0f73dd65669bef60a5f7c5b0ca005af4983007f78f3a"
+}

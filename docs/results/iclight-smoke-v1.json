@@ -1,0 +1,168 @@
+{
+  "completed": true,
+  "plan_sha256": "ce06799d9c990c831ce2e849238faf25b3c13d44dcff8f8adb5cf0d23f199226",
+  "device": "cuda",
+  "torch_version": "2.7.1+cu128",
+  "preprocess_seconds": 5.1380129999888595,
+  "load_seconds": 139.01118329999736,
+  "inference_seconds": 42.409889700007625,
+  "peak_cuda_allocated_bytes": 2818278400,
+  "results": {
+    "original": {
+      "file": "original.png",
+      "sha256": "b8c8afe36141c45dd06f55d257d6b951b4c77a1a2c31fe09e78452cdda2dfcd4",
+      "detected_faces": 1,
+      "landmark_drift_from_original": {
+        "median_pixels": 0.0,
+        "p95_pixels": 0.0,
+        "max_pixels": 0.0,
+        "interpretation": "Landmark detector displacement, not biometric identity or texture accuracy."
+      },
+      "original_skin_region": {
+        "pixels": 8422,
+        "mae_rgb8": 0.0,
+        "max_absolute_rgb8": 0.0,
+        "changed_pixel_fraction": 0.0
+      },
+      "original_feature_region": {
+        "pixels": 1763,
+        "mae_rgb8": 0.0,
+        "max_absolute_rgb8": 0.0,
+        "changed_pixel_fraction": 0.0
+      },
+      "original_foreground_region": {
+        "pixels": 100213,
+        "mae_rgb8": 0.0,
+        "max_absolute_rgb8": 0.0,
+        "changed_pixel_fraction": 0.0
+      }
+    },
+    "foreground": {
+      "file": "foreground.png",
+      "sha256": "11a10a3509d64f7dbcfe227b58e0eb197bbb3c8ec2fa6bf35a43cb4b43951d9e",
+      "detected_faces": 1,
+      "landmark_drift_from_original": {
+        "median_pixels": 0.16545462039662473,
+        "p95_pixels": 0.43432525112387,
+        "max_pixels": 0.693221569848305,
+        "interpretation": "Landmark detector displacement, not biometric identity or texture accuracy."
+      },
+      "original_skin_region": {
+        "pixels": 8422,
+        "mae_rgb8": 1.2582521438598633,
+        "max_absolute_rgb8": 17.0,
+        "changed_pixel_fraction": 0.9875326525765852
+      },
+      "original_feature_region": {
+        "pixels": 1763,
+        "mae_rgb8": 1.2030630111694336,
+        "max_absolute_rgb8": 3.0,
+        "changed_pixel_fraction": 0.9818491208167895
+      },
+      "original_foreground_region": {
+        "pixels": 100213,
+        "mae_rgb8": 1.3389546871185303,
+        "max_absolute_rgb8": 13.0,
+        "changed_pixel_fraction": 0.9838843263848004
+      }
+    },
+    "vae_reconstruction": {
+      "file": "vae_reconstruction.png",
+      "sha256": "60b3000eb2d036e9d8afecc48043ab28b6faa599c8f757ef359d7b345ebd8ca7",
+      "detected_faces": 1,
+      "landmark_drift_from_original": {
+        "median_pixels": 0.36239642623004775,
+        "p95_pixels": 0.5596398875393541,
+        "max_pixels": 0.6244913268245919,
+        "interpretation": "Landmark detector displacement, not biometric identity or texture accuracy."
+      },
+      "original_skin_region": {
+        "pixels": 8422,
+        "mae_rgb8": 7.088023662567139,
+        "max_absolute_rgb8": 171.0,
+        "changed_pixel_fraction": 0.9994063167893612
+      },
+      "original_feature_region": {
+        "pixels": 1763,
+        "mae_rgb8": 11.575723648071289,
+        "max_absolute_rgb8": 171.0,
+        "changed_pixel_fraction": 1.0
+      },
+      "original_foreground_region": {
+        "pixels": 100213,
+        "mae_rgb8": 8.814595222473145,
+        "max_absolute_rgb8": 198.0,
+        "changed_pixel_fraction": 0.9968666739844132
+      }
+    },
+    "first_pass": {
+      "file": "first_pass.png",
+      "sha256": "24da6f44cc777648be1983fd223a7358f0dc32583ce8724eb129575dd9499775",
+      "detected_faces": 1,
+      "landmark_drift_from_original": {
+        "median_pixels": 0.9068153531383378,
+        "p95_pixels": 1.964488722551944,
+        "max_pixels": 3.874335527710597,
+        "interpretation": "Landmark detector displacement, not biometric identity or texture accuracy."
+      },
+      "original_skin_region": {
+        "pixels": 8422,
+        "mae_rgb8": 31.027151107788086,
+        "max_absolute_rgb8": 230.0,
+        "changed_pixel_fraction": 1.0
+      },
+      "original_feature_region": {
+        "pixels": 1763,
+        "mae_rgb8": 34.37001419067383,
+        "max_absolute_rgb8": 230.0,
+        "changed_pixel_fraction": 1.0
+      },
+      "original_foreground_region": {
+        "pixels": 100213,
+        "mae_rgb8": 40.124507904052734,
+        "max_absolute_rgb8": 230.0,
+        "changed_pixel_fraction": 0.9934140281201042
+      }
+    },
+    "second_pass": {
+      "file": "second_pass.png",
+      "sha256": "8ea64a1da4a9d96a42c7b3582ef61707f612fe95738a23a99fd11119ac17e63c",
+      "detected_faces": 1,
+      "landmark_drift_from_original": {
+        "median_pixels": 0.7537075773462268,
+        "p95_pixels": 1.8135626647229215,
+        "max_pixels": 2.4116809885419457,
+        "interpretation": "Landmark detector displacement, not biometric identity or texture accuracy."
+      },
+      "original_skin_region": {
+        "pixels": 8422,
+        "mae_rgb8": 30.372594833374023,
+        "max_absolute_rgb8": 211.0,
+        "changed_pixel_fraction": 1.0
+      },
+      "original_feature_region": {
+        "pixels": 1763,
+        "mae_rgb8": 32.479862213134766,
+        "max_absolute_rgb8": 211.0,
+        "changed_pixel_fraction": 1.0
+      },
+      "original_foreground_region": {
+        "pixels": 100213,
+        "mae_rgb8": 38.878421783447266,
+        "max_absolute_rgb8": 229.0,
+        "changed_pixel_fraction": 0.9891830401245347
+      }
+    }
+  },
+  "comparison": {
+    "path": ".artifacts/iclight-smoke-v1/comparison.png",
+    "sha256": "b8a4684a8454c4447f3a23e73aecea1fcbb697850ab8c965acfaa3966e604537"
+  },
+  "network_attempts": [],
+  "training_performed": false,
+  "cpu_tested": false,
+  "photoshop_tested": false,
+  "production_enabled": false,
+  "professional_retouching_quality_verified": false,
+  "interpretation": "One public RGB8 portrait; generation and VAE reconstruction diagnostics only. No professional target, identity verifier, pore metric, or native high-resolution test."
+}

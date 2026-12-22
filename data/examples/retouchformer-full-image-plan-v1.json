@@ -1,0 +1,61 @@
+{
+  "protocol": "retouchformer-native-image-v1",
+  "created_on": "2026-12-22",
+  "selection": "Three existing engineering files representing two NASA portraits, selected before full-image candidate inference. The RGB16 file derives from the first RGB8 photograph with synthetic low bits; it is not RAW or an independent photograph.",
+  "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+  "samples": [
+    {
+      "id": "first-rgb8",
+      "input": ".artifacts/photometric-highres/validation/source.png",
+      "sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "size_wh": [6253, 3909],
+      "dtype": "uint8",
+      "output": ".artifacts/retouchformer-full8-v1",
+      "crops_xy": [[2300, 800], [2700, 3000]]
+    },
+    {
+      "id": "first-rgb16",
+      "input": ".artifacts/rgb16-highres/input.png",
+      "sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "size_wh": [6253, 3909],
+      "dtype": "uint16",
+      "output": ".artifacts/retouchformer-full16-v1",
+      "crops_xy": [[2300, 800], [2700, 3000]]
+    },
+    {
+      "id": "second-rgb8",
+      "input": ".artifacts/segmentation-fixtures/NHQ202009150002/source.png",
+      "sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "size_wh": [6434, 4021],
+      "dtype": "uint8",
+      "output": ".artifacts/retouchformer-second-full8-v1",
+      "crops_xy": [[2300, 800], [3500, 3000]]
+    }
+  ],
+  "processing": {
+    "device": "auto",
+    "region": "both",
+    "skin_threshold": 0.6,
+    "strength": 1.0,
+    "tile_size": 512,
+    "stride": 384,
+    "grid_origin_xy": [-64, -64],
+    "weight": "outer product of Hann with one-dimensional minimum 0.05",
+    "resizing": false,
+    "protection": "MediaPipe facial landmarks; mask cleared over eyes, eyebrows and lips"
+  },
+  "engineering_requirements": {
+    "outside_mask_max_error": 0,
+    "protected_max_error": 0,
+    "source_file_unchanged": true,
+    "saved_effect_mask_reconstruction_exact": true,
+    "original_dtype_and_icc_preserved": true,
+    "python_socket_connect_attempts": 0
+  },
+  "overlap_metric": "Weighted standard deviation of patch corrections in overlap, expressed in RGB8 units. Descriptive only; it is not a validated visible-seam or skin-quality threshold.",
+  "fallback_probe": "Inject one RuntimeError in a CUDA forward call, then execute the real model on CPU and compare with a separate real CPU call on the same RGB16 512-pixel input. Do not induce actual out-of-memory.",
+  "training_allowed": false,
+  "reserved_test_inference_allowed": false,
+  "production_enabled": false,
+  "professional_quality_claim_allowed": false
+}

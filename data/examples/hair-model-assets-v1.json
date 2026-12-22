@@ -1,0 +1,65 @@
+{
+  "format_version": 1,
+  "kind": "hair-matting-research-assets",
+  "checked_on": "2026-12-22",
+  "assets": [
+    {
+      "filename": "model.onnx",
+      "url": "https://huggingface.co/Xenova/modnet/resolve/fa2fa546052fba4c08921230a26cc69a333fca12/onnx/model.onnx",
+      "bytes": 25888640,
+      "sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9"
+    },
+    {
+      "filename": "hf-readme.md",
+      "url": "https://huggingface.co/Xenova/modnet/resolve/fa2fa546052fba4c08921230a26cc69a333fca12/README.md",
+      "bytes": 2793,
+      "sha256": "1da7732f6fb4907d9922af2c9d6a1aa8b851f6d6d7641fb0c335e341f1305be8"
+    },
+    {
+      "filename": "config.json",
+      "url": "https://huggingface.co/Xenova/modnet/resolve/fa2fa546052fba4c08921230a26cc69a333fca12/config.json",
+      "bytes": 83,
+      "sha256": "e144d8af9b1f09649785c77f592a76bbc69504ae02e43700663b2a9f00d9c8a2"
+    },
+    {
+      "filename": "preprocessor_config.json",
+      "url": "https://huggingface.co/Xenova/modnet/resolve/fa2fa546052fba4c08921230a26cc69a333fca12/preprocessor_config.json",
+      "bytes": 365,
+      "sha256": "07d83634b1fdd20142ca6e3fe55ab92b558f56d1b0f005ff3a7926f1c9e1165d"
+    },
+    {
+      "filename": "LICENSE",
+      "url": "https://raw.githubusercontent.com/ZHKKKe/MODNet/28165a451e4610c9d77cfdf925a94610bb2810fb/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "filename": "upstream-readme.md",
+      "url": "https://raw.githubusercontent.com/ZHKKKe/MODNet/28165a451e4610c9d77cfdf925a94610bb2810fb/README.md",
+      "bytes": 6475,
+      "sha256": "be9f8603539c2e1820e1eb0d58eb75b348e30bfd2de45799500b2cd6aa2ad9ed"
+    },
+    {
+      "filename": "Model Card - Hair Segmentation.pdf",
+      "url": "https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Hair/resolve/636ae705ff62db7fcdb8af27b19abb8ffc168f34/Model%20Card%20-%20Hair%20Segmentation.pdf",
+      "bytes": 341893,
+      "sha256": "369a9ded9ed15dce5525d05ff00bedce54f9e3b9033195609eff49f479c94c67"
+    },
+    {
+      "filename": "hair-readme.md",
+      "url": "https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Hair/resolve/636ae705ff62db7fcdb8af27b19abb8ffc168f34/README.md",
+      "bytes": 8013,
+      "sha256": "ff42b1c91b9ff00ea756a5ac7fc03a5bf00d80442a2b8fa692f752731a46e7d6"
+    },
+    {
+      "filename": "hair_segmenter.tflite",
+      "url": "https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Hair/resolve/636ae705ff62db7fcdb8af27b19abb8ffc168f34/hair_segmenter.tflite",
+      "bytes": 781618,
+      "sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84"
+    }
+  ],
+  "licenses": "Apache-2.0 as declared by publishers; retain upstream LICENSE, READMEs and hair model-card PDF.",
+  "scope": "Local portrait alpha and hair segmentation research; not a trained stray-hair removal model.",
+  "production_enabled": false,
+  "photographs_included": false
+}

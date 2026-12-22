@@ -1,0 +1,28 @@
+{
+  "protocol": "native-transport-ranking-evaluation-v2",
+  "precision_report_sha256": "8544d0fa469904212a3d11fb80e6ae78bbda977e89d19a8236ff3b12fb6f647a",
+  "selected_step": 5500,
+  "checkpoint_sha256": "31d6e0b4655abead15328c5cf82f52e4ada4d74c7f667ee365a2aa05ea7e90f1",
+  "onnx_sha256": "72d366d871b53fcac4dd8e4c920313863ccf8251dc9ef19443fa27dcdf527cf7",
+  "card_sha256": "c031b04f5182be835842311063c9c260cf0e3db379716ae50aa773d1f6d6934d",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "runtime_score_max_abs": 0.001,
+  "score_reference": "Torch CPU. CUDA FP32 disables cuDNN TF32; original training used TF32 and remains documented separately.",
+  "evaluations": {
+    "torch-cuda": "torch-cuda-fp32",
+    "onnx-cpu": "onnx-cpu",
+    "onnx-dml": "onnx-dml"
+  },
+  "code_sha256": {
+    "scripts/evaluate_transport_ranker_v2.py": "22d8e96c39df833ad234678307900ca3178ba557ba7f754f70528ec6f7dd2082",
+    "scripts/check_transport_precision.py": "ca610a4478c69c96b217514bcb785bf517c9168356ca945e6e3c791e51f2e665"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

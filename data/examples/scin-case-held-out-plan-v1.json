@@ -1,0 +1,365 @@
+{
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "model_source": "runs/modelscope-blemish/source",
+  "trainable_parameters": 110788,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "steps": 2000,
+  "evaluate_every": 100,
+  "seed": 42,
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "threshold": 0.5,
+  "views": [
+    "identity",
+    "flip_horizontal",
+    "rotate90",
+    "dark_warm",
+    "light_cool"
+  ],
+  "optimizer": "AdamW",
+  "halo": 192,
+  "cached_full_logit_tolerance": 0.0001,
+  "selected_cached_probability_tolerance": 0.0001,
+  "protocol": "scin-case-held-out-v1",
+  "split_seed": 20261222,
+  "folds": [
+    {
+      "fold": 0,
+      "train": [
+        "scin-0000-native",
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0004-native",
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0007-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0017-native",
+        "scin-0020-native",
+        "scin-0023-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0008-native",
+        "scin-0018-native",
+        "scin-0022-native"
+      ],
+      "held_out": [
+        "scin-0001-native",
+        "scin-0009-native",
+        "scin-0014-native",
+        "scin-0024-native"
+      ]
+    },
+    {
+      "fold": 1,
+      "train": [
+        "scin-0001-native",
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0007-native",
+        "scin-0009-native",
+        "scin-0013-native",
+        "scin-0018-native",
+        "scin-0022-native",
+        "scin-0023-native",
+        "scin-0024-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0012-native",
+        "scin-0014-native",
+        "scin-0017-native"
+      ],
+      "held_out": [
+        "scin-0000-native",
+        "scin-0004-native",
+        "scin-0008-native",
+        "scin-0020-native"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "scin-0001-native",
+        "scin-0004-native",
+        "scin-0006-native",
+        "scin-0008-native",
+        "scin-0009-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0014-native",
+        "scin-0017-native",
+        "scin-0018-native",
+        "scin-0020-native",
+        "scin-0024-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0000-native",
+        "scin-0005-native",
+        "scin-0007-native"
+      ],
+      "held_out": [
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0022-native",
+        "scin-0023-native"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "scin-0000-native",
+        "scin-0001-native",
+        "scin-0004-native",
+        "scin-0007-native",
+        "scin-0008-native",
+        "scin-0009-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0014-native",
+        "scin-0018-native",
+        "scin-0020-native",
+        "scin-0022-native",
+        "scin-0024-native"
+      ],
+      "validation": [
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0023-native"
+      ],
+      "held_out": [
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0017-native",
+        "scin-0025-native"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "scin-0000-native",
+        "scin-0001-native",
+        "scin-0002-native",
+        "scin-0003-native",
+        "scin-0004-native",
+        "scin-0005-native",
+        "scin-0006-native",
+        "scin-0009-native",
+        "scin-0014-native",
+        "scin-0017-native",
+        "scin-0022-native",
+        "scin-0023-native",
+        "scin-0025-native"
+      ],
+      "validation": [
+        "scin-0008-native",
+        "scin-0020-native",
+        "scin-0024-native"
+      ],
+      "held_out": [
+        "scin-0007-native",
+        "scin-0012-native",
+        "scin-0013-native",
+        "scin-0018-native"
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "id": "scin-0000-native",
+      "case_id": "339612674991011131",
+      "source_image_sha256": "f28bdf68e7d668afab5b0387630f708a2170b8204f1c80d31a294b3a17e3f918",
+      "candidate_pixels": 130,
+      "retained_pixels": 6525,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0001-native",
+      "case_id": "3043670062961372946",
+      "source_image_sha256": "2ccfc518cb6cd8e0436f8104b0667b84859beca11dfcd8cfe25bf97089fc47fa",
+      "candidate_pixels": 618,
+      "retained_pixels": 4570,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0002-native",
+      "case_id": "-141393122114413977",
+      "source_image_sha256": "2546728488ba064a674252f3fa20a3fc0bc191f2d2eaec838acaaf7bb131b887",
+      "candidate_pixels": 49,
+      "retained_pixels": 1726,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0003-native",
+      "case_id": "6857595741723301953",
+      "source_image_sha256": "69e5bd2ffe49ea8a3777663ab24865bb9826ae15c8698b6a3321e21db264f185",
+      "candidate_pixels": 0,
+      "retained_pixels": 7200,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0004-native",
+      "case_id": "8496458793428452573",
+      "source_image_sha256": "cf126865ee9472f0ccfc8d9212a04d7ff0f8b677091c507f40d55a09d28db4eb",
+      "candidate_pixels": 197,
+      "retained_pixels": 3931,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0005-native",
+      "case_id": "-1698000878108568001",
+      "source_image_sha256": "7e553d977cd4eb8a6df5898f0d2e7618aa5d1258d9ffd3d6cfa9113a7cec6b96",
+      "candidate_pixels": 0,
+      "retained_pixels": 3122,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0008-native",
+      "case_id": "-5482041191223063337",
+      "source_image_sha256": "d21fe6ebc61899e7fc2ee9ba6b77d4015339a7874642bfdc6b02ae8513a2423c",
+      "candidate_pixels": 596,
+      "retained_pixels": 4500,
+      "original_split": "validation"
+    },
+    {
+      "id": "scin-0018-native",
+      "case_id": "-209875406325111802",
+      "source_image_sha256": "a07bfd815d12a47b730f5ef184e9ec2cfe1d77c79a8721fd1c3a6717d51b05fa",
+      "candidate_pixels": 0,
+      "retained_pixels": 3525,
+      "original_split": "validation"
+    },
+    {
+      "id": "scin-0022-native",
+      "case_id": "-3709809055383318696",
+      "source_image_sha256": "6379032d11266b6d627d4482bf4acb29b41f3a03e11d0f33a42b5caf3229e162",
+      "candidate_pixels": 243,
+      "retained_pixels": 6224,
+      "original_split": "validation"
+    },
+    {
+      "id": "scin-0006-native",
+      "case_id": "2449169882294231662",
+      "source_image_sha256": "8264c4ce053e0724edf7af121b83bf2932d4351877923749f37685a791b05186",
+      "candidate_pixels": 194,
+      "retained_pixels": 3706,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0007-native",
+      "case_id": "581680478044802339",
+      "source_image_sha256": "076458cb8841a4e46ae7d7effb07b7cbf0d9abe7e073d50a1a5ad7e43cea8d2d",
+      "candidate_pixels": 394,
+      "retained_pixels": 5400,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0009-native",
+      "case_id": "-9099005241992076854",
+      "source_image_sha256": "641a164a7ae99a1a0396ab309f260bb531e66ed9d414e0754058ad469065ee9a",
+      "candidate_pixels": 149,
+      "retained_pixels": 3081,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0012-native",
+      "case_id": "4463336892130730813",
+      "source_image_sha256": "e56f7d45fee2344eb601fa8bbe767c351357262420c175b00e7aa9d28920abe6",
+      "candidate_pixels": 278,
+      "retained_pixels": 3850,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0013-native",
+      "case_id": "6886983180384047204",
+      "source_image_sha256": "dde3fc64b6c78abfc7d51eaad0550128c6796fd308591fd290986ef0b082c629",
+      "candidate_pixels": 0,
+      "retained_pixels": 3629,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0014-native",
+      "case_id": "-63753751533757188",
+      "source_image_sha256": "ba63ec3f43e9d361d376abc30ff4bb0293ce165b940887d6148dfdbaeb2aa347",
+      "candidate_pixels": 0,
+      "retained_pixels": 4950,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0017-native",
+      "case_id": "-3106778686281302656",
+      "source_image_sha256": "a8fd1bacfed06eefd18dfc5a44c348ad5e0880d382df552d749046730c482ad5",
+      "candidate_pixels": 599,
+      "retained_pixels": 1737,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0020-native",
+      "case_id": "-9005882062345004980",
+      "source_image_sha256": "5e9035737f7648555ffffef4a317be7a62da5e9f54535b09bd794cf1f7830aeb",
+      "candidate_pixels": 0,
+      "retained_pixels": 3481,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0023-native",
+      "case_id": "-4863956147628945574",
+      "source_image_sha256": "f1295ae6c09c51253f41758f56af8ba95c9a6725360d9e59617b317787a658f3",
+      "candidate_pixels": 540,
+      "retained_pixels": 2299,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0024-native",
+      "case_id": "8370988571035598148",
+      "source_image_sha256": "95f0e19aa121dd556d2d8d4b57b9afff99d6de4ebc81f0f5cecbae8eb481dcca",
+      "candidate_pixels": 149,
+      "retained_pixels": 5500,
+      "original_split": "train"
+    },
+    {
+      "id": "scin-0025-native",
+      "case_id": "-6775873808112170724",
+      "source_image_sha256": "c40896b4abd28e721f3ac94ab07a43f3eec49f2dd103ed9b18063df1f09a1687",
+      "candidate_pixels": 317,
+      "retained_pixels": 2500,
+      "original_split": "train"
+    }
+  ],
+  "reference_report": "runs/scin-context-training-v1/report.json",
+  "reference_report_sha256": "1f5d0032b259334cd2c75d6b321ea4090abdcf3bbed3bf5d9d8abd1d7afbb8a4",
+  "baseline_reproduction_probability_tolerance": 1e-06,
+  "initialization": "Every fold starts at the same published ModelScope tail, never at a previously fitted fold or the selected 17-case checkpoint.",
+  "selection": "Train on 13 cases; choose earliest minimum balanced BCE over steps 0,100,...,2000 on three inner-validation cases. Four held-out cases evaluated only after selection; each source case held out once.",
+  "cache": "Shared frozen-backbone features from all five input views; no learned normalization or batch statistics across cases. Only the indexed training tensors are passed to optimization; only inner validation tensors determine selection.",
+  "reporting": "Report every fold and pooled held-out predictions, plus per-case macro metrics. Do not select a winning fold, threshold or new hyperparameters from held-out results.",
+  "limitations": "Development cross-validation of the same twenty previously seen case images and assistant drafts. Earlier architecture decisions used this dataset. Not an independent external test, expert assessment or confirmed person-disjoint split.",
+  "expert_verified": false,
+  "independent_external_test": false,
+  "production_enabled": false,
+  "reserved_test_pixels_read": false,
+  "code_sha256": {
+    "training/skin_case_folds.py": "881211c87bbc7155d9f921289aac0a2c1ff5069db258a1581517c0949a91faac",
+    "training/train_skin_case_validation.py": "704e12e0568fb48d52911b850678442db9e2e4800c30cf6206fe37dab3f5953e",
+    "training/skin_context.py": "830d48072df611f04443bc674c0ed2a34b49d03809c1ec5fe77492275e856e7d",
+    "training/skin_context_decoder.py": "46c8e5084604439c5058caff49c9c57a6c46a7dff9eda2ca7ef72ecc69f395cf",
+    "training/skin_augmentation.py": "8fa1232aa7b92fb7ed6ca616752ecbb4538e9fa077ed6952793d56b13a036191",
+    "training/skin_transfer.py": "2a8c0aa228cf9bc6ff28ad5351e47b85c7d9e5ac2fcc8153f0c7f5aa9d4a18dd",
+    "training/partial_skin.py": "634eca04afea0b8643757372a9a1817f632f96e3b7e098cd8bb255affe9d623c",
+    "training/data.py": "038727c9e546993ee2348f0906eb569162819732d5c076d18a71dec53e5770a8",
+    "training/blemish_candidate.py": "9129435143353d80f7376cccc3d1eae19d8f9d0e0f54080925e643cd454371f4",
+    "training/blemish_network.py": "7a3ea3655b32a0f69d8d7fdda1ed22f8b79ce69f1b38ab86f93d7dcb5065664c",
+    "training/train_partial_skin.py": "4bf0a0f255fd0801ae2ff00f18352d23d7f74918dabdde72c96b511a3af15f13"
+  }
+}

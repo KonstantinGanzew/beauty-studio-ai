@@ -1,0 +1,45 @@
+{
+  "protocol": "native-repair-mixture-diagnostic-v1",
+  "cases": 192,
+  "contexts": [
+    "global512",
+    "local128"
+  ],
+  "fixed_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "oracle_grid": "101 equally spaced CNN coefficients in [0,1], per connected mask component",
+  "oracle_modes": [
+    "minimum-rgb-error",
+    "texture-constrained"
+  ],
+  "texture_constraint": "Each component gradient-energy ratio 0.85..1.15; if target energy is zero, predicted energy must be zero. If no feasible grid weight exists, retain explicit infeasibility and use minimum RGB error.",
+  "parent_summaries_sha256": {
+    "native-repair-v1.json": "f6626f0d37aecb4f1d1a2e0c5d44ac9699e4f0ee7623e33f32cee85cdb80beca",
+    "native-repair-regions-v1.json": "86ed67b0f9d13d37c831595567535dc42632597fb4b5bcbf7d0e22c3ca012db9"
+  },
+  "baseline_report_sha256": "979f230ef8bf72b01a22e007c32f93ef16a2f7149870d068b8c21e9084ed838a",
+  "global_report_sha256": "0809d6e59fced0616e934ceeb88b77434674c47b223403fbc2a1aefaad3cd1fa",
+  "local_report_sha256": "6f0b478ac4d1b9c96212ef6e56f514aace91eb6a7494afecce09a8fd250a5ef5",
+  "code_sha256": {
+    "training/repair_mixture.py": "66c6d34070844b0f876d0a4820b7204f2c527a317b49afe094183714f5f306a3",
+    "scripts/diagnose_repair_mixture.py": "9a6d733f2f216353dada0497d201fefd8f6083b485a1e8e67599d45dc2127135"
+  },
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "production_enabled": false,
+  "new_training_steps": 0,
+  "limitations": [
+    "Oracles read the original hidden target and cannot be deployed or used as inference results.",
+    "Finite coefficient grid is not a continuous/spatial mixture bound.",
+    "Prior development subjects, checkpoint and contexts already inspected; exploratory only.",
+    "Original hidden pixels are not professional blemish-removal targets; texture energy is not perceptual naturalness."
+  ]
+}

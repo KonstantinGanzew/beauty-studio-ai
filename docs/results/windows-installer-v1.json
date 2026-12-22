@@ -1,0 +1,81 @@
+{
+  "version": "0.43.0",
+  "revision": 1,
+  "installer": "dist/BeautyStudioAI-0.43.0-Setup-r1.exe",
+  "installer_sha256": "d725048783dbb755da2a9e3d5e711213d5414b6e92bb03f726ae352be0658487",
+  "bytes": 549905589,
+  "payload_files": 19059,
+  "payload_bytes": 976296977,
+  "payload_manifest_sha256": "c1b8843f32e32ab49ab9f7e369ea75c88962294554947e9f4afa92239d64fb4f",
+  "source_sha256": "c17f8082958dff92dc21b4bf7cfe0c874add632d5281a8240d92aa736d8dd02c",
+  "compiler_archive_sha256": "ba63dffc4410ee89193e1cb5a41989991bd77c61068da17e3156d136b7b0b3d8",
+  "compiler_version": "3.13",
+  "digitally_signed": false,
+  "research_data_included": false,
+  "optional_research_models_included": false,
+  "completed": true,
+  "lifecycle": {
+    "panel_registered": true,
+    "uninstall_registered": true,
+    "duplicate_install_refused": true,
+    "uninstall_refused_pending_job_without_removing_files": true,
+    "uninstall_registered_entry_removed": true,
+    "owner_record_removed": true,
+    "uninstaller_stopped_owned_service": true,
+    "previous_panel_restored_exactly": true,
+    "registry_values_restored_exactly": true,
+    "previous_registry_backup_preserved": true,
+    "existing_service_connection_unchanged": true,
+    "user_added_file_preserved": true
+  },
+  "install_seconds": 64.76499999999942,
+  "new_windows_tests_passed": 7,
+  "junit_sha256": "03ce8a4e51fc5d3112118a3019dadecf6bab9e301a7a4532c63669b828c527de",
+  "source_files_sha256": {
+    "LICENSE": "01536994b0b6ef81d8f61032265016ec2d331ffc6b2eca8e7b270a958bee0312",
+    "scripts/build_windows_installer.py": "622bc195a18ab5c5f7de1beba455ee75a46e074c3ae1241ed6f8748e0ea0b15b",
+    "packaging/windows/BeautyStudioAI.nsi": "8adfc493aaea921febd844c402bbb1fc6f7b2371e85765d2bfd31ab9866e279f",
+    "packaging/windows/Installer.ps1": "dc8a4a1cf5ad3418303ba02c9011bc9eba1798109a66fe691109a3fa47eceaba",
+    "tests/test_windows_installer.py": "824ccf8473b58eb6e78f4050406e054d2f1b4cb97b07e6a1e86bce441e07f9ed",
+    "docs/WINDOWS_INSTALLER.md": "08dbd9430547a8cc305be36176a1536de43d0016e6bf6db747539ac0d10fce64"
+  },
+  "original_archive_and_624_files_unchanged": true,
+  "installed_panel_restored_exactly": true,
+  "existing_backend_pid": 24004,
+  "existing_backend_version": "0.43.0",
+  "cpu_smoke": {
+    "skin": {
+      "masked_pixels": 7088,
+      "outside_mask_max_error": 0,
+      "seconds": 3.625,
+      "heal_provider": "not loaded"
+    },
+    "heal": {
+      "masked_pixels": 145,
+      "outside_mask_max_error": 0,
+      "seconds": 10.047,
+      "heal_provider": "CPUExecutionProvider"
+    }
+  },
+  "installed_service_smoke": {
+    "skin_mask": {
+      "masked_pixels": 7088,
+      "outside_mask_max_error": 0,
+      "seconds": 2.157,
+      "heal_provider": "not loaded"
+    },
+    "heal": {
+      "masked_pixels": 145,
+      "outside_mask_max_error": 0,
+      "seconds": 13.672,
+      "heal_provider": "DmlExecutionProvider+CPUExecutionProvider"
+    }
+  },
+  "new_photoshop_document_processing_test": false,
+  "photoshop_2021_runtime_verified": false,
+  "installer_gui_visually_reviewed": false,
+  "fresh_windows_vm_tested": false,
+  "full_product_suite_repeated": false,
+  "professional_retouching_quality_verified": false,
+  "first_attempt_notes": "An initial harness timeout killed the installer parent while registration was still active. Its child was inspected to completion and the prior panel recovered. Filesystem validation was optimized. The second test incorrectly expected eager LaMa loading; lifecycle cleanup passed. The final test checks DirectML after real inference and does not kill a live installer on observation expiry."
+}

@@ -1,0 +1,48 @@
+{
+  "protocol": "native-full-ranking-training-v1",
+  "control_plan_sha256": "d0bea6812599e0163bbc07db21a2f9918eb8d705d019464331a0cb14b0d73f23",
+  "control_report_sha256": "63e6ce39c84e7b466e8f73f9c1fe0b17aa387600441f329994f910a2ce6881f1",
+  "parent_checkpoint_sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428",
+  "fit_summary_sha256": "4e88ce1783e0838ce18d4eb1d43dc0da64623e16f479c986eea358f3b515cbd0",
+  "fit_review_sha256": "efb0693b42ee3758b44474e6c7b63d53fc9c795cf602d2ac67d1d53e2b9a1110",
+  "initial_steps": 13000,
+  "additional_steps": 1000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "full": false
+  },
+  "batch_groups": 16,
+  "sampled_candidates_max": 32,
+  "sampling": "Train with every valid candidate in each of 16 groups. The old 32-candidate sampling call is still consumed solely to reproduce group/augmentation RNGs and verify control subsets; it does not restrict training inputs.",
+  "reference_sampling_sequence_sha256": "aeb7111d6bfccf41472c89f6e9f317320e66337f04ff7061ffe9745f0524ebd3",
+  "new_branch_seed": 20261222,
+  "architecture": "native-skin-donor-ranker-focused-48-v1",
+  "architecture_change": "None. Focused 24865-parameter model, parent weights and two AdamW groups unchanged.",
+  "optimizer": "Restore both parent AdamW groups unchanged: lr .0003, weight decay .0001. No new parameter group.",
+  "temperature_rgb8": 1.0,
+  "gradient_clip": 1.0,
+  "threads": 2,
+  "inference_chunk": 384,
+  "precision": "Float32, cuDNN/matmul TF32 disabled, deterministic algorithms.",
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "control_reuse": "Compare to frozen control steps 0/500/1000 from native-context-ranking-v1. Verify initial scores, reconstructed old batches at 1/500/1000, full reference sampling sequence and final RNG states; do not repeat control training.",
+  "budget": "Exactly 1000 additional steps, no automatic extension from development results.",
+  "code_sha256": {
+    "training/train_full_ranker.py": "7bf80d5dcc587a02f360693e2cbd7cbc325aff5f690a08c188904875a348b062",
+    "training/ranking_diagnostics.py": "5e844feab97bfe881f743db8fd5af418b79a18e5aaefcd0f833be2f02b5add8a"
+  },
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "limitations": [
+    "Same repeatedly used development cohort; not an independent final quality test.",
+    "Synthetic reconstruction costs, not professional beauty after images.",
+    "This isolates full versus sampled candidate competition at matched groups and steps, not equal FLOPs or wall time."
+  ]
+}

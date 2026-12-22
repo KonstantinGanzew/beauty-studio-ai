@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "kind": "vitmatte-native-alpha-research",
+  "checked_on": "2026-12-22",
+  "code_license": "MIT; Copyright (c) 2023 Hust Vision Lab",
+  "publisher_weights_license": "Apache-2.0 (Hugging Face model card)",
+  "assets": [
+    {
+      "filename": "README.md",
+      "url": "https://huggingface.co/Xenova/vitmatte-small-composition-1k/resolve/6bc1297f6140f055a227b6d2cfe8c093281f35d2/README.md",
+      "bytes": 3177,
+      "sha256": "7e5780793d80dc3ffd4496d6c1ab115e230b131dbf3deef78e82562c6d582c6b"
+    },
+    {
+      "filename": "config.json",
+      "url": "https://huggingface.co/Xenova/vitmatte-small-composition-1k/resolve/6bc1297f6140f055a227b6d2cfe8c093281f35d2/config.json",
+      "bytes": 961,
+      "sha256": "c5b651a478bc22d7e54a69d28d0c8683f99ca84de24c581c8db8818d008f680d"
+    },
+    {
+      "filename": "preprocessor_config.json",
+      "url": "https://huggingface.co/Xenova/vitmatte-small-composition-1k/resolve/6bc1297f6140f055a227b6d2cfe8c093281f35d2/preprocessor_config.json",
+      "bytes": 284,
+      "sha256": "0db558038b96a3f5c97e46d4ec8966fcc479e9aa58a391bca60b5094a5f7fee0"
+    },
+    {
+      "filename": "LICENSE",
+      "url": "https://raw.githubusercontent.com/hustvl/ViTMatte/8cd7ef068380977c3962c4cb733cb1fe7f2241a5/LICENSE",
+      "bytes": 1071,
+      "sha256": "14d074b534e2301f5d035d6425868d2627530d36e5be81e0a62876f7e8ecd108"
+    },
+    {
+      "filename": "upstream-readme.md",
+      "url": "https://huggingface.co/hustvl/vitmatte-small-composition-1k/resolve/6a58ad7646403c1df626fbd746900aec7361ea1d/README.md",
+      "bytes": 1716,
+      "sha256": "5545af4bf41cc017cd1a75ff096d27ff4e6e6ea0bb41c9a272dd4072a0fefaaf"
+    },
+    {
+      "filename": "model.onnx",
+      "url": "https://huggingface.co/Xenova/vitmatte-small-composition-1k/resolve/6bc1297f6140f055a227b6d2cfe8c093281f35d2/onnx/model.onnx",
+      "bytes": 103885865,
+      "sha256": "bf28d2e0be2c073286e88d60ad649d7123da2749a2d99133fd1098d5887e0225"
+    }
+  ],
+  "training_performed": false,
+  "production_enabled": false,
+  "underlying_training_data_acquired": false
+}

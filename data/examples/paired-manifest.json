@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "task": "skin_tone",
+  "dataset": {
+    "id": "replace-with-reviewed-paired-dataset",
+    "source": "replace-with-source-and-attribution",
+    "license": "replace-with-actual-license",
+    "use_scope": "unknown",
+    "rights_note": "Record permitted uses and the provenance of each source/reference pair.",
+    "subject_groups_reviewed": false,
+    "alignment_reviewed": false,
+    "effect_isolation_reviewed": false
+  },
+  "samples": [
+    {"id":"train-correction","image":"images/train-correction.png","target":"targets/train-correction.png","editable_mask":"masks/train-correction-editable.png","protected_mask":"masks/train-correction-protected.png","subject_id":"train-person-1","session_id":"train-session-1","split":"train","annotation_kind":"human","pair_kind":"correction"},
+    {"id":"train-identity","image":"images/train-identity.png","target":"images/train-identity.png","editable_mask":"masks/train-identity-editable.png","protected_mask":"masks/train-identity-protected.png","subject_id":"train-person-2","session_id":"train-session-2","split":"train","annotation_kind":"human","pair_kind":"identity"},
+    {"id":"validation-correction","image":"images/validation-correction.png","target":"targets/validation-correction.png","editable_mask":"masks/validation-correction-editable.png","protected_mask":"masks/validation-correction-protected.png","subject_id":"validation-person-1","session_id":"validation-session-1","split":"validation","annotation_kind":"human","pair_kind":"correction"},
+    {"id":"validation-identity","image":"images/validation-identity.png","target":"images/validation-identity.png","editable_mask":"masks/validation-identity-editable.png","protected_mask":"masks/validation-identity-protected.png","subject_id":"validation-person-2","session_id":"validation-session-2","split":"validation","annotation_kind":"human","pair_kind":"identity"},
+    {"id":"test-correction","image":"images/test-correction.png","target":"targets/test-correction.png","editable_mask":"masks/test-correction-editable.png","protected_mask":"masks/test-correction-protected.png","subject_id":"test-person-1","session_id":"test-session-1","split":"test","annotation_kind":"human","pair_kind":"correction"},
+    {"id":"test-identity","image":"images/test-identity.png","target":"images/test-identity.png","editable_mask":"masks/test-identity-editable.png","protected_mask":"masks/test-identity-protected.png","subject_id":"test-person-2","session_id":"test-session-2","split":"test","annotation_kind":"human","pair_kind":"identity"}
+  ]
+}

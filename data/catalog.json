@@ -1,0 +1,536 @@
+{
+  "format_version": 1,
+  "checked_on": "2026-12-22",
+  "downloaded": true,
+  "related_model_research": [
+    {
+      "id": "retouchformer-reference-research-v1",
+      "checked_on": "2026-12-22",
+      "source": "https://github.com/Davidcoach/RetouchFormer_AAAI_24",
+      "revision": "1a40a2eb594cadb33de2ca812d020f62e496df3c",
+      "pinned_assets": "data/examples/retouchformer-audit-assets-v1.json",
+      "publisher_weight_card_license": "MIT",
+      "reference_code_redistribution_permission_confirmed": false,
+      "underlying_author_training_data": "FFHQR, per upstream README",
+      "underlying_training_data_acquired": false,
+      "new_photos_downloaded": false,
+      "training_performed": false,
+      "scope": "Separate local CPU/CUDA reference audit; source and weights excluded from distribution.",
+      "controlled_cases_including_unchanged_sources": 18,
+      "real_portrait_sources_used": 6,
+      "expert_defect_preservation_labels_available": false,
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "report": "docs/results/retouchformer-research-v1.json"
+    },
+    {
+      "id": "neural-frequency-research-v1",
+      "checked_on": "2026-12-22",
+      "source": "https://github.com/lime-j/DeepFSPIS",
+      "revision": "f59d9d8baca876544abb157524db9fa5b628abd3",
+      "pinned_assets": "data/examples/deepfspis-assets-v1.json",
+      "publisher_repository_license": "MIT; Copyright (c) 2022 Mingjia Li",
+      "underlying_author_training_data": "BSDS500 train and first 10000 COCO images alphabetically, per upstream README",
+      "underlying_training_data_acquired": false,
+      "new_photos_downloaded": false,
+      "training_performed": false,
+      "scope": "Frozen neural base and exact native Photoshop residuals in a separate research PSD command.",
+      "controlled_synthetic_cases": 6,
+      "real_portraits_used": 2,
+      "expert_structure_texture_labels_available": false,
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "report": "docs/results/frequency-research-v1.json"
+    },
+    {
+      "id": "native-hair-matting-research-v2",
+      "checked_on": "2026-12-22",
+      "source": "https://huggingface.co/Xenova/vitmatte-small-composition-1k",
+      "revision": "6bc1297f6140f055a227b6d2cfe8c093281f35d2",
+      "pinned_assets": "data/examples/vitmatte-assets-v1.json",
+      "upstream_code_license": "MIT; Copyright (c) 2023 Hust Vision Lab",
+      "publisher_weights_license": "Apache-2.0 in the Hugging Face-authored card",
+      "scope": "Native alpha refinement and explicitly requested experimental LaMa reconstruction of geometric proposals.",
+      "new_photos_downloaded": false,
+      "underlying_training_data_acquired": false,
+      "training_performed": false,
+      "controlled_synthetic_cases": 6,
+      "real_portraits_used": 2,
+      "real_hair_alpha_ground_truth_available": false,
+      "learned_stray_hair_classifier": false,
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "report": "docs/results/native-hair-research-v2.json"
+    },
+    {
+      "id": "hair-matting-research-v1",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://github.com/ZHKKKe/MODNet",
+        "https://huggingface.co/Xenova/modnet",
+        "https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Hair"
+      ],
+      "pinned_assets": "data/examples/hair-model-assets-v1.json",
+      "publisher_weights_license": "Apache-2.0",
+      "scope": "Frozen portrait alpha and hair probability, full frame plus separate detail crop; not stray-hair removal.",
+      "new_photos_downloaded": false,
+      "training_performed": false,
+      "reused_evaluation_manifest": "data/local/easyportrait-teeth-v2/manifest.json",
+      "validation_images": 32,
+      "test_inference_performed": false,
+      "hair_or_alpha_ground_truth_available": false,
+      "stray_hair_detection": false,
+      "hair_removal": false,
+      "production_enabled": false,
+      "report": "docs/results/hair-research-v1.json"
+    },
+    {
+      "id": "nahass-periorbital-research-v1",
+      "checked_on": "2026-12-22",
+      "source": "https://huggingface.co/grnahass/periorbital_segmentation",
+      "revision": "e4bc5232e3eebbb2742881a65d788ec28e3ea002",
+      "publisher_weights_license": "MIT",
+      "scope": "Local frozen-model research; not a production model bundle.",
+      "underlying_training_data": "CFD and CelebAMask-HQ; separate non-commercial restrictions.",
+      "dataset_photos_downloaded": false,
+      "training_performed": false,
+      "test_inference_performed": false,
+      "reused_validation_images": 32,
+      "sparse_control_portraits": 2,
+      "sparse_control_points": 27,
+      "control_annotation": "Assistant visual inspection, not blinded or expert-verified; not training labels.",
+      "sclera_segmentation_accuracy_measured": false,
+      "vessel_detection": false,
+      "production_enabled": false,
+      "report": "docs/PERIORBITAL_RESEARCH.md"
+    },
+    {
+      "id": "nousias-eye-deeplab-research-v1",
+      "checked_on": "2026-12-22",
+      "source": "https://github.com/gnousias/blink_detection_and_classification",
+      "revision": "8492c38175324258260a03d228e9d17cf1b70c73",
+      "kind": "Two pretrained networks; not a new photographic training dataset",
+      "declared_terms": "Repository MIT license plus original README requests for as-is code redistribution, attribution and citation",
+      "local_use": "Frozen graph conversion and validation-only eye-mask experiments",
+      "reused_evaluation_manifest": "data/local/easyportrait-teeth-v2/manifest.json",
+      "validation_images": 32,
+      "training_performed": false,
+      "test_inference_used": false,
+      "mat_workspaces_contain_embedded_examples_not_used_for_training_or_evaluation": true,
+      "sclera_and_vessel_labels_available": false,
+      "production_enabled": false,
+      "report": "docs/results/eye-candidates-v1.json"
+    }
+  ],
+  "datasets": [
+    {
+      "source": "https://github.com/hukenovs/easyportrait",
+      "revision": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+      "publisher": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+      "declared_license": "Custom Public license with attribution and conditions reserved; not standard CC BY-SA",
+      "license_files": [
+        "licenses/EasyPortrait-en.pdf",
+        "licenses/EasyPortrait-ru.pdf"
+      ],
+      "use_scope": "Local synthetic pretraining and held-out controls; no claim of commercial deployment clearance",
+      "one_image_per_published_subject": true,
+      "annotation_kind": "synthetic",
+      "candidate_modules": [
+        "skin_tone",
+        "dodge_burn"
+      ],
+      "id": "easyportrait-photometric-pretraining-v2",
+      "downloaded": true,
+      "downloaded_images": 576,
+      "official_splits": {
+        "train": 512,
+        "val": 32,
+        "test": 32
+      },
+      "excluded_prior_subjects": 384,
+      "exact_pixel_duplicates_against_prior_images": 0,
+      "local_manifest": "data/local/photometric-portraits-v2/manifest.json",
+      "source_manifest_sha256": "cfaeacb0a57ddcdfe8c60d4e6c1e7c630feb3034b216900dcaa9ed971dabac66",
+      "training_started": true,
+      "training_completed": true,
+      "training_completion_note": "Two local-contrast-v4 runs completed 16 epochs; the pyramid baseline stopped after divergence at epoch 5. All three failed the component-quality gate; no production promotion.",
+      "training_report": "docs/results/photometric-512-pilots-v1.json",
+      "test_evaluated": false,
+      "derived_pairs": {
+        "skin_tone": {
+          "train": 3584,
+          "validation": 128,
+          "test": 128,
+          "train_scales": [
+            1,
+            2,
+            4
+          ]
+        },
+        "dodge_burn": {
+          "train": 2560,
+          "validation": 128,
+          "test": 128,
+          "train_scales": [
+            1,
+            2
+          ]
+        }
+      },
+      "limitations": [
+        "Three experiments trained on these 512 subjects; all failed the validation component-quality gate. New test subjects remain unevaluated.",
+        "Unretouched originals with synthetic corrections are not professional Beauty targets.",
+        "Face crops only; no body-quality evaluation.",
+        "Groups follow published subject IDs, without biometric identity checks.",
+        "New test subjects remain unevaluated; older v1 test was already used in version 0.14.",
+        "Custom EasyPortrait attribution, conditions and change notices are retained."
+      ]
+    },
+    {
+      "id": "easyportrait-photometric-pretraining-v1",
+      "source": "https://github.com/hukenovs/easyportrait",
+      "revision": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+      "publisher": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+      "declared_license": "Custom Public license with attribution and conditions reserved; not standard CC BY-SA",
+      "license_files": [
+        "licenses/EasyPortrait-en.pdf",
+        "licenses/EasyPortrait-ru.pdf"
+      ],
+      "use_scope": "Local synthetic pretraining and held-out controls; no claim of commercial deployment clearance",
+      "downloaded": true,
+      "downloaded_images": 160,
+      "official_splits": {
+        "train": 128,
+        "val": 16,
+        "test": 16
+      },
+      "one_image_per_published_subject": true,
+      "excluded_prior_evaluation_subjects": 224,
+      "exact_pixel_duplicates_against_prior_evaluation": 0,
+      "local_manifest": "data/local/photometric-portraits-v1/manifest.json",
+      "derived_pairs_per_module": {
+        "train": 512,
+        "validation": 64,
+        "test": 64
+      },
+      "identity_controls_per_subject": 1,
+      "synthetic_corruptions_per_subject": 3,
+      "candidate_modules": [
+        "skin_tone",
+        "dodge_burn"
+      ],
+      "annotation_kind": "synthetic",
+      "limitations": [
+        "Original photographs are not professional retouch references.",
+        "Cropped/resized facial skin only; body and native high resolution not evaluated.",
+        "Subject separation relies on published IDs; no identity inference or biometric matching.",
+        "Derived pairs retain source attribution, custom conditions and change notices.",
+        "Validation selects checkpoints; test photographs are never optimizer inputs."
+      ]
+    },
+    {
+      "id": "dehighlight-v2-evaluation",
+      "source": "https://www.kaggle.com/datasets/xuhangc/acm-mm-2024-dehighlight-dataset",
+      "publisher": "Xuhang Chen; DHAN-SHR authors",
+      "declared_license": "Compiler declares MIT; original PSD/SHIQ/SSHR conditions still apply",
+      "use_scope": "local model comparison only; no training or redistribution",
+      "candidate_modules": [
+        "mattifier"
+      ],
+      "downloaded": true,
+      "downloaded_images": 24,
+      "paired_samples": 12,
+      "local_manifest": "data/local/highlight-evaluation-v1/manifest.json",
+      "dataset_version": 2,
+      "selection": "First four by fixed SHA256 order per official PSD/SHIQ/SSHR test subset; no metric-based selection",
+      "limitations": [
+        "Compiler license does not establish all original component or commercial training rights.",
+        "Small published benchmark subset, not an independent Beauty test.",
+        "The same exploratory pairs compare raw models and the field adapter.",
+        "No professional skin-retouch targets or expert assessments."
+      ]
+    },
+    {
+      "id": "scin-acne-annotation-v1",
+      "source": "https://github.com/google-research-datasets/scin",
+      "publisher": "Google Research; SCIN volunteer contributors; Ward et al.",
+      "declared_license": "SCIN Data Use License (custom; not CC-BY-4.0)",
+      "license_file": "licenses/SCIN.txt",
+      "use_scope": "local annotation preparation; case-only research; no training yet",
+      "candidate_modules": [
+        "defect-segmentation"
+      ],
+      "downloaded": true,
+      "downloaded_images": 26,
+      "prepared_images": 24,
+      "pixel_annotations": 0,
+      "unreviewed_model_proposals": 24,
+      "proposal_manifest": "data/local/scin-blemish-proposals-v1/manifest.json",
+      "local_manifest": "data/local/scin-acne-annotation-v1/workspace.json",
+      "source_revision": "b5a498233ef23b24c2f9fdb41b53e162c6eeb98d",
+      "selection": "Head/neck self-report YES; Acne has maximum case-level weight and weight >= 0.5; first CLOSE_UP per case; deterministic hash order; skip two exact decoded duplicates.",
+      "limitations": [
+        "No bounding boxes, defect masks or before/after retouch targets supplied by SCIN.",
+        "Case-level labels are only acquisition metadata, never pixel ground truth.",
+        "Case IDs do not establish unique subjects; no re-identification or re-linking is permitted.",
+        "Small clinical convenience subset, not a representative Beauty training or quality benchmark.",
+        "Copyright license conditions and attribution apply; full license includes other-rights limitations."
+      ]
+    },
+    {
+      "id": "kaggle-acne-computer-vision-audit-v1",
+      "source": "https://www.kaggle.com/datasets/imtkaggleteam/acne-computer-vision",
+      "publisher": "imtkaggleteam",
+      "declared_license": "CC-BY-4.0 declared by uploader; underlying provenance unresolved",
+      "use_scope": "quarantined provenance audit only; excluded from training",
+      "downloaded": true,
+      "downloaded_images": 2047,
+      "archive_bytes": 89110099,
+      "archive_sha256": "d98074cfe1eaa397e4f312487b2042a20e44e76b2e489c382ba7ac725e30f97b",
+      "annotation_type": "9872 bounding boxes in three CSVs; not segmentation masks",
+      "limitations": [
+        "Four filenames resemble ACNE04 naming; this is a provenance flag, not proof of image identity.",
+        "Uploader instructions mix spots with potentially preserved features; spot is not a safe automatic repair target.",
+        "No reviewed subject IDs and no image-specific provenance or attribution in the archive.",
+        "Do not infer training rights from an uploader license or remove a few flagged files and assume the rest are cleared."
+      ]
+    },
+    {
+      "id": "roboflow-mm-acne-v1",
+      "source": "https://universe.roboflow.com/mm-mnx7d/acne-fsg7l",
+      "publisher": "mm on Roboflow Universe",
+      "declared_license": "CC-BY-4.0",
+      "size_images": 1977,
+      "use_scope": "unknown",
+      "candidate_modules": [
+        "defect-segmentation",
+        "protected-features"
+      ],
+      "labels": {
+        "defect": [
+          "acne"
+        ],
+        "protected": [
+          "freckles",
+          "nevus"
+        ]
+      },
+      "access": "Official export currently encounters an access challenge in this environment; not bypassed. A Roboflow account may be required.",
+      "importer": "python -m training import-coco",
+      "limitations": [
+        "Publisher license declaration is available, but original image rights/provenance and subject IDs are not established.",
+        "Audit annotations and split by reviewed subjects/sessions; do not treat augmented copies as independent examples.",
+        "No professional before/after targets."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "ffhqr",
+      "source": "https://github.com/skylab-tech/ffhqr-dataset",
+      "publisher": "Skylab Technologies Incorporated; Shafaei, Little, Schmidt",
+      "declared_license": "CC-BY-NC-SA-4.0 plus original FFHQ image licenses",
+      "size_images": 70000,
+      "use_scope": "research-only",
+      "candidate_modules": [
+        "retouching-research",
+        "paired-evaluation"
+      ],
+      "resolution": "1024x1024",
+      "access": "Original FFHQ separately, retouched PNGs in seven 13 GB TAR files from the official README.",
+      "limitations": [
+        "Non-commercial restriction; not a licensed commercial product training corpus.",
+        "No separate defect masks, protection masks or per-effect targets.",
+        "Pixel differences are not ground-truth defect masks; annotations and subject review still required."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "ppr10k",
+      "source": "https://github.com/csjliang/PPR10K",
+      "publisher": "Liang, Zeng, Cui, Xie, Zhang",
+      "declared_license": "Dataset agreement: non-commercial research only; Apache-2.0 applies to the code project",
+      "size_images": 11161,
+      "groups": 1681,
+      "use_scope": "research-only",
+      "candidate_modules": [
+        "color-exposure-research",
+        "skin-tone-research"
+      ],
+      "access": "Official Google Drive/Baidu folders; select the relevant subsets, not the entire 406 GB folder.",
+      "limitations": [
+        "Global retouching targets from three experts, not local Beauty blemish repair.",
+        "Human-region masks are not skin masks.",
+        "Non-commercial dataset agreement is distinct from the repository code license."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "acne04",
+      "source": "https://github.com/xpwu95/LDL",
+      "publisher": "Wu et al., ICCV 2019",
+      "declared_license": "Academic use; other purposes require permission from the author",
+      "use_scope": "research-only",
+      "candidate_modules": [
+        "acne-detection-research"
+      ],
+      "access": "Official Google Drive/Baidu links in README.",
+      "limitations": [
+        "Acne counting/grading annotations do not replace pixel-accurate masks.",
+        "No licensed commercial use assumed; no paired professional retouching targets."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "acne04-v2",
+      "source": "https://github.com/AIpourlapeau/acne04v2",
+      "publisher": "AcneAI authors, MICCAI 2024",
+      "declared_license": "Original ACNE04 academic-use restriction; no separate permissive annotation license established",
+      "size_images": 1204,
+      "annotations": 32443,
+      "use_scope": "research-only",
+      "candidate_modules": [
+        "defect-localization-research"
+      ],
+      "access": "Public expert annotation JSON; obtain source images through the original ACNE04 project.",
+      "limitations": [
+        "Annotations are centers and radii, not pixel-accurate lesion boundaries.",
+        "Do not convert circles to masks and label them as reviewed human pixel segmentation.",
+        "No protected mole/freckle labels, verified subject groups, paired retouching targets or established commercial rights."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "acne-scu",
+      "source": "https://github.com/pingguokiller/acnedetection",
+      "publisher": "AcneSCU authors, Sichuan University",
+      "declared_license": "Non-commercial research; contact authors for data and other use",
+      "use_scope": "research-only",
+      "candidate_modules": [
+        "lesion-instance-research"
+      ],
+      "access": "Author contact required; no request sent and no images downloaded.",
+      "limitations": [
+        "A mirror's CC-BY declaration does not supersede original dataset conditions.",
+        "Clinical lesion categories and instance labels require adaptation and review for cosmetic retouching."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "uniquedata-skin-defects-sample",
+      "source": "https://huggingface.co/datasets/UniqueData/dermatology-dataset-acne-redness-and-bags-under-the-eyes",
+      "publisher": "UniqueData / Unidata",
+      "declared_license": "CC-BY-NC-ND-4.0",
+      "use_scope": "research-only",
+      "candidate_modules": [],
+      "access": "Public sample, 30 rows, multiple views per person; full dataset is a paid offer.",
+      "limitations": [
+        "Non-commercial and no-derivatives restrictions; not selected as a training corpus.",
+        "No verified pixel masks or professional before/after retouching targets."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "merligus-acne-segmentation-code",
+      "source": "https://github.com/Merligus/acne-segmentation",
+      "publisher": "Gustavo de Jesus Merli",
+      "declared_license": "MIT for repository code; dataset rights not established",
+      "use_scope": "unknown",
+      "candidate_modules": [
+        "segmentation-baseline-research"
+      ],
+      "access": "Code and image filename lists; referenced JPEGImages and mask folders are not in the inspected repository.",
+      "inspected_commit": "9ad1243e0edb55d9d5976631198456d6449b13ff",
+      "limitations": [
+        "Code availability and reported segmentation metrics do not supply a licensed image/mask corpus.",
+        "No model weights or dataset images incorporated into BEAUTY STUDIO AI."
+      ],
+      "downloaded": false
+    },
+    {
+      "id": "easyportrait-v2",
+      "source": "https://github.com/hukenovs/easyportrait",
+      "publisher": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+      "inspected_commit": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+      "declared_license": "Custom public attribution and share-alike license; explicitly not a standard Creative Commons license; no NC-only restriction in the text",
+      "license_files": [
+        "licenses/EasyPortrait-en.pdf",
+        "licenses/EasyPortrait-ru.pdf"
+      ],
+      "candidate_modules": [
+        "white_teeth",
+        "face-parts-segmentation"
+      ],
+      "downloaded": true,
+      "downloaded_images": 224,
+      "use_scope": "local segmentation evaluation; no training",
+      "local_manifest": "data/local/easyportrait-teeth-v2/manifest.json",
+      "split": {
+        "val": 32,
+        "test": 64,
+        "one_image_per_subject": true,
+        "balanced_tooth_presence": true
+      },
+      "limitations": [
+        "Small selected subset excludes teeth regions below 64 annotation pixels.",
+        "Annotation boundaries are not always precise.",
+        "No tooth-whitening before/after pairs or expert retouch quality ratings.",
+        "Full license governs attribution and adaptations; not all personality rights are automatically granted.",
+        "Skin annotation is facial skin only; neck, chest and hands cannot be scored as skin with these labels."
+      ],
+      "additional_local_manifests": [
+        "data/local/easyportrait-skin-test-v1/manifest.json"
+      ],
+      "additional_evaluation": {
+        "test": 128,
+        "one_image_per_subject": true,
+        "excludes_all_96_earlier_subjects": true,
+        "selection": "unstratified deterministic hash order"
+      }
+    },
+    {
+      "id": "commons-eye-vessel-pilot-v1",
+      "source": "https://commons.wikimedia.org/",
+      "provenance_catalog": "data/examples/eye-vessel-sources-v1.json",
+      "declared_license": "Per source: CC BY-SA 3.0, CC BY-SA 4.0, or public domain PD-self.",
+      "license_files": [
+        "licenses/Commons-eye-vessel-attribution.txt"
+      ],
+      "candidate_modules": [
+        "eyes-vessel-research"
+      ],
+      "downloaded": true,
+      "downloaded_images": 5,
+      "original_bytes": 8149435,
+      "use_scope": "Local sparse-label research training, failed quality; no production weights distribution.",
+      "local_manifest": "data/local/eye-vessel-pilot-v1/manifest.json",
+      "split": {
+        "train_sources": 3,
+        "validation_sources": 1,
+        "reserved_sources": 1,
+        "subject_disjointness_verified": false
+      },
+      "annotations": "data/examples/eye-vessel-annotations-v1.json",
+      "expert_labels_available": false,
+      "training_performed": true,
+      "optimizer_steps": 1000,
+      "reserved_source_viewed_or_used_by_model": false,
+      "limitations": [
+        "Sparse assistant annotations, not expert or medical ground truth.",
+        "Separate author/source groups do not prove subject disjointness.",
+        "Unknown pixels excluded from loss and precision; no complete vessel segmentation labels.",
+        "Model frequently selects extensive sclera; unsuitable for automatic vessel removal.",
+        "No retouched targets, no independent test, no professional-quality claim."
+      ],
+      "additional_optimizer_steps": 3000,
+      "additional_experiments": [
+        "raw-patch-hard",
+        "contrast-batch",
+        "contrast-patch-hard"
+      ],
+      "partial_review_workspace": "data/local/eye-vessel-review-v1/workspace.json",
+      "real_operator_reviewed_crops": 0,
+      "experiment_report": "docs/results/vessel-ablations-v2.json"
+    }
+  ],
+  "download_scope": "960 EasyPortrait images: 224 initial evaluation participants, 160 photometric v1 participants, and 576 additional photometric v2 participants (512 train/32 val/32 test). Photometric v2: two 16-epoch local-contrast-v4 trainings completed, one pyramid baseline stopped after divergence at epoch 5. All failed the validation component-quality gate; the 32 test participants remain unevaluated. 26 SCIN originals, 24 unique images prepared for human annotation (no training); 12 Dehighlight v2 pairs for local comparison only; one 2047-image acne archive quarantined for provenance audit. No professional retouch targets acquired. Five Commons eye photos acquired for partial-label vessel research; three training, one validation, one reserved. First pilot trained but failed quality."
+}

@@ -1,0 +1,223 @@
+{
+  "pages_loaded": 66,
+  "images_loaded": 1386,
+  "verified_images_and_metrics": 1152,
+  "worst_cases": [
+    {
+      "selection": "continuation-005500",
+      "id": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0",
+      "radius": 12,
+      "component": 1,
+      "case_mae_delta_rgb8": 1.8561350466112372,
+      "component_mae_delta_rgb8": 2.9138321995464858
+    },
+    {
+      "selection": "continuation-005500",
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 12,
+      "component": 1,
+      "case_mae_delta_rgb8": 1.6712018140589562,
+      "component_mae_delta_rgb8": 1.9395313681027968
+    },
+    {
+      "selection": "continuation-005500",
+      "id": "bd6b5be4-0892-4f73-88f9-a7fcebcb3b3f-1",
+      "radius": 12,
+      "component": 2,
+      "case_mae_delta_rgb8": 1.510456034265558,
+      "component_mae_delta_rgb8": 4.472411186696901
+    },
+    {
+      "selection": "focused-005500",
+      "id": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0",
+      "radius": 12,
+      "component": 1,
+      "case_mae_delta_rgb8": 1.8561350466112372,
+      "component_mae_delta_rgb8": 2.9138321995464858
+    },
+    {
+      "selection": "focused-005500",
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 12,
+      "component": 1,
+      "case_mae_delta_rgb8": 1.6712018140589562,
+      "component_mae_delta_rgb8": 1.9395313681027968
+    },
+    {
+      "selection": "focused-005500",
+      "id": "bd6b5be4-0892-4f73-88f9-a7fcebcb3b3f-1",
+      "radius": 12,
+      "component": 2,
+      "case_mae_delta_rgb8": 1.510456034265558,
+      "component_mae_delta_rgb8": 4.472411186696901
+    }
+  ],
+  "paired_subject_differences": [
+    {
+      "subject_id": "099174bf6d7d1fa72378ad45a0a9c31a",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.0958985514812321
+    },
+    {
+      "subject_id": "0c6952df9b0d9a6474bfc3950c6525ba",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.008939974457215838
+    },
+    {
+      "subject_id": "2420834f34b324159596dbd312687b4c",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -9.606799353519453e-05
+    },
+    {
+      "subject_id": "247df93be683a0e89b48b1ad811918f0",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.018759181848728563
+    },
+    {
+      "subject_id": "33f935f4c8136227b016b768c7279012",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.0334825469046179
+    },
+    {
+      "subject_id": "3467051326b484159c0a24fdfc280e72",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.014386838759207987
+    },
+    {
+      "subject_id": "36054e1726696e9ed172e2c46e0bca4a",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.06386905700544293
+    },
+    {
+      "subject_id": "43b17cd21db0d0593f61dac5b777bcad",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.016479088687506138
+    },
+    {
+      "subject_id": "4996468db52f9c6cee8f47c285370c13",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.02563933909628524
+    },
+    {
+      "subject_id": "55eda212c91e05200120af62217449a7",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.11529289435911345
+    },
+    {
+      "subject_id": "5a255c7f30f3b500ea7d4299a59d5c73",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.0919399273778763
+    },
+    {
+      "subject_id": "5ab4e9a9eb530b2584e607b891672d50",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.16951176315868186
+    },
+    {
+      "subject_id": "5dbc8f7b8d1c2157204229bdefc67e99",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.15961979678793833
+    },
+    {
+      "subject_id": "60078937ebeae924fa25da0aff02dd7e",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.04961209007689774
+    },
+    {
+      "subject_id": "612c602720c86b1390913d3972cc1e1d",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.0771963927845953
+    },
+    {
+      "subject_id": "6b2aaf2274c974d3109101801f79d581",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.06317536074960373
+    },
+    {
+      "subject_id": "81f6aacafba37000912e40ad99a511bd",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.040172374966103264
+    },
+    {
+      "subject_id": "90a47d580610a5efa1e74fd45e082406",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.08861983443603279
+    },
+    {
+      "subject_id": "90be849f01ef0c07837b74487176e6cb",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.03275384227765188
+    },
+    {
+      "subject_id": "9156345a63afcdc81272ecb02efd6e0a",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.06860427236933053
+    },
+    {
+      "subject_id": "ab905803c6e05d6b986447d97a1657c0",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.06004375175025826
+    },
+    {
+      "subject_id": "b133b5977cea7693198dfb1bb145cdec",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.08888372989539854
+    },
+    {
+      "subject_id": "b8be01b045eb11cea7bac598ca8a6fdc",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.030914967357513017
+    },
+    {
+      "subject_id": "c09576f2dcfb492e14763604bfd986e4",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.25992937740277294
+    },
+    {
+      "subject_id": "c576cc3206eb701277290f38099296df",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.021065761943742694
+    },
+    {
+      "subject_id": "c63aad37f45eb629619a3b32315980e0",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.10559497328997118
+    },
+    {
+      "subject_id": "cbce75ffe58ccc2f8d41525c72f69bbe",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.05332338747047327
+    },
+    {
+      "subject_id": "d497a09addaf610f48ec8c576f702f5d",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.09761934362687082
+    },
+    {
+      "subject_id": "dbed30e5492f649fc1c374d620b60826",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.03496204782466424
+    },
+    {
+      "subject_id": "e54e1ad4591ff63f2ca32e80f7d1e001",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.026996464487685296
+    },
+    {
+      "subject_id": "f3b2ce558e48a3b32b797a346c4f00de",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": -0.004776579573989063
+    },
+    {
+      "subject_id": "ffc60bbd0a83bdbdb6e8a607d6d876f0",
+      "cases": 6,
+      "mean_focus_minus_control_mae_rgb8": 0.08238588405068592
+    }
+  ],
+  "paired_comparison_note": "Descriptive comparison only; both checkpoints were selected on this same development cohort.",
+  "summary_sha256": "b1c014e428736904ea8c621fad4114d1a9507e603ecaf8d8e15d02ec6b427160",
+  "external_requests": [],
+  "javascript_errors": [],
+  "code_sha256": "28a95258f0ae5f2a8446842caf376bf3413f63351d2c16a952ac1b898c3cbd8c",
+  "professional_quality_verified": false
+}

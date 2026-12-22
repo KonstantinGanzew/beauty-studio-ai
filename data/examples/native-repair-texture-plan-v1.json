@@ -1,0 +1,100 @@
+{
+  "protocol": "native-repair-texture-continuation-v1",
+  "parent_plan_sha256": "c7706a736bd46a3d75b08d89d6b9492e7ecbf85ebaaa5705f6518533802602f8",
+  "parent_report_sha256": "331864d625d990d50dbc86e73e9e172f45aa5dec27bd48aa01601e29a45a92ed",
+  "initial_checkpoint": "checkpoint-006000.pt",
+  "initial_checkpoint_sha256": "f0ad83e13b8b5f9628e28c2e5fcf8a46477c0dc6a5bda2e4f654a64f0a44124c",
+  "initial_steps": 6000,
+  "additional_steps": 6000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "continuation": 0.0,
+    "energy": 0.02
+  },
+  "texture_floor": 0.00392156862745098,
+  "gradient_weight": 0.2,
+  "batch": 16,
+  "crop": 128,
+  "gradient_clip": 1.0,
+  "device": "cuda",
+  "threads": 2,
+  "optimizer": "Restore identical AdamW state and RNGs from the shared 6000-step checkpoint; no LR reset.",
+  "objective": "Original masked RGB L1 + 0.2 boundary/interior gradient error, plus lambda * mean squared log ratio of predicted/target internal absolute gradients, floor=1/255.",
+  "selection": "Retain all checkpoints. Record minimum validation MAE, minimum aggregate texture deviation, and minimum MAE among checkpoints passing all prior radius gates (may be absent).",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "source_summary_sha256": "f6626f0d37aecb4f1d1a2e0c5d44ac9699e4f0ee7623e33f32cee85cdb80beca",
+  "flat_controls": {
+    "colours": [
+      [
+        60,
+        40,
+        30
+      ],
+      [
+        100,
+        75,
+        60
+      ],
+      [
+        145,
+        110,
+        90
+      ],
+      [
+        185,
+        145,
+        120
+      ],
+      [
+        220,
+        185,
+        165
+      ],
+      [
+        150,
+        150,
+        150
+      ]
+    ],
+    "radii": [
+      3,
+      6,
+      12
+    ],
+    "centers_xy": [
+      [
+        128,
+        128
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        384,
+        384
+      ]
+    ],
+    "purpose": "Post-selection artifact controls only; no training or checkpoint selection from these targets."
+  },
+  "code_sha256": {
+    "training/repair_texture.py": "193eebc4fac492ea4d248592218a53d7bf154828c4fb026cd7242a4b1c47f0b7",
+    "training/train_repair_texture.py": "28244415ff0c410ddff1043e048edb3a055ffa1dc3095c12f8f75d8fe15a7671"
+  },
+  "limitations": [
+    "Randomly hidden original pixels are self-supervised reconstruction, not blemish removal ground truth.",
+    "Existing blemishes remain part of the original target; source skin labels are not expert clean-skin labels.",
+    "Development subjects were used by prior project experiments; no claim of an independent final quality test.",
+    "Native source JPEG may already lack pore detail; gradient statistics do not prove natural texture or identity preservation.",
+    "Known hole masks are given; automatic defect recognition is not solved.",
+    "Gradient-energy matching can reward incorrect detail; paired RGB/gradient errors, flat controls and visual review remain necessary."
+  ],
+  "professional_targets": false,
+  "production_enabled": false
+}

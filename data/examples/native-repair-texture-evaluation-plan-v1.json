@@ -1,0 +1,124 @@
+{
+  "protocol": "native-repair-texture-evaluation-v1",
+  "training_plan_sha256": "29331b1e4cb10dea6a3827b8e65bfdd364d2a80f44cf7a131563cbbbdfe9d1f9",
+  "training_report_sha256": "21044b1b293451c1e8e9ec49160f6625bb77590390d8950a5e683918292c0d97",
+  "selections": [
+    {
+      "name": "continuation-004500",
+      "variant": "continuation",
+      "step": 4500,
+      "selectors": [
+        "best_rgb_step"
+      ],
+      "checkpoint": "checkpoint-004500.pt",
+      "checkpoint_sha256": "2a2110eaf61215a6eb02c5b320e8deed91b3a50322c79640c80cfc9ee8e1ce24"
+    },
+    {
+      "name": "continuation-000000",
+      "variant": "continuation",
+      "step": 0,
+      "selectors": [
+        "best_texture_step"
+      ],
+      "checkpoint": "checkpoint-000000.pt",
+      "checkpoint_sha256": "eb4628f5713cc2cdd5844a46c8d1f934a37b9363dca679444896685aa11a0d1a"
+    },
+    {
+      "name": "energy-003500",
+      "variant": "energy",
+      "step": 3500,
+      "selectors": [
+        "best_rgb_step"
+      ],
+      "checkpoint": "checkpoint-003500.pt",
+      "checkpoint_sha256": "0d1461d441eb296ec2be8196109604cf33cc9e05dac3c084956e8037a2b7e3b7"
+    },
+    {
+      "name": "energy-006000",
+      "variant": "energy",
+      "step": 6000,
+      "selectors": [
+        "best_texture_step"
+      ],
+      "checkpoint": "checkpoint-006000.pt",
+      "checkpoint_sha256": "afc12072561c01cdecaf73349052b5ae6f0e6707274501cf800dd5c825e6814a"
+    }
+  ],
+  "flat_controls": {
+    "colours": [
+      [
+        60,
+        40,
+        30
+      ],
+      [
+        100,
+        75,
+        60
+      ],
+      [
+        145,
+        110,
+        90
+      ],
+      [
+        185,
+        145,
+        120
+      ],
+      [
+        220,
+        185,
+        165
+      ],
+      [
+        150,
+        150,
+        150
+      ]
+    ],
+    "radii": [
+      3,
+      6,
+      12
+    ],
+    "centers_xy": [
+      [
+        128,
+        128
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        384,
+        384
+      ]
+    ],
+    "purpose": "Post-selection artifact controls only; no training or checkpoint selection from these targets."
+  },
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "baseline_report_sha256": "979f230ef8bf72b01a22e007c32f93ef16a2f7149870d068b8c21e9084ed838a",
+  "lama_model_sha256": "59a5531f9e1066fd76e2adfd9fbb0f4d36ea1e84206bb4cef3f055505bc262f9",
+  "code_sha256": {
+    "scripts/evaluate_repair_texture.py": "151953bebe470616b31f124cd1bbba837a5456aba9be02c557a36c3105fe427a",
+    "training/repair_candidate.py": "e432f06ad5b4b81f4dd351545b7c9161876911a30f17e6d49b968246ec690e4b"
+  },
+  "comparison": "192 reused validation masks; separate source-only inference; independent NumPy RGB8 metrics; 18 predeclared flat controls per selection and parent/LaMa.",
+  "limitations": [
+    "Randomly hidden original pixels are self-supervised reconstruction, not blemish removal ground truth.",
+    "Existing blemishes remain part of the original target; source skin labels are not expert clean-skin labels.",
+    "Development subjects were used by prior project experiments; no claim of an independent final quality test.",
+    "Native source JPEG may already lack pore detail; gradient statistics do not prove natural texture or identity preservation.",
+    "Known hole masks are given; automatic defect recognition is not solved.",
+    "Gradient-energy matching can reward incorrect detail; paired RGB/gradient errors, flat controls and visual review remain necessary."
+  ],
+  "production_enabled": false
+}

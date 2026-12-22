@@ -1,0 +1,30 @@
+.runtime/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+# Keep only public model metadata; nested model packages stay local too.
+/models/*
+!/models/manifest.json
+/data/*
+!/data/catalog.json
+!/data/examples/
+runs/
+.artifacts/
+dist/
+*.log
+
+# Machine-local settings and credentials must never be published.
+.env
+.env.*
+!.env.example
+.ssh/
+*.pem
+*.key
+*.pfx
+*.p12
+connection.json
+installed-config.json
+.DS_Store
+Thumbs.db

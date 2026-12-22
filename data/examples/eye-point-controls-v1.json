@@ -1,0 +1,243 @@
+{
+  "format_version": 1,
+  "purpose": "Sparse engineering control points, not a segmentation benchmark or retouch-quality reference.",
+  "annotation_source": "Assistant visual inspection of RGB source crops. One crop prediction had previously been viewed; this is not a blinded study. No expert review.",
+  "points_frozen_before_numeric_evaluation": true,
+  "expert_verified": false,
+  "independent_test": false,
+  "training_use": false,
+  "unique_portraits": 2,
+  "cases": [
+    {
+      "source_page": "https://images.nasa.gov/details/NHQ202009150005",
+      "credit": "NASA/Bill Ingalls",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "crop_sha256": "6d8dedcb81d9bf06a0bc4e8a5656d845a25258919a4fc8a172c519f41f8990de",
+      "bounds": [
+        2855,
+        748,
+        3259,
+        967
+      ],
+      "points": [
+        {
+          "xy": [
+            294,
+            145
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            299,
+            151
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            199,
+            151
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            236,
+            150
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            249,
+            157
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            226,
+            139
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            40,
+            90
+          ],
+          "expected_class": "background"
+        },
+        {
+          "xy": [
+            355,
+            197
+          ],
+          "expected_class": "background"
+        },
+        {
+          "xy": [
+            100,
+            205
+          ],
+          "expected_class": "background"
+        }
+      ]
+    },
+    {
+      "source_page": "https://images.nasa.gov/details/NHQ202009150002",
+      "credit": "NASA/Bill Ingalls",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "crop_sha256": "14eda42c2d25381623f708b9eb6b86adf9d7c6e1af826e6286e6a03c61897b42",
+      "bounds": [
+        2359,
+        548,
+        2758,
+        808
+      ],
+      "points": [
+        {
+          "xy": [
+            267,
+            170
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            271,
+            177
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            155,
+            178
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            201,
+            173
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            223,
+            178
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            191,
+            167
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            20,
+            245
+          ],
+          "expected_class": "background"
+        },
+        {
+          "xy": [
+            370,
+            215
+          ],
+          "expected_class": "background"
+        },
+        {
+          "xy": [
+            355,
+            100
+          ],
+          "expected_class": "background"
+        }
+      ]
+    },
+    {
+      "source_page": "https://images.nasa.gov/details/NHQ202009150002",
+      "credit": "NASA/Bill Ingalls",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "crop_sha256": "9615244446a236445380b6b4ce5cb644cf51afd1d4ec902069dd2bc270f3e537",
+      "bounds": [
+        2758,
+        548,
+        3157,
+        808
+      ],
+      "points": [
+        {
+          "xy": [
+            278,
+            159
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            276,
+            171
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            177,
+            164
+          ],
+          "expected_class": "sclera"
+        },
+        {
+          "xy": [
+            221,
+            167
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            241,
+            165
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            214,
+            152
+          ],
+          "expected_class": "iris"
+        },
+        {
+          "xy": [
+            45,
+            120
+          ],
+          "expected_class": "background"
+        },
+        {
+          "xy": [
+            360,
+            220
+          ],
+          "expected_class": "background"
+        },
+        {
+          "xy": [
+            220,
+            230
+          ],
+          "expected_class": "background"
+        }
+      ]
+    }
+  ]
+}

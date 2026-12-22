@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "face_landmarks",
+      "filename": "face_landmarker.task",
+      "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "bytes": 3758596,
+      "license": "Apache-2.0",
+      "source": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker",
+      "description": "Google MediaPipe Face Landmarker v1: face detection and 478 geometric landmarks; no identity recognition"
+    },
+    {
+      "id": "skin",
+      "filename": "selfie_multiclass_256x256.tflite",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite",
+      "sha256": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+      "bytes": 16371837,
+      "license": "Apache-2.0",
+      "source": "https://developers.google.com/edge/mediapipe/solutions/vision/image_segmenter",
+      "description": "Google MediaPipe Selfie Multiclass v1, face/body skin, 256x256"
+    },
+    {
+      "id": "heal",
+      "filename": "lama_fp32.onnx",
+      "url": "https://huggingface.co/Carve/LaMa-ONNX/resolve/c3c0c9e468934d62e79c329e35d82dd09ff8c444/lama_fp32.onnx",
+      "sha256": "1faef5301d78db7dda502fe59966957ec4b79dd64e16f03ed96913c7a4eb68d6",
+      "bytes": 208044816,
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Carve/LaMa-ONNX",
+      "description": "Big-LaMa / Carve ONNX, 512x512, input RGB 0..1, output RGB 0..255"
+    },
+    {
+      "filename": "sam2/vision_encoder.onnx",
+      "bytes": 354238,
+      "sha256": "4f30aacd3aaefbca81a0b7fe4c1fc96345570ea0a6f80ced599493d1b3be2e8c",
+      "url": "https://huggingface.co/onnx-community/sam2.1-hiera-tiny-ONNX/resolve/814a066640debee5a91e70aa401fb8e17e030503/onnx/vision_encoder.onnx",
+      "id": "skin_refiner_encoder",
+      "license": "Apache-2.0",
+      "source": "https://github.com/facebookresearch/sam2",
+      "description": "Meta SAM 2.1 Hiera Tiny; onnx-community export 814a066640debee5a91e70aa401fb8e17e030503; optional skin boundary refinement"
+    },
+    {
+      "filename": "sam2/vision_encoder.onnx_data",
+      "bytes": 134084864,
+      "sha256": "e83df9866a5afe68ea7f0f721f18f65137fc3acbf0da1c74e946d363e09c69cc",
+      "url": "https://huggingface.co/onnx-community/sam2.1-hiera-tiny-ONNX/resolve/814a066640debee5a91e70aa401fb8e17e030503/onnx/vision_encoder.onnx_data",
+      "id": "skin_refiner_encoder_data",
+      "license": "Apache-2.0",
+      "source": "https://github.com/facebookresearch/sam2",
+      "description": "Meta SAM 2.1 Hiera Tiny; onnx-community export 814a066640debee5a91e70aa401fb8e17e030503; optional skin boundary refinement"
+    },
+    {
+      "filename": "sam2/prompt_encoder_mask_decoder.onnx",
+      "bytes": 213114,
+      "sha256": "874414704c5d686db7d206a35f6e15d26563d50c8c4468fccc6739bd7e491dcf",
+      "url": "https://huggingface.co/onnx-community/sam2.1-hiera-tiny-ONNX/resolve/814a066640debee5a91e70aa401fb8e17e030503/onnx/prompt_encoder_mask_decoder.onnx",
+      "id": "skin_refiner_decoder",
+      "license": "Apache-2.0",
+      "source": "https://github.com/facebookresearch/sam2",
+      "description": "Meta SAM 2.1 Hiera Tiny; onnx-community export 814a066640debee5a91e70aa401fb8e17e030503; optional skin boundary refinement"
+    },
+    {
+      "filename": "sam2/prompt_encoder_mask_decoder.onnx_data",
+      "bytes": 20958208,
+      "sha256": "e9874d900dd4134ed60eab1e97910327c2419e0b2954485d8fd6e7f1a1470f47",
+      "url": "https://huggingface.co/onnx-community/sam2.1-hiera-tiny-ONNX/resolve/814a066640debee5a91e70aa401fb8e17e030503/onnx/prompt_encoder_mask_decoder.onnx_data",
+      "id": "skin_refiner_decoder_data",
+      "license": "Apache-2.0",
+      "source": "https://github.com/facebookresearch/sam2",
+      "description": "Meta SAM 2.1 Hiera Tiny; onnx-community export 814a066640debee5a91e70aa401fb8e17e030503; optional skin boundary refinement"
+    }
+  ]
+}

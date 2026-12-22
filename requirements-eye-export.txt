@@ -1,0 +1,7 @@
+# Optional research conversion only; not a Photoshop runtime dependency.
+-r requirements-training.txt
+scipy==1.16.0
+mat-io==1.0.2
+pandas==2.3.0
+h5py==3.14.0
+pytz==2025.2

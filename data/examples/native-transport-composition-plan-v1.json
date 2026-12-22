@@ -1,0 +1,87 @@
+{
+  "protocol": "native-transport-composition-v1",
+  "parent_plan_sha256": "36bc9d5bae7525ee1f6376a9f6cd4f7a5334ec67a0e88e5484b0c7b35924c29a",
+  "parent_report_sha256": "fc9394198aaefcdfebab44b5f6f07716bb6b64881bd5c42f8639969004a9ed4d",
+  "modes": [
+    "boundary",
+    "target-cost",
+    "target-texture-constrained"
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "composition": "Classical 4-neighbour Dirichlet solve for donor/observed boundary differences; RGB8 rounding/clipping; exact outside mask. This is not AI.",
+  "source_reference": "https://doi.org/10.1145/1201775.882269",
+  "extra_gate": "Boundary finite-difference error <= 1.05 LaMa, separately for each radius.",
+  "flat_controls": {
+    "colours": [
+      [
+        60,
+        40,
+        30
+      ],
+      [
+        100,
+        75,
+        60
+      ],
+      [
+        145,
+        110,
+        90
+      ],
+      [
+        185,
+        145,
+        120
+      ],
+      [
+        220,
+        185,
+        165
+      ],
+      [
+        150,
+        150,
+        150
+      ]
+    ],
+    "radii": [
+      3,
+      6,
+      12
+    ],
+    "centers_xy": [
+      [
+        128,
+        128
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        384,
+        384
+      ]
+    ],
+    "purpose": "Post-selection artifact controls only; no training or checkpoint selection from these targets."
+  },
+  "code_sha256": {
+    "training/transport_composition.py": "15c9016d3fbf33057970932bef9ed418f9b996772be27b11de66a2c050118d7c",
+    "scripts/diagnose_transport_composition.py": "4696643e990e4e37fb020ed0284ef6c958ffb1d66edfd6ed029d2f2335cbadea"
+  },
+  "limitations": [
+    "Previous development subjects; not fresh final test data.",
+    "Target-assisted selection reads hidden pixels and is not a deployable method.",
+    "Finite donor set does not bound arbitrary learned spatial transport.",
+    "Original pixels are reconstruction targets, not professional beauty retouch labels.",
+    "Donor copying may reproduce inappropriate marks; no semantic or professional qualification."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

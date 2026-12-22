@@ -1,0 +1,17 @@
+IC-Light research adapter
+
+Upstream project: https://github.com/lllyasviel/IC-Light
+Author/maintainer: lllyasviel
+Reference revision: bcf3f29ca85be8a4686215f477b546f5030be8b7
+Reference file: gradio_demo.py
+Upstream code license: Apache License, Version 2.0 (IC-Light-Apache-2.0.txt).
+
+training/iclight_reference.py adapts the foreground-conditioned UNet, offset
+merge, scheduler, latent encoding and two-pass generation from that reference.
+Changes in BEAUTY STUDIO AI: pinned local assets; caller-supplied foreground
+segmentation; no Gradio, BRIA or automatic downloads; streamed offset merge;
+bounded inputs and prompts; same-size optional second pass; diagnostic outputs.
+
+Model weights are separate from the code. Their published model cards declare
+CreativeML Open RAIL-M. Weights are not included in the product/source archives.
+This research adapter is not enabled as a professional retouching module.

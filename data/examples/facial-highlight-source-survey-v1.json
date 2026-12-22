@@ -1,0 +1,231 @@
+{
+  "protocol": "facial-highlight-source-survey-v1",
+  "checked_at_utc": "2026-12-22T08:42:04.584704+00:00",
+  "repositories": [
+    {
+      "repository": "msiraj83/SPEC-CGAN",
+      "url": "https://github.com/msiraj83/SPEC-CGAN",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/msiraj83--SPEC-CGAN/repository.json",
+          "url": "https://api.github.com/repos/msiraj83/SPEC-CGAN",
+          "bytes": 5036,
+          "sha256": "e77ec37b8f02717e3364311bea0e3f42d0eb88c00dcfa537593df174bf37eb6c"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/msiraj83--SPEC-CGAN/commit.json",
+          "url": "https://api.github.com/repos/msiraj83/SPEC-CGAN/commits/master",
+          "bytes": 6537,
+          "sha256": "82d08c9863033d78df46b30d6bd19f78103edcc797c27b697f9f2925a0e2fa91"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/msiraj83--SPEC-CGAN/tree.json",
+          "url": "https://api.github.com/repos/msiraj83/SPEC-CGAN/git/trees/573ea3fe3d0d6e64ce4af9efecd644cb4aa8c1df?recursive=1",
+          "bytes": 2392,
+          "sha256": "792c01044ca6200a9c3b7c8d4ed30e6d285eecbd497fea54cc53fa38b273eed1"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/msiraj83--SPEC-CGAN/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/msiraj83/SPEC-CGAN/573ea3fe3d0d6e64ce4af9efecd644cb4aa8c1df/README.md",
+          "bytes": 4169,
+          "sha256": "0663287dc2516a565a3858b5351073075c11c3c583d3aa3b3734bdb20b5b6d5a"
+        }
+      ],
+      "default_branch": "master",
+      "revision": "573ea3fe3d0d6e64ce4af9efecd644cb4aa8c1df",
+      "files": 9,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": []
+    },
+    {
+      "repository": "Deepyanyuan/FaceIntrinsicDecomposition",
+      "url": "https://github.com/Deepyanyuan/FaceIntrinsicDecomposition",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/Deepyanyuan--FaceIntrinsicDecomposition/repository.json",
+          "url": "https://api.github.com/repos/Deepyanyuan/FaceIntrinsicDecomposition",
+          "bytes": 6130,
+          "sha256": "0b0ceb811492c4678c638ea746a902926490f16bf29d2ffa289185a411204f78"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/Deepyanyuan--FaceIntrinsicDecomposition/commit.json",
+          "url": "https://api.github.com/repos/Deepyanyuan/FaceIntrinsicDecomposition/commits/master",
+          "bytes": 4781,
+          "sha256": "eff70ec44186f3d330b60abad4bb03bd81306fe01b5b2e38459817dfaad5329d"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/Deepyanyuan--FaceIntrinsicDecomposition/tree.json",
+          "url": "https://api.github.com/repos/Deepyanyuan/FaceIntrinsicDecomposition/git/trees/66085fbd969376ea80709ebaa1f6c1427be361b7?recursive=1",
+          "bytes": 16126,
+          "sha256": "f62a4cf4963daf8fd19f757c6f9499e8a13da6ced16f1501aedbdfb9413b5725"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/Deepyanyuan--FaceIntrinsicDecomposition/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/Deepyanyuan/FaceIntrinsicDecomposition/66085fbd969376ea80709ebaa1f6c1427be361b7/readme.md",
+          "bytes": 2931,
+          "sha256": "c3371bbf804092a85d2b6ca8c357fef7b84a1e92580563648506e23852d630fb"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/Deepyanyuan--FaceIntrinsicDecomposition/readme-1.txt",
+          "url": "https://raw.githubusercontent.com/Deepyanyuan/FaceIntrinsicDecomposition/66085fbd969376ea80709ebaa1f6c1427be361b7/readme_v1.md",
+          "bytes": 2737,
+          "sha256": "a9b02f3381bf9aba499bccc7c2307344982b3e31d2120fdeea64927f4a00dd45"
+        }
+      ],
+      "default_branch": "master",
+      "revision": "66085fbd969376ea80709ebaa1f6c1427be361b7",
+      "files": 55,
+      "readme_paths": [
+        "readme.md",
+        "readme_v1.md"
+      ],
+      "license_paths": [],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": [
+        "data/load.txt"
+      ]
+    },
+    {
+      "repository": "dazinovic/polface",
+      "url": "https://github.com/dazinovic/polface",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/dazinovic--polface/repository.json",
+          "url": "https://api.github.com/repos/dazinovic/polface",
+          "bytes": 5050,
+          "sha256": "fcfb5d10a11f564e654ac95f71b3afaef34e84fd09cf901f63b6770959f197f1"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/dazinovic--polface/commit.json",
+          "url": "https://api.github.com/repos/dazinovic/polface/commits/main",
+          "bytes": 5193,
+          "sha256": "de9ad5f509fce6bf842df84cfc07b8678bab372acd617c82a7f8cfe638b354ca"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/dazinovic--polface/tree.json",
+          "url": "https://api.github.com/repos/dazinovic/polface/git/trees/02917cd78926a37f1a193905b1b7453fd9570079?recursive=1",
+          "bytes": 6178,
+          "sha256": "e53197446b559438f6ec86599b6468d540be066574fb9d8943cd0691a8267aa7"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/dazinovic--polface/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/dazinovic/polface/02917cd78926a37f1a193905b1b7453fd9570079/README.md",
+          "bytes": 70,
+          "sha256": "457085ea67e150baa991e7f25950ada0fa2765ca9e0aedb7317e8309e96f4d7b"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "02917cd78926a37f1a193905b1b7453fd9570079",
+      "files": 20,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": []
+    },
+    {
+      "repository": "kjzju/specular-removal",
+      "url": "https://github.com/kjzju/specular-removal",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/kjzju--specular-removal/repository.json",
+          "url": "https://api.github.com/repos/kjzju/specular-removal",
+          "bytes": 5160,
+          "sha256": "cc18a758771e88b4377ec576248647aacaa33b08c9f18e1add9450375d77c78b"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/kjzju--specular-removal/commit.json",
+          "url": "https://api.github.com/repos/kjzju/specular-removal/commits/main",
+          "bytes": 4992,
+          "sha256": "016ee8b1bcb0980b8492b90ded062780dd041621a4d1f6b02b90565bb766a308"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/kjzju--specular-removal/tree.json",
+          "url": "https://api.github.com/repos/kjzju/specular-removal/git/trees/fee4f203d274fee7a7abb59cf31e618c7f2297ef?recursive=1",
+          "bytes": 6144,
+          "sha256": "f3d4afd5ecbde4682102e8fb8f27e01c754cce5b65e7947fe5288d5270bbc223"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/kjzju--specular-removal/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/kjzju/specular-removal/fee4f203d274fee7a7abb59cf31e618c7f2297ef/README.md",
+          "bytes": 1519,
+          "sha256": "17d415b18d47552b2275696fcda1e93ae3193342afa9bfec62b2a3eb6c8a71d9"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "fee4f203d274fee7a7abb59cf31e618c7f2297ef",
+      "files": 22,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": []
+    },
+    {
+      "repository": "alberto-rota/UnReflectAnything",
+      "url": "https://github.com/alberto-rota/UnReflectAnything",
+      "completed": true,
+      "snapshots": [
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/alberto-rota--UnReflectAnything/repository.json",
+          "url": "https://api.github.com/repos/alberto-rota/UnReflectAnything",
+          "bytes": 5827,
+          "sha256": "2107ca03a93439af91ca6e2c595c568537222aa94503f490a6423e07dc1a6560"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/alberto-rota--UnReflectAnything/commit.json",
+          "url": "https://api.github.com/repos/alberto-rota/UnReflectAnything/commits/main",
+          "bytes": 5147,
+          "sha256": "51ac463f9c237e1fba6cffb0c75ad526f1c492a4739aae256f02bbbad58c38d0"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/alberto-rota--UnReflectAnything/tree.json",
+          "url": "https://api.github.com/repos/alberto-rota/UnReflectAnything/git/trees/85b89e0ca37930a7b794844ffcac8c1d278d9a25?recursive=1",
+          "bytes": 77038,
+          "sha256": "9bad1f77a76b520de230ac0cb75ca0d3a990eca675c7e60a97232183de1dd3df"
+        },
+        {
+          "file": ".artifacts/facial-highlight-source-survey-v1/alberto-rota--UnReflectAnything/readme-0.txt",
+          "url": "https://raw.githubusercontent.com/alberto-rota/UnReflectAnything/85b89e0ca37930a7b794844ffcac8c1d278d9a25/README.md",
+          "bytes": 11113,
+          "sha256": "1de87327fcc93515e8c42e74ef72e5a0fc4cadb88207291094597f169a8e598e"
+        }
+      ],
+      "default_branch": "main",
+      "revision": "85b89e0ca37930a7b794844ffcac8c1d278d9a25",
+      "files": 287,
+      "readme_paths": [
+        "README.md"
+      ],
+      "license_paths": [
+        "licenses/LICENSE",
+        "licenses/LICENSE_DINO.txt"
+      ],
+      "api_license": null,
+      "weight_paths": [],
+      "data_document_paths": [
+        "config/sweep_v3/dataset_pseudo.yaml",
+        "licenses/LICENSE_DINO.txt"
+      ]
+    }
+  ],
+  "source_code_sha256": "2f143d85b8475bc72b9815bd1541b5e64bb31dcef9b1486c8477c7d636c53f8d",
+  "photos_downloaded": false,
+  "weights_downloaded": false,
+  "vendor_code_executed": false,
+  "limitations": "Repository metadata and README availability do not establish dataset rights, functional weights or professional retouching quality. Nested dependency licenses do not license a dataset."
+}

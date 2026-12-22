@@ -1,0 +1,336 @@
+{
+  "gallery_report_sha256": "a97b25a6d28e789bf1539500c1ac363ffef4f1e8f0d60958f237b008796b9394",
+  "pages": [
+    {
+      "path": "index.html",
+      "images_loaded": 64,
+      "local_links": 67
+    },
+    {
+      "path": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "61f930ad-faf7-4df0-b452-cb5cf27be6bb-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "61f930ad-faf7-4df0-b452-cb5cf27be6bb-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "9fe4007a-87ed-4371-b810-07f8aef7c483-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "9fe4007a-87ed-4371-b810-07f8aef7c483-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "4eb44c39-3aa7-44db-81b2-791ba156661d-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "4eb44c39-3aa7-44db-81b2-791ba156661d-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "15a1ee07-680f-4714-b8f7-fdc7a237c058-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "15a1ee07-680f-4714-b8f7-fdc7a237c058-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "ab8ff1f9-be13-4781-a88f-60b6e9c71daf-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "ab8ff1f9-be13-4781-a88f-60b6e9c71daf-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "6982a778-9104-4e35-b61e-d4c23cb3b88e-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "6982a778-9104-4e35-b61e-d4c23cb3b88e-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "f91a2219-7465-4d29-b790-fb86b5473287-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "f91a2219-7465-4d29-b790-fb86b5473287-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "1b3bcef8-b271-44cd-a3d3-f5c06391d20c-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "1b3bcef8-b271-44cd-a3d3-f5c06391d20c-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "c555b837-1f0a-4272-a70b-70151ee4d323-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "c555b837-1f0a-4272-a70b-70151ee4d323-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "e8e74ca9-e339-4c58-acbb-f2fd79793b0a-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "e8e74ca9-e339-4c58-acbb-f2fd79793b0a-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "e5653247-e5f3-4022-87e9-c1627e1bcb0b-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "e5653247-e5f3-4022-87e9-c1627e1bcb0b-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "b8828e4d-0daa-47ad-9673-8001100d17c0-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "b8828e4d-0daa-47ad-9673-8001100d17c0-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "abb5e26c-3c81-4f2c-8078-28caca8b1436-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "abb5e26c-3c81-4f2c-8078-28caca8b1436-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "7d728efd-7f8f-4f98-831f-0f212f60ecac-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "7d728efd-7f8f-4f98-831f-0f212f60ecac-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "fbd89067-d5cb-4176-913e-c7944870f70a-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "fbd89067-d5cb-4176-913e-c7944870f70a-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "6a7ae074-e1a6-45c9-b284-6c1417976626-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "6a7ae074-e1a6-45c9-b284-6c1417976626-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "eec5726e-52c3-4cb8-8267-ceb2c3fe70ef-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "eec5726e-52c3-4cb8-8267-ceb2c3fe70ef-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "285531ca-5330-4ab9-bd9a-4612e5eb6cc7-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "285531ca-5330-4ab9-bd9a-4612e5eb6cc7-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "d682d707-4ad1-4d73-b10e-18bde7b4671a-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "d682d707-4ad1-4d73-b10e-18bde7b4671a-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "427d7eca-4377-484b-bd4d-cf73686bfc93-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "427d7eca-4377-484b-bd4d-cf73686bfc93-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "c85e1ccf-f5dd-482c-9db0-3b7226b9811a-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "c85e1ccf-f5dd-482c-9db0-3b7226b9811a-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "d88e1c52-3d6b-4514-8aa9-e9d18dc35858-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "d88e1c52-3d6b-4514-8aa9-e9d18dc35858-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "d8e1c0c5-9e80-4d6a-b8de-feb1eb0ea261-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "d8e1c0c5-9e80-4d6a-b8de-feb1eb0ea261-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "76db26b2-3c7a-458a-8d1b-518da6cd0ecd-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "76db26b2-3c7a-458a-8d1b-518da6cd0ecd-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "bf798f76-20dc-4208-9e2e-7ada549eab7d-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "bf798f76-20dc-4208-9e2e-7ada549eab7d-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "bd6b5be4-0892-4f73-88f9-a7fcebcb3b3f-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "bd6b5be4-0892-4f73-88f9-a7fcebcb3b3f-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "1cce8473-f521-4e1f-8ac8-5bc1c5622d62-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "1cce8473-f521-4e1f-8ac8-5bc1c5622d62-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "498eed68-b42e-4ed0-b024-0c35a1c09fd1-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "498eed68-b42e-4ed0-b024-0c35a1c09fd1-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "deecfa79-2672-4656-97c2-c8baf6a5ef83-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "deecfa79-2672-4656-97c2-c8baf6a5ef83-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-0/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    },
+    {
+      "path": "7c15113c-36cf-4fbd-bfaa-d63b3abe9dcf-1/index.html",
+      "images_loaded": 22,
+      "local_links": 25
+    }
+  ],
+  "pages_loaded": 65,
+  "images_loaded": 1472,
+  "javascript_errors": [],
+  "external_requests": [],
+  "professional_quality_verified": false,
+  "code_sha256": "9401d22bc8d97190540e9c8884bb12ff77ccc39411fb595738431b107509bc71"
+}

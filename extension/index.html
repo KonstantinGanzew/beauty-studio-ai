@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BEAUTY STUDIO AI</title>
+  <link rel="stylesheet" href="css/panel.css">
+  <script defer src="js/bridge.js"></script>
+  <script defer src="js/panel.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand-mark" aria-hidden="true">B<span>•</span></div>
+    <div><h1>BEAUTY STUDIO <span>AI</span></h1><p class="eyebrow">LOCAL RETOUCHING · PROTOTYPE</p></div>
+  </header>
+  <div class="connection"><span id="statusDot" class="dot"></span><span id="connectionText">Сервис не подключён</span><button id="connect" class="quiet">Подключить</button></div>
+  <section id="browserSource" class="card hidden">
+    <h2>Проверка без Photoshop</h2>
+    <label class="file-label">Фотография · PNG, RGB 8/16 bit, sRGB<input id="inputFile" type="file" accept="image/png"></label>
+    <label class="file-label">Маска дефектов · PNG, белое = обработать<input id="maskFile" type="file" accept="image/png"></label>
+    <p class="hint">Размер маски должен совпадать со снимком. Файлы обрабатываются локально.</p>
+  </section>
+  <section class="tools" aria-labelledby="toolsTitle">
+    <div class="section-title"><h2 id="toolsTitle">Инструменты</h2><span>4 инструмента + подсказки Heal</span></div>
+    <div class="module-grid">
+      <button class="module selected" data-module="skin_mask" aria-pressed="true"><span class="module-icon">◌</span><strong>SKIN MASK</strong><small>Кожа лица и тела</small><span class="badge">AI</span></button>
+      <button class="module" data-module="heal" aria-pressed="false"><span class="module-icon">✧</span><strong>HEAL</strong><small>По выделению</small><span class="badge">AI</span></button>
+      <button class="module" data-module="defect_mask" aria-pressed="false" disabled><span class="module-icon">⌕</span><strong>HEAL · МАСКА</strong><small>Предложения для проверки</small><span class="badge">AI</span></button>
+      <button class="module planned" disabled><strong>DODGE &amp; BURN</strong><small>Проверка качества · недоступен</small></button>
+      <button class="module planned" disabled><strong>SKIN TONE</strong><small>Проверка качества · недоступен</small></button>
+      <button class="module" data-module="portrait_volumes" aria-pressed="false" disabled><span class="module-icon">◒</span><strong>PORTRAIT VOLUMES</strong><small>Экспериментальный · лицо</small><span class="badge">AI</span></button>
+      <button class="module planned" disabled><strong>MATTIFIER</strong><small>Этап 4 · в плане</small></button>
+      <button class="module planned" disabled><strong>EYES</strong><small>Этап 4 · в плане</small></button>
+      <button class="module" data-module="white_teeth" aria-pressed="false" disabled><span class="module-icon">◇</span><strong>WHITE TEETH</strong><small>Экспериментальный · проверьте маску</small><span class="badge">AI</span></button>
+      <button class="module planned" disabled><strong>STRAY HAIRS</strong><small>Этап 4 · в плане</small></button>
+      <button class="module planned" disabled><strong>FREQUENCY SEPARATION</strong><small>Этап 5 · в плане</small></button>
+    </div>
+  </section>
+  <section class="card settings" aria-labelledby="settingsTitle">
+    <h2 id="settingsTitle">Маска кожи</h2>
+    <p id="moduleHint" class="hint">Нейросеть выделяет кожу. Проверьте глаза, губы и границы маски перед ретушью.</p>
+    <div id="strengthSettings"><label class="range-label" for="strength">Интенсивность / непрозрачность<span id="strengthValue">70%</span></label>
+    <input id="strength" type="range" min="0" max="100" value="70"></div>
+    <div id="proposalSettings" class="hidden"><label class="range-label" for="proposalThreshold">Порог отбора предложений<span id="proposalThresholdValue">50%</span></label><input id="proposalThreshold" type="range" min="5" max="95" value="50"><p class="hint">Высокий порог сужает маску. Родинки, веснушки и другие сохраняемые особенности нужно исключить вручную.</p></div>
+    <div id="skinSettings">
+    <div id="regionRow" class="setting-row"><label for="region">Область кожи</label><select id="region"><option value="both">Лицо и тело</option><option value="face">Лицо</option><option value="body">Тело</option></select></div>
+    <div id="detailSkinRow">
+    <label class="check"><input id="detailSkin" type="checkbox"> Детальная маска лица · AI</label>
+    <p class="hint">Экспериментальный режим для портретов. Кожа тела сохраняется отдельной частью маски; проверьте границы и очки.</p>
+    </div>
+    <label class="range-label" for="threshold">Уверенность маски<span id="thresholdValue">55%</span></label>
+    <input id="threshold" type="range" min="10" max="95" value="55">
+    </div>
+    <div id="teethSettings" class="setting-row hidden"><label for="teethThreshold">Порог маски зубов</label><select id="teethThreshold"><option value="0.8">80% · шире</option><option value="0.9" selected>90%</option><option value="0.95">95% · уже</option></select></div>
+    <div class="setting-row"><label for="feather">Смягчение края маски</label><select id="feather"><option value="0">0 px</option><option value="1">1 px</option><option value="2" selected>2 px</option><option value="4">4 px</option><option value="8">8 px</option></select></div>
+    <div id="refineSkinRow">
+    <label class="check"><input id="refineSkin" type="checkbox"> Уточнять границы кожи · AI</label>
+    <p class="hint">Экспериментальный режим: уточняет край маски, требует проверки волос, одежды и украшений.</p>
+    </div>
+    <label id="skinOnlyRow" class="check hidden"><input id="skinOnly" type="checkbox" checked> Ограничить Heal кожей</label>
+    <label class="check"><input id="protectFeatures" type="checkbox" checked> Сохранять глаза, губы и брови</label>
+    <div id="featureMarginRow" class="setting-row"><label for="featureMargin">Область защиты</label><select id="featureMargin"><option value="0">По контуру</option><option value="0.015" selected>Небольшой запас</option><option value="0.03">Больше запаса</option></select></div>
+    <p class="hint">Найденные зоны лица исключаются из обработки. Кнопка «Защита» покажет их синим цветом.</p>
+  </section>
+  <section class="preview card">
+    <div class="section-title"><h2>Предпросмотр</h2><div><button id="showProtection" class="quiet" disabled>Защита</button><button id="showMask" class="quiet" disabled>Маска</button></div></div>
+    <div class="preview-stage" id="previewStage"><canvas id="previewCanvas" width="720" height="480" class="hidden" aria-label="Сравнение до и после"></canvas><div id="emptyPreview"><span>◈</span><p>Естественная текстура.<br>Контролируемая коррекция.</p></div></div>
+    <div id="compareControls" class="hidden"><div class="compare-labels"><span>ДО</span><span id="afterLabel">МАСКА КОЖИ</span></div><input id="split" type="range" min="0" max="100" value="50" aria-label="Разделитель до и после"></div>
+    <p class="hint" id="previewInfo">Исходный документ остаётся нетронутым до применения.</p>
+  </section>
+  <div class="actions"><button id="preview" class="primary" disabled>Создать предпросмотр</button><button id="cancel" class="secondary hidden">Отменить расчёт</button></div>
+  <progress id="progress" value="0" max="1" class="hidden"></progress>
+  <p id="message" role="status" aria-live="polite">Запустите локальный сервис и подключите панель.</p>
+  <p id="warnings" class="hint"></p>
+  <button id="apply" class="apply" disabled>Применить отдельным слоем</button>
+  <div id="layerControls" class="card hidden">
+    <h2>Слой результата</h2>
+    <div id="opacitySettings"><label class="range-label" for="opacity">Непрозрачность<span id="opacityValue">70%</span></label>
+    <input id="opacity" type="range" min="0" max="100" value="70">
+    </div>
+    <div class="layer-buttons"><button id="toggleLayer" class="secondary">Показать до</button><button id="editMask" class="secondary">Править маску</button><button id="removeLayer" class="secondary">Удалить результат</button></div>
+    <button id="selectMask" class="secondary hidden">Маска проверена → выделение для Heal</button>
+  </div>
+  <footer><span class="dot mint"></span>Обработка на этом компьютере<span>RGB · 8/16 bit · sRGB</span></footer>
+</main>
+</body>
+</html>

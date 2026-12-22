@@ -1,0 +1,18 @@
+{
+  "reviewed_at_utc": "2026-12-22T09:48:07.518577+00:00",
+  "reviewer": "assistant visual inspection; not an independent professional retoucher",
+  "summary_sha256": "c01fa5144eb2fb5f0a289d0742a35dc48a9008613b3c9c3087f120ed423c298d",
+  "comparison_sha256": "b8a4684a8454c4447f3a23e73aecea1fcbb697850ab8c965acfaa3966e604537",
+  "observed": [
+    "Generated face has visibly different eye and smile details.",
+    "Hair appearance and clothing colour change substantially.",
+    "Fine face appearance is regenerated; faithful pore preservation is not established.",
+    "VAE reconstruction already differs from the original; landmark proximity does not establish texture preservation."
+  ],
+  "decision": "Reject direct generated-pixel replacement for the preservation requirement in this tested configuration.",
+  "scope": "One public RGB8 portrait; no broad IC-Light performance conclusion.",
+  "additional_portraits_processed": 0,
+  "large_validation_run_skipped": true,
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

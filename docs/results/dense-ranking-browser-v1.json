@@ -1,0 +1,223 @@
+{
+  "pages_loaded": 66,
+  "images_loaded": 1386,
+  "verified_images_and_metrics": 1152,
+  "worst_cases": [
+    {
+      "selection": "cost-002000",
+      "id": "d88e1c52-3d6b-4514-8aa9-e9d18dc35858-0",
+      "radius": 12,
+      "component": 1,
+      "case_mae_delta_rgb8": 3.3585285966238336,
+      "component_mae_delta_rgb8": 8.758125472411187
+    },
+    {
+      "selection": "cost-002000",
+      "id": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0",
+      "radius": 12,
+      "component": 2,
+      "case_mae_delta_rgb8": 2.164021164021164,
+      "component_mae_delta_rgb8": 2.8873771730914592
+    },
+    {
+      "selection": "cost-002000",
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 12,
+      "component": 0,
+      "case_mae_delta_rgb8": 2.1045603426555806,
+      "component_mae_delta_rgb8": 2.656084656084656
+    },
+    {
+      "selection": "texture-000000",
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 12,
+      "component": 0,
+      "case_mae_delta_rgb8": 2.4668682287729906,
+      "component_mae_delta_rgb8": 3.743008314436885
+    },
+    {
+      "selection": "texture-000000",
+      "id": "ea647d5e-784b-4a7f-8115-6a20bef4ec68-0",
+      "radius": 12,
+      "component": 2,
+      "case_mae_delta_rgb8": 2.4280675233056184,
+      "component_mae_delta_rgb8": 2.8873771730914592
+    },
+    {
+      "selection": "texture-000000",
+      "id": "fd2b6e87-66c5-4b7e-9858-1347a67d81d7-0",
+      "radius": 6,
+      "component": 0,
+      "case_mae_delta_rgb8": 1.568338249754179,
+      "component_mae_delta_rgb8": 3.2831858407079646
+    }
+  ],
+  "paired_subject_differences": [
+    {
+      "subject_id": "099174bf6d7d1fa72378ad45a0a9c31a",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.10565530250346507
+    },
+    {
+      "subject_id": "0c6952df9b0d9a6474bfc3950c6525ba",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.05083524309636064
+    },
+    {
+      "subject_id": "2420834f34b324159596dbd312687b4c",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.04262502402981253
+    },
+    {
+      "subject_id": "247df93be683a0e89b48b1ad811918f0",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.10869549506078265
+    },
+    {
+      "subject_id": "33f935f4c8136227b016b768c7279012",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.04323987456546755
+    },
+    {
+      "subject_id": "3467051326b484159c0a24fdfc280e72",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.056637073316575894
+    },
+    {
+      "subject_id": "36054e1726696e9ed172e2c46e0bca4a",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.005184455288838374
+    },
+    {
+      "subject_id": "43b17cd21db0d0593f61dac5b777bcad",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.03156858082239892
+    },
+    {
+      "subject_id": "4996468db52f9c6cee8f47c285370c13",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.1570046894046294
+    },
+    {
+      "subject_id": "55eda212c91e05200120af62217449a7",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.27856891314564075
+    },
+    {
+      "subject_id": "5a255c7f30f3b500ea7d4299a59d5c73",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.10466743085378982
+    },
+    {
+      "subject_id": "5ab4e9a9eb530b2584e607b891672d50",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.01636966830644752
+    },
+    {
+      "subject_id": "5dbc8f7b8d1c2157204229bdefc67e99",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.13964124210623372
+    },
+    {
+      "subject_id": "60078937ebeae924fa25da0aff02dd7e",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.11230145980038213
+    },
+    {
+      "subject_id": "612c602720c86b1390913d3972cc1e1d",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.0633994425160368
+    },
+    {
+      "subject_id": "6b2aaf2274c974d3109101801f79d581",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.2246358905154453
+    },
+    {
+      "subject_id": "81f6aacafba37000912e40ad99a511bd",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.00772973814276597
+    },
+    {
+      "subject_id": "90a47d580610a5efa1e74fd45e082406",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.002899133937491749
+    },
+    {
+      "subject_id": "90be849f01ef0c07837b74487176e6cb",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.10536390778918059
+    },
+    {
+      "subject_id": "9156345a63afcdc81272ecb02efd6e0a",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.006508686650705846
+    },
+    {
+      "subject_id": "ab905803c6e05d6b986447d97a1657c0",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.10763527448600425
+    },
+    {
+      "subject_id": "b133b5977cea7693198dfb1bb145cdec",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.0012594684381209327
+    },
+    {
+      "subject_id": "b8be01b045eb11cea7bac598ca8a6fdc",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.13595954549498002
+    },
+    {
+      "subject_id": "c09576f2dcfb492e14763604bfd986e4",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.37118929971955633
+    },
+    {
+      "subject_id": "c576cc3206eb701277290f38099296df",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": -0.024827316596307842
+    },
+    {
+      "subject_id": "c63aad37f45eb629619a3b32315980e0",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.12610509907689393
+    },
+    {
+      "subject_id": "cbce75ffe58ccc2f8d41525c72f69bbe",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.2398391598565005
+    },
+    {
+      "subject_id": "d497a09addaf610f48ec8c576f702f5d",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.021090378005578114
+    },
+    {
+      "subject_id": "dbed30e5492f649fc1c374d620b60826",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.2436258175101774
+    },
+    {
+      "subject_id": "e54e1ad4591ff63f2ca32e80f7d1e001",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.3542651741619047
+    },
+    {
+      "subject_id": "f3b2ce558e48a3b32b797a346c4f00de",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.09463564883979429
+    },
+    {
+      "subject_id": "ffc60bbd0a83bdbdb6e8a607d6d876f0",
+      "cases": 6,
+      "mean_texture_minus_cost_mae_rgb8": 0.0003406396521470345
+    }
+  ],
+  "paired_comparison_note": "Descriptive comparison only; both checkpoints were selected on this same development cohort.",
+  "summary_sha256": "66316df5d30f6483afa2682f2a2966298c72352f6a57d25fcfac98ca7e041227",
+  "external_requests": [],
+  "javascript_errors": [],
+  "code_sha256": "210364253331da4cd274932057bf2e7fa88f6328e55da0335de892d059f31cb3",
+  "professional_quality_verified": false
+}

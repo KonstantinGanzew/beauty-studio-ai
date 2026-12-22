@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEAUTY STUDIO AI — разметка</title><link rel="stylesheet" href="/editor.css"></head>
+<body><header><span class="brand">BEAUTY STUDIO AI</span><span class="subtitle">Подготовка обучения · локальная разметка</span></header>
+<main><aside>
+<h1 id="taskTitle">Маски дефектов</h1><p id="taskHelp" class="muted">Отмечайте только временные несовершенства, которые следует исправлять. Родинки, веснушки и индивидуальные особенности сохраняйте. Сомнительный снимок исключите.</p>
+<label for="imageSelect">Фотография</label><select id="imageSelect"></select><div id="position" class="muted"></div><p id="sourceCredit" class="muted" hidden></p>
+<div class="row"><button id="previous">← Назад</button><button id="next">Далее →</button></div>
+<label for="tool">Кисть</label><select id="tool"><option value="1">Коралловый · дефект</option><option value="2">Бирюзовый · сохранить</option><option value="0">Ластик</option></select>
+<label for="radius">Радиус: <output id="radiusValue">8</output> px</label><input id="radius" type="range" min="1" max="100" value="8">
+<div class="row"><button id="undo">Отменить штрих</button><button id="redo">Вернуть</button></div>
+<label for="zoom">Масштаб</label><select id="zoom"><option value="fit">По окну</option><option value="0.5">50%</option><option value="1">100% · исходные пиксели</option><option value="2">200%</option><option value="4">400%</option></select>
+<label class="check"><input id="overlay" type="checkbox" checked>Показать разметку</label>
+<div id="proposalControls" hidden><hr><strong>Подсказка нейросети</strong>
+<p class="muted">Фиолетовый — предложение, не проверенная разметка. Сеть может выделять родинки и пропускать дефекты. Сохраняемые особенности отмечайте бирюзовым.</p>
+<label for="proposalThreshold">Порог: <output id="proposalThresholdValue">0.50</output></label>
+<input id="proposalThreshold" type="range" min="5" max="95" step="5" value="50">
+<button id="loadProposal">Показать подсказку</button>
+<label class="check"><input id="showProposal" type="checkbox" checked>Видеть предложение</label>
+<button id="importProposal">Добавить в черновик</button>
+<p class="muted">Добавляются только незанятые пиксели. Просмотр не сохраняет маски; импорт требует повторной проверки и остаётся в истории.</p></div>
+<hr><label for="reviewer">Псевдоним проверяющего</label><input id="reviewer" maxlength="80" autocomplete="off">
+<label for="note">Заметка</label><textarea id="note" rows="2" maxlength="2000"></textarea>
+<label class="check"><input id="complete" type="checkbox"><span id="completeLabel">Проверен весь снимок, маски завершены</span></label>
+<label class="check"><input id="negative" type="checkbox"><span id="negativeLabel">Подтверждаю: на снимке нет дефектов для исправления</span></label>
+<button id="saveDraft">Сохранить черновик</button><button id="saveReviewed" class="primary">Завершить разметку</button><button id="reject">Исключить снимок</button>
+<p id="status" role="status">Подключение…</p><p id="taskFooter" class="muted">Метки SCIN относятся ко всему случаю и не задают границы дефектов. Черновики и исключённые снимки не экспортируются в обучение.</p>
+</aside><section class="work"><div id="workspaceName"></div><div id="viewport"><div id="stage"><img id="photo" alt="Фотография для ручной разметки"><canvas id="mask" aria-label="Маска дефектов и сохраняемых особенностей"></canvas></div></div><div id="statistics">Исходные пиксели · без изменения фотографии</div></section></main>
+<script src="/editor.js"></script></body></html>

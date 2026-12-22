@@ -1,0 +1,62 @@
+{
+  "protocol": "scin-native-context-v1",
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "source_report": "runs/scin-input-augmentation-v1/report.json",
+  "source_report_sha256": "cc9d9c0d8eae54644699f09622346f399ff6f56197ba491847fa125b5cb5e389",
+  "checkpoint": "runs/scin-input-augmentation-v1/selected-tail.pt",
+  "checkpoint_sha256": "1387539b92673fd59157ff7576cff145787908d5d52864d0733a6603ef1ca26b",
+  "model_source": "runs/modelscope-blemish/source",
+  "selected_training_step": 500,
+  "variants": {
+    "crop": {
+      "mode": "source",
+      "halo": 0
+    },
+    "reflect64": {
+      "mode": "reflect",
+      "halo": 64
+    },
+    "source64": {
+      "mode": "source",
+      "halo": 64
+    },
+    "reflect192": {
+      "mode": "reflect",
+      "halo": 192
+    },
+    "source192": {
+      "mode": "source",
+      "halo": 192
+    }
+  },
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "threshold": 0.5,
+  "device": "cuda",
+  "cpu_check_variant": "source192",
+  "baseline_reproduction_max_probability_difference": 1e-06,
+  "geometry": "384px original center; 64px or 192px halo preserves the six stride-2 stages phase. Native RGB8, no resize. Reflect only at true source boundaries, or reflect crop for the matched padding control.",
+  "measurements": "All known pixels, 64px edge band and remaining interior; labels unchanged; unknown excluded.",
+  "selection": "No variant selection, model retraining, threshold tuning or semantic clipping. Report every comparison.",
+  "limitations": "Sparse assistant drafts; 17 training and 3 reused development crops. Earlier validation selected this checkpoint. Not an independent-person test or professional retouch evaluation.",
+  "new_training": false,
+  "expert_verified": false,
+  "independent_test": false,
+  "production_enabled": false,
+  "reserved_test_pixels_read": false,
+  "code_sha256": {
+    "training/skin_context.py": "830d48072df611f04443bc674c0ed2a34b49d03809c1ec5fe77492275e856e7d",
+    "scripts/evaluate_skin_context.py": "6e258aad6e6f1b15c9c906d371b28f63e0ee1a9a454236c3c1b03af40addc573",
+    "training/skin_transfer.py": "2a8c0aa228cf9bc6ff28ad5351e47b85c7d9e5ac2fcc8153f0c7f5aa9d4a18dd",
+    "training/partial_skin.py": "634eca04afea0b8643757372a9a1817f632f96e3b7e098cd8bb255affe9d623c",
+    "training/data.py": "038727c9e546993ee2348f0906eb569162819732d5c076d18a71dec53e5770a8",
+    "training/blemish_candidate.py": "9129435143353d80f7376cccc3d1eae19d8f9d0e0f54080925e643cd454371f4",
+    "training/blemish_network.py": "7a3ea3655b32a0f69d8d7fdda1ed22f8b79ce69f1b38ab86f93d7dcb5065664c",
+    "training/train_partial_skin.py": "4bf0a0f255fd0801ae2ff00f18352d23d7f74918dabdde72c96b511a3af15f13"
+  }
+}

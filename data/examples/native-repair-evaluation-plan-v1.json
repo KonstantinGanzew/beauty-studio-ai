@@ -1,0 +1,40 @@
+{
+  "protocol": "native-repair-evaluation-v1",
+  "training_plan_sha256": "c7706a736bd46a3d75b08d89d6b9492e7ecbf85ebaaa5705f6518533802602f8",
+  "data_manifest_sha256": "47e814709bdc0d048d997291ce4e0efdc65347b6819a3ed503124c38b74f5ebc",
+  "original_heal_sha256": "1faef5301d78db7dda502fe59966957ec4b79dd64e16f03ed96913c7a4eb68d6",
+  "directml_heal_sha256": "59a5531f9e1066fd76e2adfd9fbb0f4d36ea1e84206bb4cef3f055505bc262f9",
+  "model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+  "contexts": "Both models receive the same native 512x512 crop and zeroed hidden RGB. No resizing.",
+  "cases": 192,
+  "source_patches": 64,
+  "subject_ids": 32,
+  "hole_radii": [
+    3,
+    6,
+    12
+  ],
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "baseline_provider": "DirectML with CPU fallback",
+  "checkpoint_selection": "Lowest mean per-case missing-pixel MAE on the 192 fixed development masks, including step zero. No test access.",
+  "production_enabled": false,
+  "code_sha256": {
+    "scripts/evaluate_local_repair.py": "c22943359ba934e8cbf8ca0bb7d91a3f101665e38a20812d8ce8d391a94a80b0",
+    "training/local_repair.py": "024833fdae284712d7c2646171d347f9a656368aaafda05719e333309509e593",
+    "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294",
+    "beautystudio/gpu_model.py": "61e28cb3f7588de65480553fdcffce95fd0674831327bec9b58cbabd21ca05b3"
+  },
+  "limitations": [
+    "Randomly hidden original pixels are self-supervised reconstruction, not blemish removal ground truth.",
+    "Existing blemishes remain part of the original target; source skin labels are not expert clean-skin labels.",
+    "Development subjects were used by prior project experiments; no claim of an independent final quality test.",
+    "Native source JPEG may already lack pore detail; gradient statistics do not prove natural texture or identity preservation.",
+    "Known hole masks are given; automatic defect recognition is not solved."
+  ]
+}

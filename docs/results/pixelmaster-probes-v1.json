@@ -1,0 +1,256 @@
+{
+  "protocol": "pixelmaster-numerical-probes-v1",
+  "completed": true,
+  "production_enabled": false,
+  "source_id": "15a1ee07-680f-4714-b8f7-fdc7a237c058-0",
+  "source_sha256": "b77ba9b05c92391b67139b6d2e6a982abc4e3ef809c818051c515bcc612784c0",
+  "spatial_size": [
+    384,
+    384
+  ],
+  "models": [
+    {
+      "model": "neutral_gray",
+      "weight_sha256": "eb3a6170e17da6e64700a752e80cc25e597c1c4324d7c7e9642d343e07e82a5e",
+      "ir_version": 8,
+      "opsets": [
+        {
+          "domain": "",
+          "version": 18
+        }
+      ],
+      "operators": {
+        "Cast": 23,
+        "Mul": 56,
+        "Conv": 19,
+        "Constant": 83,
+        "Div": 18,
+        "Erf": 18,
+        "Add": 19,
+        "AveragePool": 4,
+        "Shape": 12,
+        "Gather": 8,
+        "Unsqueeze": 8,
+        "Concat": 12,
+        "Slice": 4,
+        "Resize": 4
+      },
+      "architecture": {
+        "base": 32,
+        "in_ch": 3,
+        "name": "LightUNet",
+        "out_ch": 3,
+        "residual_scale": 0.1
+      },
+      "input_channels": 3,
+      "published_train_count": 9389,
+      "published_validation_count": 500,
+      "teacher_manifest_published": false,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 116,
+        "CPUExecutionProvider": 179
+      },
+      "initial_device": "dml",
+      "recovery_device": "cpu",
+      "recovery_reason": "DirectML execution failed: RuntimeError",
+      "cpu_dml_max_abs": 1.7881393432617188e-07,
+      "cpu_dml_mean_abs": 6.3963749852291585e-09,
+      "dml_repeat_max_abs": 0.0,
+      "recovery_cpu_max_abs": 0.0,
+      "zero_mask_max_abs": null,
+      "composition": {
+        "strength_zero_exact_8": true,
+        "strength_zero_exact_16": true,
+        "outside_exact_8": true,
+        "outside_exact_16": true
+      },
+      "raw_outside_mean_change_rgb8": 0.2618143708415257,
+      "raw_editable_mean_change_rgb8": 2.0057878796049144,
+      "seconds": 1.823344000003999,
+      "cpu_array_sha256": "1b8989b13551727675e2ee1ee6c98cd28f9711fda9abf7825fe9b78efd770315",
+      "dml_array_sha256": "c3b069dff3d81afb52a042189fa3e22c8ad1e7e075e50ee59635e13580de090c"
+    },
+    {
+      "model": "face_skin_unify",
+      "weight_sha256": "d79a3686c607d62144c213b8a066e0f97bcc1a4780a70bd1b6f61641a3af770f",
+      "ir_version": 8,
+      "opsets": [
+        {
+          "domain": "",
+          "version": 18
+        }
+      ],
+      "operators": {
+        "Cast": 23,
+        "Mul": 56,
+        "Conv": 19,
+        "Constant": 83,
+        "Div": 18,
+        "Erf": 18,
+        "Add": 19,
+        "AveragePool": 4,
+        "Shape": 12,
+        "Gather": 8,
+        "Unsqueeze": 8,
+        "Concat": 12,
+        "Slice": 4,
+        "Resize": 4
+      },
+      "architecture": {
+        "base": 32,
+        "in_ch": 3,
+        "name": "LightUNet",
+        "out_ch": 3,
+        "residual_scale": 0.1
+      },
+      "input_channels": 3,
+      "published_train_count": 9486,
+      "published_validation_count": 500,
+      "teacher_manifest_published": false,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 116,
+        "CPUExecutionProvider": 179
+      },
+      "initial_device": "dml",
+      "recovery_device": "cpu",
+      "recovery_reason": "DirectML execution failed: RuntimeError",
+      "cpu_dml_max_abs": 1.1920928955078125e-07,
+      "cpu_dml_mean_abs": 6.67110988672448e-09,
+      "dml_repeat_max_abs": 0.0,
+      "recovery_cpu_max_abs": 0.0,
+      "zero_mask_max_abs": null,
+      "composition": {
+        "strength_zero_exact_8": true,
+        "strength_zero_exact_16": true,
+        "outside_exact_8": true,
+        "outside_exact_16": true
+      },
+      "raw_outside_mean_change_rgb8": 0.1419597041386163,
+      "raw_editable_mean_change_rgb8": 1.4404989799311565,
+      "seconds": 1.3563486999919405,
+      "cpu_array_sha256": "9bdc43497cc70d20d59e13c510b3ef89f59ca45e6686f3a46ee1f71653bd2a67",
+      "dml_array_sha256": "5a489148f90c037749dfa7dc80fec6e5237fc7df759228a92518bbc6870a367f"
+    },
+    {
+      "model": "qyg",
+      "weight_sha256": "d3d22ef76bf8299b5a2b00ef31ff76372b0c036a87e996c483abe5668be13cc4",
+      "ir_version": 8,
+      "opsets": [
+        {
+          "domain": "",
+          "version": 17
+        }
+      ],
+      "operators": {
+        "Cast": 59,
+        "Mul": 131,
+        "Constant": 124,
+        "Slice": 7,
+        "Clip": 2,
+        "Conv": 60,
+        "Div": 25,
+        "Erf": 25,
+        "Add": 37,
+        "GlobalAveragePool": 11,
+        "Sigmoid": 25,
+        "AveragePool": 5,
+        "Concat": 16,
+        "Shape": 15,
+        "Gather": 10,
+        "Unsqueeze": 10,
+        "Resize": 5,
+        "Greater": 1,
+        "Where": 1
+      },
+      "architecture": "GatedRetouchUNetV2-Decoupled-SE-MSBot-ch4-base32-s5",
+      "input_channels": 4,
+      "published_train_count": 0,
+      "published_validation_count": 0,
+      "teacher_manifest_published": false,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 498,
+        "CPUExecutionProvider": 414
+      },
+      "initial_device": "dml",
+      "recovery_device": "cpu",
+      "recovery_reason": "DirectML execution failed: RuntimeError",
+      "cpu_dml_max_abs": 1.7881393432617188e-07,
+      "cpu_dml_mean_abs": 1.7312062894347946e-09,
+      "dml_repeat_max_abs": 0.0,
+      "recovery_cpu_max_abs": 0.0,
+      "zero_mask_max_abs": 0.0,
+      "composition": {
+        "strength_zero_exact_8": true,
+        "strength_zero_exact_16": true,
+        "outside_exact_8": true,
+        "outside_exact_16": true
+      },
+      "raw_outside_mean_change_rgb8": 0.0,
+      "raw_editable_mean_change_rgb8": 0.7814536205703398,
+      "seconds": 2.9241943000088213,
+      "cpu_array_sha256": "4e97dd8f7c4c449068e85a827aa60e42b8b05198da33a213220459238bd15843",
+      "dml_array_sha256": "420774a6018205b010926a54fb4ab8553df945ff95d6b72d74d80771a467ebaa"
+    },
+    {
+      "model": "blemish",
+      "weight_sha256": "7a473132940fdcb8bfcb8a480fd1f55b76773502a1ea94f591bd3ecd3e89d4a3",
+      "ir_version": 8,
+      "opsets": [
+        {
+          "domain": "",
+          "version": 18
+        }
+      ],
+      "operators": {
+        "Cast": 57,
+        "Mul": 125,
+        "Constant": 120,
+        "Slice": 7,
+        "Conv": 57,
+        "Div": 25,
+        "Erf": 25,
+        "Add": 37,
+        "GlobalAveragePool": 11,
+        "Sigmoid": 22,
+        "AveragePool": 5,
+        "Concat": 16,
+        "Shape": 15,
+        "Gather": 10,
+        "Unsqueeze": 10,
+        "Resize": 5,
+        "Greater": 1,
+        "Where": 1
+      },
+      "architecture": "RetouchUNetV2-SE-MSBot-ch4-base32",
+      "input_channels": 4,
+      "published_train_count": 0,
+      "published_validation_count": 0,
+      "teacher_manifest_published": false,
+      "provider_kernel_events": {
+        "DmlExecutionProvider": 471,
+        "CPUExecutionProvider": 400
+      },
+      "initial_device": "dml",
+      "recovery_device": "cpu",
+      "recovery_reason": "DirectML execution failed: RuntimeError",
+      "cpu_dml_max_abs": 5.960464477539063e-08,
+      "cpu_dml_mean_abs": 1.5525074559263885e-09,
+      "dml_repeat_max_abs": 0.0,
+      "recovery_cpu_max_abs": 0.0,
+      "zero_mask_max_abs": 0.0,
+      "composition": {
+        "strength_zero_exact_8": true,
+        "strength_zero_exact_16": true,
+        "outside_exact_8": true,
+        "outside_exact_16": true
+      },
+      "raw_outside_mean_change_rgb8": 0.0,
+      "raw_editable_mean_change_rgb8": 0.5253399480528818,
+      "seconds": 2.248218900000211,
+      "cpu_array_sha256": "1949e5dafa8b92dd3c723b3ea3a9233c8d4e30daaa3b810b30f4ca7cc0b2adc2",
+      "dml_array_sha256": "60dd9a02f759647799adcc9ef62e210766d87d8c98e4a0a9d7d66e080b37b062"
+    }
+  ],
+  "professional_quality_test": false,
+  "all_numerical_checks_passed": true
+}

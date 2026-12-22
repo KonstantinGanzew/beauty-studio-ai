@@ -1,0 +1,91 @@
+{
+  "protocol": "retouchformer-local-controlled-v1:",
+  "created_on": "2026-12-22",
+  "catalog_sha256": "5f149a0a77747d73116b735cd080fa9307a5df7c8f544df57bb1351dc3778541",
+  "manifest": ".artifacts/retouchformer-native-sources-v1/manifest.json",
+  "manifest_sha256": "8ba26d0bbbe32899f91ecdf76f4941038d160b4c7002c480da25c231326d0c83",
+  "selection": "Two existing NASA RGB8 sources, native 512x512 at fixed origin (2300,800), before candidate inference.",
+  "samples": [
+    {
+      "id": "NHQ202009150005",
+      "subject_id": "NHQ202009150005",
+      "image": "NHQ202009150005/target.png",
+      "editable": "NHQ202009150005/editable_mask.png",
+      "protected": "NHQ202009150005/protected_mask.png",
+      "sha256": {
+        "target": "cd19016bd899617008f2d9134c0fa828dc24eb3a82071994d99cf1eb075be5a0",
+        "editable_mask": "e2037f0e24c7c23d5ad72cfec9ce9ee356d2c308c1b33136d7c9c5afeef6ead0",
+        "protected_mask": "82d20db9f7752f517cdd261b17c32514c62330171892f45b817136ef62a6cf5c"
+      }
+    },
+    {
+      "id": "NHQ202009150002",
+      "subject_id": "NHQ202009150002",
+      "image": "NHQ202009150002/target.png",
+      "editable": "NHQ202009150002/editable_mask.png",
+      "protected": "NHQ202009150002/protected_mask.png",
+      "sha256": {
+        "target": "58c43cdc5fbe35bc3ea439503dec5958c42b82c60a9023f8c9e701ee385a3696",
+        "editable_mask": "558be453e1fa94b33d26272f5761ae641df53b824aeabf540979631ce78b9ec1",
+        "protected_mask": "235f6cce45ceee976ded3b61811e064f2c1bd9170ee3662cae14e82ce6fa9752"
+      }
+    }
+  ],
+  "variants": [
+    "identity",
+    "red_spots",
+    "bright_core"
+  ],
+  "seed": 42,
+  "spots": 6,
+  "padding": "Reflect to 512, crop output back; no additional resizing.",
+  "application": "Full strength inside published editable skin only; protected/outside copied exactly.",
+  "component_gate": {
+    "mean_introduced_region_mae_reduction_min": 0.1,
+    "mean_identity_skin_change_max_rgb8": 0.5,
+    "worst_identity_skin_change_max_rgb8": 1.0,
+    "outside_and_protected_max_error": 0
+  },
+  "test_inference_allowed": false,
+  "training_allowed": false,
+  "production_enabled": false,
+  "limitation": "Synthetic spots on native 512-pixel fragments of two known NASA engineering portraits. Not a complete high-resolution photograph or professional retouch evaluation.",
+  "source_fixtures": [
+    {
+      "id": "NHQ202009150005",
+      "source": ".artifacts/photometric-highres/validation/source.png",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_size": [
+        6253,
+        3909
+      ],
+      "origin_xy": [
+        2300,
+        800
+      ],
+      "patch_size": 512,
+      "resized": false,
+      "source_url": "https://images.nasa.gov/details/NHQ202009150005",
+      "mask_sha256": "c8f6a48f2c8e908bf3361c97a33565973b05e58a3e54e63ec489dfbb9abdc2e1",
+      "protected_sha256": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239"
+    },
+    {
+      "id": "NHQ202009150002",
+      "source": ".artifacts/segmentation-fixtures/NHQ202009150002/source.png",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "source_size": [
+        6434,
+        4021
+      ],
+      "origin_xy": [
+        2300,
+        800
+      ],
+      "patch_size": 512,
+      "resized": false,
+      "source_url": "https://images.nasa.gov/details/NHQ202009150002",
+      "mask_sha256": "7b5f58a1ae73e26bcf9133c4ae7e145ce3b76ec8fc36c991aaa01e975b2796f1",
+      "protected_sha256": "19a515666d10e2b88f17b6c382b597a71f602815a261b7115516294cfe3283ad"
+    }
+  ]
+}

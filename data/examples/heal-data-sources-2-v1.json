@@ -1,0 +1,373 @@
+{
+  "checked_on": "2026-12-22",
+  "metadata_responses": [
+    {
+      "name": "kaggle-view",
+      "url": "https://www.kaggle.com/api/v1/datasets/view/conghaidui/unified-acne-segmentation-dataset",
+      "status": 200,
+      "final_url": "https://www.kaggle.com/api/v1/datasets/view/conghaidui/unified-acne-segmentation-dataset",
+      "content_type": "application/json",
+      "bytes": 4954,
+      "file": ".artifacts\\heal-data-sources-2-v1\\kaggle-view.json",
+      "sha256": "eb2008ed34be6fe4302ae5a08f0e97c69397a483f958449cb00bd6ffaf9a746d",
+      "keys": [
+        "subtitleNullable",
+        "creatorNameNullable",
+        "totalBytesNullable",
+        "licenseNameNullable",
+        "descriptionNullable",
+        "ownerNameNullable",
+        "ownerRefNullable",
+        "titleNullable",
+        "currentVersionNumberNullable",
+        "usabilityRatingNullable",
+        "thumbnailImageUrlNullable",
+        "id",
+        "ref",
+        "subtitle",
+        "hasSubtitle",
+        "creatorName",
+        "hasCreatorName",
+        "creatorUrl",
+        "hasCreatorUrl",
+        "totalBytes",
+        "hasTotalBytes",
+        "url",
+        "hasUrl",
+        "lastUpdated",
+        "downloadCount",
+        "isPrivate",
+        "isFeatured",
+        "licenseName",
+        "hasLicenseName",
+        "description",
+        "hasDescription",
+        "ownerName",
+        "hasOwnerName",
+        "ownerRef",
+        "hasOwnerRef",
+        "kernelCount",
+        "title",
+        "hasTitle",
+        "topicCount",
+        "viewCount",
+        "voteCount",
+        "currentVersionNumber",
+        "hasCurrentVersionNumber",
+        "usabilityRating",
+        "hasUsabilityRating",
+        "tags",
+        "files",
+        "versions",
+        "thumbnailImageUrl",
+        "hasThumbnailImageUrl"
+      ],
+      "metadata": {
+        "title": "Unified Acne Segmentation Dataset",
+        "subtitle": "",
+        "description": "# AcneSeg-3K: Unified Acne Segmentation Dataset\n\nAcneSeg-3K is a unified semantic segmentation dataset for acne and facial skin lesion segmentation.\n\nThis dataset was built by merging and cleaning multiple public acne datasets containing:\n\n* YOLO annotations\n* Pascal VOC XML annotations\n* LabelMe polygon annotations\n* YOLO OBB annotations\n* Existing segmentation masks\n\nAll annotations were converted into binary segmentation masks for semantic segmentation tasks.\n\n## Dataset Statistics\n\n* Total samples: 3164\n* Train: 2214\n* Validation: 632\n* Test: 318\n\n## Features\n\n* Binary segmentation masks\n* Image-mask alignment verified\n* Duplicate images removed\n* Corrupted files removed\n* Multiple annotation formats unified\n* Ready for PyTorch segmentation training\n\n## Folder Structure\n\ndataset/\n\u251c\u2500\u2500 train/\n\u2502   \u251c\u2500\u2500 images/\n\u2502   \u2514\u2500\u2500 masks/\n\u251c\u2500\u2500 val/\n\u2502   \u251c\u2500\u2500 images/\n\u2502   \u2514\u2500\u2500 masks/\n\u2514\u2500\u2500 test/\n\u251c\u2500\u2500 images/\n\u2514\u2500\u2500 masks/\n\n## Annotation Format\n\nMasks are:\n\n* single-channel grayscale\n* binary masks\n* acne region = 255\n* background = 0\n\n## Supported Tasks\n\n* Semantic Segmentation\n* Acne Detection\n* Facial Skin Analysis\n* Medical Image Segmentation\n\n## Recommended Models\n\n* U-Net\n* DeepLabV3+\n* SegFormer\n* PIDNet\n* BiSeNet\n\n## Notes\n\nThis dataset was automatically cleaned, deduplicated, validated, and converted into a unified segmentation format suitable for deep learning research and experimentation.\n",
+        "currentVersionNumber": 1,
+        "lastUpdated": "2026-05-08T04:42:11.933Z",
+        "totalBytes": 1194749878
+      }
+    },
+    {
+      "name": "kaggle-list",
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=unified-acne-segmentation-dataset",
+      "status": 200,
+      "final_url": "https://www.kaggle.com/api/v1/datasets/list?search=unified-acne-segmentation-dataset",
+      "content_type": "application/json",
+      "bytes": 1663,
+      "file": ".artifacts\\heal-data-sources-2-v1\\kaggle-list.json",
+      "sha256": "9f37ad8648904c4605a7b04135efc8ef76af59a1f86de8575421b6da1f52d068",
+      "items": [
+        {
+          "ref": "conghaidui/unified-acne-segmentation-dataset",
+          "title": "Unified Acne Segmentation Dataset",
+          "licenseName": "CC BY-SA 4.0",
+          "lastUpdated": "2026-05-08T04:42:11.933Z",
+          "totalBytes": 1151273145
+        }
+      ]
+    },
+    {
+      "name": "fixthephoto-sample",
+      "url": "https://www.opendatabay.com/data/ai-ml/292edf15-04fc-4fca-9935-998f07e3dc36",
+      "status": 200,
+      "final_url": "https://www.opendatabay.com/data/ai-ml/292edf15-04fc-4fca-9935-998f07e3dc36",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 95968,
+      "file": ".artifacts\\heal-data-sources-2-v1\\fixthephoto-sample.html",
+      "sha256": "8178424fd81ca162f47ca9e28597e8c3dffce12923065ff667206ffce22f90b4",
+      "document_links": [],
+      "page_referenced_zip_links": [
+        "https://storage.cloud.google.com/opendatabay_private/292edf15-04fc-4fca-9935-998f07e3dc36/Portrait_Editing_Dataset.zip",
+        "https://storage.googleapis.com/opendatabay_public/292edf15-04fc-4fca-9935-998f07e3dc36/Portrait_Editing_Dataset.zip"
+      ]
+    },
+    {
+      "name": "fixthephoto-licensing",
+      "url": "https://fixthephoto.com/licensed-image-datasets",
+      "status": 200,
+      "final_url": "https://fixthephoto.com/licensed-image-datasets",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 216273,
+      "file": ".artifacts\\heal-data-sources-2-v1\\fixthephoto-licensing.html",
+      "sha256": "4440df010f08888938c1db8ac8f5ed182cf46f297749c22d4b549ecf5e2f0f43",
+      "document_links": [
+        "https://fixthephoto.com/licensed-image-datasets",
+        "https://fixthephoto.com/licensed-image-datasets",
+        "https://fixthephoto.com/licensed-image-datasets",
+        "https://wa.me/+12262715065?text=%28d%29Hello%21+I+visited+fixthephoto.com%2Flicensed-image-datasets+and+would+like+to+get+a+consultation.",
+        "https://wa.me/+12262715065?text=%28d%29Hello%21+I+visited+fixthephoto.com%2Flicensed-image-datasets+and+would+like+to+get+a+consultation."
+      ],
+      "page_referenced_zip_links": []
+    },
+    {
+      "name": "pixend-portrait",
+      "url": "https://pixend82.com/datasets/portrait",
+      "status": 200,
+      "final_url": "https://pixend82.com/samples?dataset=portrait&lang=en",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 30719,
+      "file": ".artifacts\\heal-data-sources-2-v1\\pixend-portrait.html",
+      "sha256": "6f754b14455281e3e3c7867bf5bcb3e0552a3e6ab63aa4822492c767bc09504f",
+      "document_links": [],
+      "page_referenced_zip_links": []
+    }
+  ],
+  "raw_response_index_sha256": "53c01ff37097eb66b01ff337643746b7ea769bc9352752843cf551547fe783b0",
+  "sample_audit": {
+    "url": "https://storage.googleapis.com/opendatabay_public/292edf15-04fc-4fca-9935-998f07e3dc36/Portrait_Editing_Dataset.zip",
+    "bytes": 93277171,
+    "sha256": "585139b665a3bc9e698f2ed1e46000446a5c07a086855980110e828136a794a2",
+    "files": [
+      {
+        "name": "/",
+        "bytes": 0,
+        "compressed": 0
+      },
+      {
+        "name": "README.md",
+        "bytes": 1433,
+        "compressed": 1433
+      },
+      {
+        "name": "schema.json",
+        "bytes": 1459,
+        "compressed": 1459
+      },
+      {
+        "name": "manifest.csv",
+        "bytes": 1164,
+        "compressed": 1164
+      },
+      {
+        "name": "metadata.jsonl",
+        "bytes": 2387,
+        "compressed": 2387
+      },
+      {
+        "name": "0001_source.jpg",
+        "bytes": 7092953,
+        "compressed": 7092953
+      },
+      {
+        "name": "0001_target.jpg",
+        "bytes": 17175156,
+        "compressed": 17175156
+      },
+      {
+        "name": "0002_source.jpg",
+        "bytes": 2708296,
+        "compressed": 2708296
+      },
+      {
+        "name": "0002_target.jpg",
+        "bytes": 6232494,
+        "compressed": 6232494
+      },
+      {
+        "name": "0003_source.jpg",
+        "bytes": 3918023,
+        "compressed": 3918023
+      },
+      {
+        "name": "0003_target.jpg",
+        "bytes": 8292583,
+        "compressed": 8292583
+      },
+      {
+        "name": "0004_source.jpg",
+        "bytes": 4146186,
+        "compressed": 4146186
+      },
+      {
+        "name": "0004_target.jpg",
+        "bytes": 10236262,
+        "compressed": 10236262
+      },
+      {
+        "name": "0005_source.jpg",
+        "bytes": 9164919,
+        "compressed": 9164919
+      },
+      {
+        "name": "0006_source.jpg",
+        "bytes": 2738654,
+        "compressed": 2738654
+      },
+      {
+        "name": "0005_target.jpg",
+        "bytes": 18129152,
+        "compressed": 18129152
+      },
+      {
+        "name": "0006_target.jpg",
+        "bytes": 3416853,
+        "compressed": 3416853
+      },
+      {
+        "name": "dataset_card.md",
+        "bytes": 2053,
+        "compressed": 2053
+      },
+      {
+        "name": "annotations.jsonl",
+        "bytes": 12879,
+        "compressed": 12879
+      },
+      {
+        "name": "RIGHTS_AND_PROVENANCE.md",
+        "bytes": 1493,
+        "compressed": 1493
+      }
+    ],
+    "documents": [
+      {
+        "original_name": "README.md",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-1.md",
+        "bytes": 1433,
+        "sha256": "0d24006a94c0d6c776dca78e4140c080391acfe798b4a0009cfb4059200c6a67"
+      },
+      {
+        "original_name": "schema.json",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-2.json",
+        "bytes": 1459,
+        "sha256": "d251506fa7a6189422323e24d1e24a12b9d37d69eeb4812c61a6d412ec449c28"
+      },
+      {
+        "original_name": "manifest.csv",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-3.csv",
+        "bytes": 1164,
+        "sha256": "800a6ecf83543951240ec34d71eed2270e0ae2105b22782cf8023641f7d52f6b"
+      },
+      {
+        "original_name": "metadata.jsonl",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-4.jsonl",
+        "bytes": 2387,
+        "sha256": "daf13c666d97f04de9287bfbcf99dc5690d0667f96582565abd88bd8f08d2022"
+      },
+      {
+        "original_name": "dataset_card.md",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-17.md",
+        "bytes": 2053,
+        "sha256": "00c82e6a5027c4fb5cb2271576a93b07a554970f7e7e31225d6406926f68ff47"
+      },
+      {
+        "original_name": "annotations.jsonl",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-18.jsonl",
+        "bytes": 12879,
+        "sha256": "3187368cec8a7224322bda76bfc17a58f3ce92fe25aedb32d4d8da3b1be72727"
+      },
+      {
+        "original_name": "RIGHTS_AND_PROVENANCE.md",
+        "file": ".artifacts\\heal-data-sources-2-v1\\sample-document-19.md",
+        "bytes": 1493,
+        "sha256": "418f1c334ecb2ef47ad1756ba29a3b5f3cf4c7ccbed170833dfb159f3e68b309"
+      }
+    ],
+    "purpose": "Read public sample rights and provenance; no model training or inference.",
+    "images_decoded": false
+  },
+  "sample_pairs": [
+    {
+      "id": "0001",
+      "license_status": "requires_verification",
+      "source_origin": "third_party_stock"
+    },
+    {
+      "id": "0002",
+      "license_status": "requires_verification",
+      "source_origin": "third_party_stock"
+    },
+    {
+      "id": "0003",
+      "license_status": "requires_verification",
+      "source_origin": "third_party_stock"
+    },
+    {
+      "id": "0004",
+      "license_status": "requires_verification",
+      "source_origin": "third_party_stock"
+    },
+    {
+      "id": "0005",
+      "license_status": "requires_verification",
+      "source_origin": "third_party_stock"
+    },
+    {
+      "id": "0006",
+      "license_status": "requires_verification",
+      "source_origin": "third_party_stock"
+    }
+  ],
+  "sample_admitted_to_training": false,
+  "sample_reason": "All six records require source-level rights verification. Individual stock license records are explicitly absent.",
+  "kaggle": {
+    "declared_version": 1,
+    "declared_license": "CC BY-SA 4.0",
+    "view_bytes": 1194749878,
+    "list_bytes": 1151273145,
+    "size_discrepancy_explained": false,
+    "images_downloaded": false,
+    "admitted_to_training": false,
+    "reason": "Mixed source datasets are unnamed in retrieved description; mask conversion from different annotation types is not expert boundary validation."
+  },
+  "pixend": {
+    "forms_observed": 0,
+    "field_names": [
+      {
+        "tag": "SELECT",
+        "name": "",
+        "type": "select-one"
+      },
+      {
+        "tag": "SELECT",
+        "name": "",
+        "type": "select-one"
+      }
+    ],
+    "public_sample_page_rendered": true,
+    "rendered_html_sha256": "2b07d335035a3f2ac93c385a9b49446984e413dfbc233da74ff71897da4cd8f0",
+    "rendered_text_sha256": "aa46832dfa8f3581f2720e9bc7d8b62ea1b3f6cb33c5562131f2b4d1a90eb675",
+    "terms_url": "https://pixend82.com/data-use?lang=en",
+    "terms_sha256": "89a10f43741271b0c4851ab909aeb2c6962d0050f37b79bf6f1e85001e84be6c",
+    "reason": "Publisher requires separate written agreement for model training; displayed example also changes jaw/chin geometry.",
+    "form_submitted": false,
+    "dataset_received": false,
+    "admitted_to_training": false
+  },
+  "new_training_steps": 0,
+  "model_inference_on_sample": false,
+  "sample_images_decoded": false,
+  "third_party_messages_sent": false,
+  "payments_made": false,
+  "script_sha256": {
+    ".artifacts/probe_heal_sources_2.py": "498d6c7535fe98a72ee647aa34588ac0fd2a2d903bc6b6f81cb7d84934a57d1f",
+    ".artifacts/inspect_fixthephoto_sample.py": "add6edbea3757f6f992b6f73b13e6238a61ed8f0a2749aeb59cb7bdd40bc1774",
+    ".artifacts/inspect_pixend_page.py": "6ec852978ee18b696a3c0b97de70fe8b8bc1bb07a53fd824db119b5601ca6e92",
+    ".artifacts/inspect_pixend_links.py": "1dde2dd54129910308aa3d52092848022283e87c0692cc55c2960c86a0b6361a",
+    ".artifacts/finish_heal_sources_2.py": "f0269a805364fa249717ba2dea36856db70925d440055afe28ec52f3f385ec73"
+  }
+}

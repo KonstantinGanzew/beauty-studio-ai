@@ -1,0 +1,48 @@
+{
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "model_source": "runs/modelscope-blemish/source",
+  "trainable_parameters": 110788,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "steps": 2000,
+  "evaluate_every": 100,
+  "seed": 42,
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "threshold": 0.5,
+  "protocol": "scin-input-augmentation-v1",
+  "views": [
+    "identity",
+    "flip_horizontal",
+    "rotate90",
+    "dark_warm",
+    "light_cool"
+  ],
+  "optimizer": "AdamW",
+  "control_report": "runs/scin-spatial-decoder-v2/report.json",
+  "control_report_sha256": "b1c6ae7cffaa308d2379d9b41ba919c88231d703c5cbbf5f1b36da1a646ba9cb",
+  "code_sha256": {
+    "training/skin_augmentation.py": "8fa1232aa7b92fb7ed6ca616752ecbb4538e9fa077ed6952793d56b13a036191",
+    "training/train_skin_augmented.py": "9766753c135abd5344219fdd6042ff00bd0b44f96c1caec94173ab57798e8148",
+    "training/partial_skin.py": "634eca04afea0b8643757372a9a1817f632f96e3b7e098cd8bb255affe9d623c",
+    "training/skin_transfer.py": "2a8c0aa228cf9bc6ff28ad5351e47b85c7d9e5ac2fcc8153f0c7f5aa9d4a18dd",
+    "training/train_partial_skin.py": "4bf0a0f255fd0801ae2ff00f18352d23d7f74918dabdde72c96b511a3af15f13",
+    "training/blemish_candidate.py": "9129435143353d80f7376cccc3d1eae19d8f9d0e0f54080925e643cd454371f4"
+  },
+  "purpose": "Test whether fixed input diversity reduces the observed decoder overfit without new photos or changed annotations.",
+  "photometric": "Linear RGB exposure +/-0.3 EV with fixed RGB gains (1.04,1,0.96) or (0.96,1,1.04), then sRGB8 quantization. Training only.",
+  "geometry": "Exact horizontal flip or 90-degree rotation applied to both input and sparse labels; no resampling.",
+  "sampling": "Every optimizer step contains all 17 training cases, each with one independently selected view from the five cached true-input forward passes. NumPy default_rng(seed). No augmented validation inputs.",
+  "loss": "Same full-batch class-balanced known-pixel BCE as the control; all unknown 255 pixels excluded.",
+  "selection": "Minimum original development-validation balanced BCE at steps 0,100,...,2000; earliest tie; no threshold tuning.",
+  "limitations": "Only 17 training and 3 reused development crops with assistant draft labels. No expert reference or independent-person test. Augmented views are not new people or new annotations. Passing pilot gates alone does not permit automatic Heal.",
+  "expert_verified": false,
+  "independent_test": false,
+  "production_enabled": false,
+  "reserved_test_pixels_read": false
+}

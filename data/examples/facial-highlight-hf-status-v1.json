@@ -1,0 +1,32 @@
+{
+  "protocol": "facial-highlight-hf-status-v1",
+  "models": [
+    {
+      "model": "AlbeRota/UnReflectAnything",
+      "url": "https://huggingface.co/api/models/AlbeRota/UnReflectAnything?blobs=true",
+      "revision": "3b7917f0bd55b03a296ba571c99cfd3adecf66ce",
+      "gated": false,
+      "declared_license": "mit",
+      "metadata_sha256": "eb9d41f1dea10667dfefbb2c352ef148a5d6b53540d4eac648d831ae550b27c2",
+      "weight_files": []
+    },
+    {
+      "model": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "url": "https://huggingface.co/api/models/facebook/dinov3-vitl16-pretrain-lvd1689m?blobs=true",
+      "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "gated": "manual",
+      "declared_license": "other",
+      "metadata_sha256": "8937aa3558474b49753b2c25257f4dd2d69cfc746513a46624e089e52f33ef93",
+      "weight_files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1212559808,
+          "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179"
+        }
+      ]
+    }
+  ],
+  "weights_downloaded": false,
+  "gated_access_requested": false,
+  "account_information_submitted": false
+}

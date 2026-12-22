@@ -1,0 +1,897 @@
+{
+  "protocol": "vessel-ablation-summary-v2",
+  "checked_on": "2026-12-22",
+  "manifest_sha256": "a09bef6f26ab7f8ccfc46eeceb338d5a8f6c5fc694fa37ad893b6ffa09ef0ecf",
+  "annotation_sha256": "f4656e69462fa316e57652670bac6e3b60643a9658048172f41e77eee72a5101",
+  "training_sources": [
+    "dzenanz",
+    "rnbc",
+    "rotfloleb"
+  ],
+  "validation_sources": [
+    "ard0"
+  ],
+  "experiments": [
+    {
+      "id": "raw-batch-v1",
+      "name": "RGB · batch, исходный опыт",
+      "parameters": 10897,
+      "objective": "batch",
+      "steps": 1000,
+      "elapsed_training_seconds": 13.706661999996868,
+      "initial_loss": 0.46784285207589466,
+      "lowest_loss": 0.46784285207589466,
+      "last_loss": 0.5203054198840013,
+      "lowest_loss_step": 0,
+      "inspected_step": 1000,
+      "inspected_checkpoint": "last.pt",
+      "model_sha256": "a0f84145cf549f04fe058c2c1e842c22206d15138b582096a7a567231250a6a8",
+      "model_bytes": 47767,
+      "validation_cpu": {
+        "0.5": {
+          "tp": 1513,
+          "fp": 1505,
+          "fn": 0,
+          "tn": 55685,
+          "selected_unknown": 69719,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.501325381047051,
+          "recall_on_labelled_pixels": 1.0,
+          "f1_on_labelled_pixels": 0.6678437431030677,
+          "retained_pixel_false_positive_rate": 0.02631578947368421
+        },
+        "0.9": {
+          "tp": 1137,
+          "fp": 895,
+          "fn": 376,
+          "tn": 56295,
+          "selected_unknown": 43008,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.5595472440944882,
+          "recall_on_labelled_pixels": 0.751487111698612,
+          "f1_on_labelled_pixels": 0.6414668547249648,
+          "retained_pixel_false_positive_rate": 0.015649589089001575
+        },
+        "0.95": {
+          "tp": 175,
+          "fp": 454,
+          "fn": 1338,
+          "tn": 56736,
+          "selected_unknown": 22526,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.27821939586645467,
+          "recall_on_labelled_pixels": 0.11566424322538003,
+          "f1_on_labelled_pixels": 0.16339869281045752,
+          "retained_pixel_false_positive_rate": 0.00793845077810806
+        }
+      },
+      "training_report_validation_cuda": {
+        "mean_patch_partial_loss": 0.46784285207589466,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          }
+        },
+        "per_patch": [
+          {
+            "id": "ard0-0",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              }
+            }
+          },
+          {
+            "id": "ard0-1",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              }
+            }
+          },
+          {
+            "id": "ard0-2",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              }
+            }
+          }
+        ]
+      },
+      "runtime": {
+        "kind": "partial-vessel",
+        "model_sha256": "a0f84145cf549f04fe058c2c1e842c22206d15138b582096a7a567231250a6a8",
+        "equivalence": [
+          {
+            "seed": 19,
+            "max_absolute_difference": 2.086162567138672e-07
+          },
+          {
+            "seed": 2026,
+            "max_absolute_difference": 1.2060627341270447e-07
+          }
+        ],
+        "profile_node_events_by_provider": {
+          "DmlExecutionProvider": 2
+        },
+        "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+        "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+        "production_enabled": false
+      },
+      "max_torch_cpu_onnx_error": 4.172325134277344e-07,
+      "max_cpu_directml_error": 4.76837158203125e-07,
+      "threshold_disagreement_pixels": {
+        "cpu_auto_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        },
+        "torch_onnx_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        }
+      }
+    },
+    {
+      "id": "raw-hard-v2",
+      "name": "RGB · по кропам",
+      "parameters": 10897,
+      "objective": "patch-hard",
+      "steps": 1000,
+      "elapsed_training_seconds": 24.528076299997338,
+      "initial_loss": 0.46784285207589466,
+      "lowest_loss": 0.24055859198172888,
+      "last_loss": 0.5243604164459915,
+      "lowest_loss_step": 200,
+      "inspected_step": 200,
+      "inspected_checkpoint": "best.pt",
+      "model_sha256": "7999db661eda83583675c9f212dd37bd4643dbb028456bee98e0205ec6d245bf",
+      "model_bytes": 47767,
+      "validation_cpu": {
+        "0.5": {
+          "tp": 1504,
+          "fp": 894,
+          "fn": 9,
+          "tn": 56296,
+          "selected_unknown": 54660,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.6271893244370309,
+          "recall_on_labelled_pixels": 0.9940515532055518,
+          "f1_on_labelled_pixels": 0.7691127588851956,
+          "retained_pixel_false_positive_rate": 0.015632103514600454
+        },
+        "0.9": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1513,
+          "tn": 57190,
+          "selected_unknown": 0,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.0,
+          "recall_on_labelled_pixels": 0.0,
+          "f1_on_labelled_pixels": 0.0,
+          "retained_pixel_false_positive_rate": 0.0
+        },
+        "0.95": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1513,
+          "tn": 57190,
+          "selected_unknown": 0,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.0,
+          "recall_on_labelled_pixels": 0.0,
+          "f1_on_labelled_pixels": 0.0,
+          "retained_pixel_false_positive_rate": 0.0
+        }
+      },
+      "training_report_validation_cuda": {
+        "mean_patch_partial_loss": 0.24055859198172888,
+        "thresholds": {
+          "0.5": {
+            "tp": 1504,
+            "fp": 894,
+            "fn": 9,
+            "tn": 56296,
+            "selected_unknown": 54662,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.6271893244370309,
+            "recall_on_labelled_pixels": 0.9940515532055518,
+            "f1_on_labelled_pixels": 0.7691127588851956,
+            "retained_pixel_false_positive_rate": 0.015632103514600454
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          }
+        },
+        "per_patch": [
+          {
+            "id": "ard0-0",
+            "thresholds": {
+              "0.5": {
+                "tp": 1504,
+                "fp": 894,
+                "fn": 9,
+                "tn": 1,
+                "selected_unknown": 36686,
+                "unknown": 48217
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              }
+            }
+          },
+          {
+            "id": "ard0-1",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 17976,
+                "unknown": 44955
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              }
+            }
+          },
+          {
+            "id": "ard0-2",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              }
+            }
+          }
+        ]
+      },
+      "runtime": {
+        "kind": "partial-vessel",
+        "model_sha256": "7999db661eda83583675c9f212dd37bd4643dbb028456bee98e0205ec6d245bf",
+        "equivalence": [
+          {
+            "seed": 19,
+            "max_absolute_difference": 1.4901161193847656e-07
+          },
+          {
+            "seed": 2026,
+            "max_absolute_difference": 1.341104507446289e-07
+          }
+        ],
+        "profile_node_events_by_provider": {
+          "DmlExecutionProvider": 2
+        },
+        "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+        "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+        "production_enabled": false
+      },
+      "max_torch_cpu_onnx_error": 3.5762786865234375e-07,
+      "max_cpu_directml_error": 2.980232238769531e-07,
+      "threshold_disagreement_pixels": {
+        "cpu_auto_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        },
+        "torch_onnx_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        }
+      }
+    },
+    {
+      "id": "contrast-batch-v2",
+      "name": "Контраст · batch",
+      "parameters": 25193,
+      "objective": "batch",
+      "steps": 1000,
+      "elapsed_training_seconds": 13.375424899997597,
+      "initial_loss": 0.46091118703285855,
+      "lowest_loss": 0.46091118703285855,
+      "last_loss": 1.6669335016061428,
+      "lowest_loss_step": 0,
+      "inspected_step": 1000,
+      "inspected_checkpoint": "last.pt",
+      "model_sha256": "8295d11cfa5523ee3ec0252b79cd812aec9ea6562cb90cbe3391cdb175d50e53",
+      "model_bytes": 106495,
+      "validation_cpu": {
+        "0.5": {
+          "tp": 542,
+          "fp": 826,
+          "fn": 971,
+          "tn": 56364,
+          "selected_unknown": 39159,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.3961988304093567,
+          "recall_on_labelled_pixels": 0.3582286847323199,
+          "f1_on_labelled_pixels": 0.37625824366539395,
+          "retained_pixel_false_positive_rate": 0.014443084455324358
+        },
+        "0.9": {
+          "tp": 420,
+          "fp": 170,
+          "fn": 1093,
+          "tn": 57020,
+          "selected_unknown": 16827,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.711864406779661,
+          "recall_on_labelled_pixels": 0.2775941837409121,
+          "f1_on_labelled_pixels": 0.39942938659058486,
+          "retained_pixel_false_positive_rate": 0.002972547648190243
+        },
+        "0.95": {
+          "tp": 398,
+          "fp": 116,
+          "fn": 1115,
+          "tn": 57074,
+          "selected_unknown": 11817,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.77431906614786,
+          "recall_on_labelled_pixels": 0.26305353602115006,
+          "f1_on_labelled_pixels": 0.3926985693142575,
+          "retained_pixel_false_positive_rate": 0.002028326630529813
+        }
+      },
+      "training_report_validation_cuda": {
+        "mean_patch_partial_loss": 0.46091118703285855,
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 57190,
+            "selected_unknown": 0,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.0,
+            "recall_on_labelled_pixels": 0.0,
+            "f1_on_labelled_pixels": 0.0,
+            "retained_pixel_false_positive_rate": 0.0
+          }
+        },
+        "per_patch": [
+          {
+            "id": "ard0-0",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 1513,
+                "tn": 895,
+                "selected_unknown": 0,
+                "unknown": 48217
+              }
+            }
+          },
+          {
+            "id": "ard0-1",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 0,
+                "unknown": 44955
+              }
+            }
+          },
+          {
+            "id": "ard0-2",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              }
+            }
+          }
+        ]
+      },
+      "runtime": {
+        "kind": "partial-vessel",
+        "model_sha256": "8295d11cfa5523ee3ec0252b79cd812aec9ea6562cb90cbe3391cdb175d50e53",
+        "equivalence": [
+          {
+            "seed": 19,
+            "max_absolute_difference": 4.369118755676027e-08
+          },
+          {
+            "seed": 2026,
+            "max_absolute_difference": 5.940430014561571e-08
+          }
+        ],
+        "profile_node_events_by_provider": {
+          "DmlExecutionProvider": 2
+        },
+        "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+        "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+        "production_enabled": false
+      },
+      "max_torch_cpu_onnx_error": 7.05420970916748e-05,
+      "max_cpu_directml_error": 7.095932960510254e-05,
+      "threshold_disagreement_pixels": {
+        "cpu_auto_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        },
+        "torch_onnx_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        }
+      }
+    },
+    {
+      "id": "contrast-hard-v2",
+      "name": "Контраст · по кропам",
+      "parameters": 25193,
+      "objective": "patch-hard",
+      "steps": 1000,
+      "elapsed_training_seconds": 21.375948799999605,
+      "initial_loss": 0.46091118703285855,
+      "lowest_loss": 0.34702246154968935,
+      "last_loss": 3.9229022392866555,
+      "lowest_loss_step": 200,
+      "inspected_step": 200,
+      "inspected_checkpoint": "best.pt",
+      "model_sha256": "18372ef37430128b61b65cddc5d27c498699b1fcafd2c5f04f587948529b21ab",
+      "model_bytes": 106495,
+      "validation_cpu": {
+        "0.5": {
+          "tp": 685,
+          "fp": 719,
+          "fn": 828,
+          "tn": 56471,
+          "selected_unknown": 37099,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.4878917378917379,
+          "recall_on_labelled_pixels": 0.4527428949107733,
+          "f1_on_labelled_pixels": 0.4696606102159753,
+          "retained_pixel_false_positive_rate": 0.012572127994404617
+        },
+        "0.9": {
+          "tp": 282,
+          "fp": 30,
+          "fn": 1231,
+          "tn": 57160,
+          "selected_unknown": 3965,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 0.9038461538461539,
+          "recall_on_labelled_pixels": 0.18638466622604097,
+          "f1_on_labelled_pixels": 0.30904109589041096,
+          "retained_pixel_false_positive_rate": 0.0005245672320335723
+        },
+        "0.95": {
+          "tp": 201,
+          "fp": 0,
+          "fn": 1312,
+          "tn": 57190,
+          "selected_unknown": 1834,
+          "unknown": 93172,
+          "precision_on_labelled_pixels": 1.0,
+          "recall_on_labelled_pixels": 0.13284864507600794,
+          "f1_on_labelled_pixels": 0.23453908984830804,
+          "retained_pixel_false_positive_rate": 0.0
+        }
+      },
+      "training_report_validation_cuda": {
+        "mean_patch_partial_loss": 0.34702246154968935,
+        "thresholds": {
+          "0.5": {
+            "tp": 685,
+            "fp": 719,
+            "fn": 828,
+            "tn": 56471,
+            "selected_unknown": 37094,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.4878917378917379,
+            "recall_on_labelled_pixels": 0.4527428949107733,
+            "f1_on_labelled_pixels": 0.4696606102159753,
+            "retained_pixel_false_positive_rate": 0.012572127994404617
+          },
+          "0.9": {
+            "tp": 282,
+            "fp": 30,
+            "fn": 1231,
+            "tn": 57160,
+            "selected_unknown": 3965,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 0.9038461538461539,
+            "recall_on_labelled_pixels": 0.18638466622604097,
+            "f1_on_labelled_pixels": 0.30904109589041096,
+            "retained_pixel_false_positive_rate": 0.0005245672320335723
+          },
+          "0.95": {
+            "tp": 201,
+            "fp": 0,
+            "fn": 1312,
+            "tn": 57190,
+            "selected_unknown": 1834,
+            "unknown": 93172,
+            "precision_on_labelled_pixels": 1.0,
+            "recall_on_labelled_pixels": 0.13284864507600794,
+            "f1_on_labelled_pixels": 0.23453908984830804,
+            "retained_pixel_false_positive_rate": 0.0
+          }
+        },
+        "per_patch": [
+          {
+            "id": "ard0-0",
+            "thresholds": {
+              "0.5": {
+                "tp": 685,
+                "fp": 613,
+                "fn": 828,
+                "tn": 282,
+                "selected_unknown": 27263,
+                "unknown": 48217
+              },
+              "0.9": {
+                "tp": 282,
+                "fp": 30,
+                "fn": 1231,
+                "tn": 865,
+                "selected_unknown": 2972,
+                "unknown": 48217
+              },
+              "0.95": {
+                "tp": 201,
+                "fp": 0,
+                "fn": 1312,
+                "tn": 895,
+                "selected_unknown": 1415,
+                "unknown": 48217
+              }
+            }
+          },
+          {
+            "id": "ard0-1",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 9831,
+                "unknown": 44955
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 993,
+                "unknown": 44955
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 5670,
+                "selected_unknown": 419,
+                "unknown": 44955
+              }
+            }
+          },
+          {
+            "id": "ard0-2",
+            "thresholds": {
+              "0.5": {
+                "tp": 0,
+                "fp": 106,
+                "fn": 0,
+                "tn": 50519,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.9": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              },
+              "0.95": {
+                "tp": 0,
+                "fp": 0,
+                "fn": 0,
+                "tn": 50625,
+                "selected_unknown": 0,
+                "unknown": 0
+              }
+            }
+          }
+        ]
+      },
+      "runtime": {
+        "kind": "partial-vessel",
+        "model_sha256": "18372ef37430128b61b65cddc5d27c498699b1fcafd2c5f04f587948529b21ab",
+        "equivalence": [
+          {
+            "seed": 19,
+            "max_absolute_difference": 6.258487701416016e-07
+          },
+          {
+            "seed": 2026,
+            "max_absolute_difference": 6.556510925292969e-07
+          }
+        ],
+        "profile_node_events_by_provider": {
+          "DmlExecutionProvider": 2
+        },
+        "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+        "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+        "production_enabled": false
+      },
+      "max_torch_cpu_onnx_error": 1.8358230590820312e-05,
+      "max_cpu_directml_error": 1.8417835235595703e-05,
+      "threshold_disagreement_pixels": {
+        "cpu_auto_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        },
+        "torch_onnx_threshold_differing_pixels": {
+          "0.5": 0,
+          "0.9": 0,
+          "0.95": 0
+        }
+      }
+    }
+  ],
+  "new_training_runs": 3,
+  "new_optimizer_steps": 3000,
+  "labels_changed_between_experiments": false,
+  "expert_review_performed": false,
+  "independent_test_performed": false,
+  "reserved_source_loaded": false,
+  "rgb_retouched": false,
+  "production_enabled": false,
+  "finding": "Per-crop supervision improved the validation-loss criterion but did not isolate thin vessels. Added local contrast did not solve generalization. High-threshold zero false positives on sparse labels does not validate unknown regions or whole-image precision. All candidates remain research-only."
+}

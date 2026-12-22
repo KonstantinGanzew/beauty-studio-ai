@@ -1,0 +1,16 @@
+{
+  "checked_on": "2026-12-22",
+  "sources": [
+    {
+      "name": "HGFR / Face Retouching with Diffusion Data Generation and Spectral Restorement",
+      "primary_paper": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xu_Face_Retouching_with_Diffusion_Data_Generation_and_Spectral_Restorement_ICCV_2025_paper.pdf",
+      "primary_supplement": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/Xu_Face_Retouching_with_ICCV_2025_supplemental.pdf",
+      "finding": "The published task includes moles and freckles among removal targets; it is not directly aligned with preserving individual skin characteristics.",
+      "availability": "A downloadable author release and usable data/model license were not confirmed by the sources and searches checked in this session. This is not a claim that no release exists.",
+      "data_downloaded": false,
+      "weights_downloaded": false,
+      "used_for_training": false
+    }
+  ],
+  "continuing_source": "Existing SCIN images under the preserved SCIN Data Use License; separate nonexpert sparse research drafts only."
+}

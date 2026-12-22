@@ -1,0 +1,682 @@
+{
+  "protocol": "native-hair-research-summary-v2",
+  "checked_on": "2026-12-22",
+  "high_resolution_cases": [
+    {
+      "protocol": "native-hair-matting-v2",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "source_unchanged": true,
+      "parent_report_sha256": "63e526256599782741c7346bc18301fe3efec09e0c224331a84ff8e05ec66a83",
+      "parent_probabilities_sha256": "7a5b7946328ff869d2817e1ca9708ae694fdc34e08b6b66d37170e48017c02a7",
+      "vitmatte_sha256": "bf28d2e0be2c073286e88d60ad649d7123da2749a2d99133fd1098d5887e0225",
+      "bounds": [
+        1599,
+        0,
+        3976,
+        2364
+      ],
+      "native_shape": [
+        2364,
+        2377,
+        3
+      ],
+      "native_dtype": "uint16",
+      "trimap_origin": "automatic-coarse-alpha",
+      "trimap_sha256": "6e0f35b7e8a722338a64255580fa50c52555c2d23bff0d7b7bf8a766b5471dd0",
+      "radius": 32,
+      "providers": [
+        "DmlExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "fallback": null,
+      "tiling": {
+        "tiles": 16,
+        "tile": 768,
+        "overlap": 192,
+        "unknown_pixels": 1151271,
+        "known_trimap_preserved_exact": true,
+        "native_scale": true,
+        "rgb_processing_performed": false
+      },
+      "proposals": {
+        "components": 45,
+        "alpha_threshold": 0.25,
+        "hair_threshold": 0.15,
+        "core_opening_diameter": 25,
+        "core_protection_radius": 8,
+        "mask_dilation_radius": 3,
+        "component_area_range": [
+          4,
+          2048
+        ],
+        "review_required": true,
+        "learned_stray_hair_classifier": false,
+        "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair.",
+        "repair_pixels": 13833,
+        "compositing_pixels": 13833,
+        "compositing_alpha_threshold": 0.02
+      },
+      "reconstruction": {
+        "performed": true,
+        "model_executed": true,
+        "providers": "DmlExecutionProvider+CPUExecutionProvider",
+        "fallback": null,
+        "changed_pixels": 13833,
+        "outside_mask_changed": 0,
+        "reviewed_mask": false,
+        "professional_quality_verified": false
+      },
+      "seconds": 22.858502600000065,
+      "training_performed": false,
+      "production_enabled": false,
+      "hair_alpha_ground_truth_available": false,
+      "learned_stray_hair_classifier": false,
+      "source_hashes_at_run": {
+        "training/trimap_matting.py": "20ff88e3f724a42e252ec0910714fa3464738c7294bd8f56e69e9f6706b66b37",
+        "scripts/review_native_hair.py": "e71adb732ac24548d6b2897326cbcbcb3b162f95bcbf84668596a154cfac3fc2"
+      },
+      "saved_effect_verified_outside_mask_exact": true,
+      "saved_known_trimap_verified_exact": true
+    },
+    {
+      "protocol": "native-hair-matting-v2",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_unchanged": true,
+      "parent_report_sha256": "7fe1304d1e793cf67efa79fe233d914c9edbbcc924bf60b42d2fbdb01463a217",
+      "parent_probabilities_sha256": "7a5b7946328ff869d2817e1ca9708ae694fdc34e08b6b66d37170e48017c02a7",
+      "vitmatte_sha256": "bf28d2e0be2c073286e88d60ad649d7123da2749a2d99133fd1098d5887e0225",
+      "bounds": [
+        1599,
+        0,
+        3976,
+        2364
+      ],
+      "native_shape": [
+        2364,
+        2377,
+        3
+      ],
+      "native_dtype": "uint8",
+      "trimap_origin": "automatic-coarse-alpha",
+      "trimap_sha256": "6e0f35b7e8a722338a64255580fa50c52555c2d23bff0d7b7bf8a766b5471dd0",
+      "radius": 32,
+      "providers": [
+        "DmlExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "fallback": null,
+      "tiling": {
+        "tiles": 16,
+        "tile": 768,
+        "overlap": 192,
+        "unknown_pixels": 1151271,
+        "known_trimap_preserved_exact": true,
+        "native_scale": true,
+        "rgb_processing_performed": false
+      },
+      "proposals": {
+        "components": 45,
+        "alpha_threshold": 0.25,
+        "hair_threshold": 0.15,
+        "core_opening_diameter": 25,
+        "core_protection_radius": 8,
+        "mask_dilation_radius": 3,
+        "component_area_range": [
+          4,
+          2048
+        ],
+        "review_required": true,
+        "learned_stray_hair_classifier": false,
+        "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair.",
+        "repair_pixels": 13833,
+        "compositing_pixels": 13833,
+        "compositing_alpha_threshold": 0.02
+      },
+      "reconstruction": {
+        "performed": true,
+        "model_executed": true,
+        "providers": "DmlExecutionProvider+CPUExecutionProvider",
+        "fallback": null,
+        "changed_pixels": 13819,
+        "outside_mask_changed": 0,
+        "reviewed_mask": false,
+        "professional_quality_verified": false
+      },
+      "seconds": 20.96909400000004,
+      "training_performed": false,
+      "production_enabled": false,
+      "hair_alpha_ground_truth_available": false,
+      "learned_stray_hair_classifier": false,
+      "source_hashes_at_run": {
+        "training/trimap_matting.py": "20ff88e3f724a42e252ec0910714fa3464738c7294bd8f56e69e9f6706b66b37",
+        "scripts/review_native_hair.py": "e71adb732ac24548d6b2897326cbcbcb3b162f95bcbf84668596a154cfac3fc2"
+      },
+      "saved_effect_verified_outside_mask_exact": true,
+      "saved_known_trimap_verified_exact": true
+    },
+    {
+      "protocol": "native-hair-matting-v2",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "source_unchanged": true,
+      "parent_report_sha256": "3eabf5c6b51a0daffe0686cb97a2586a143068b99a523b1855cad7171d0350e3",
+      "parent_probabilities_sha256": "d082b5bf15d1dc50b5fdc3201cc6211e8dfc364a72309a5890090ad201c13278",
+      "vitmatte_sha256": "bf28d2e0be2c073286e88d60ad649d7123da2749a2d99133fd1098d5887e0225",
+      "bounds": [
+        1847,
+        0,
+        3588,
+        1923
+      ],
+      "native_shape": [
+        1923,
+        1741,
+        3
+      ],
+      "native_dtype": "uint8",
+      "trimap_origin": "automatic-coarse-alpha",
+      "trimap_sha256": "5c2a870a321d5258c9794df4b04ab05bbe00768f13cc4da4e2c6f62f91f590a2",
+      "radius": 32,
+      "providers": [
+        "DmlExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "fallback": null,
+      "tiling": {
+        "tiles": 12,
+        "tile": 768,
+        "overlap": 192,
+        "unknown_pixels": 442925,
+        "known_trimap_preserved_exact": true,
+        "native_scale": true,
+        "rgb_processing_performed": false
+      },
+      "proposals": {
+        "components": 0,
+        "alpha_threshold": 0.25,
+        "hair_threshold": 0.15,
+        "core_opening_diameter": 25,
+        "core_protection_radius": 8,
+        "mask_dilation_radius": 3,
+        "component_area_range": [
+          4,
+          2048
+        ],
+        "review_required": true,
+        "learned_stray_hair_classifier": false,
+        "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair.",
+        "repair_pixels": 0,
+        "compositing_pixels": 0,
+        "compositing_alpha_threshold": 0.02
+      },
+      "reconstruction": {
+        "performed": true,
+        "model_executed": false,
+        "providers": "not loaded",
+        "fallback": null,
+        "changed_pixels": 0,
+        "outside_mask_changed": 0,
+        "reviewed_mask": false,
+        "professional_quality_verified": false
+      },
+      "seconds": 7.724499600000854,
+      "training_performed": false,
+      "production_enabled": false,
+      "hair_alpha_ground_truth_available": false,
+      "learned_stray_hair_classifier": false,
+      "source_hashes_at_run": {
+        "training/trimap_matting.py": "20ff88e3f724a42e252ec0910714fa3464738c7294bd8f56e69e9f6706b66b37",
+        "scripts/review_native_hair.py": "e71adb732ac24548d6b2897326cbcbcb3b162f95bcbf84668596a154cfac3fc2"
+      },
+      "saved_effect_verified_outside_mask_exact": true,
+      "saved_known_trimap_verified_exact": true
+    }
+  ],
+  "rgb8_rgb16_alpha_and_proposals_exact": true,
+  "runtime": {
+    "protocol": "native-hair-runtime-v1",
+    "vitmatte_sha256": "bf28d2e0be2c073286e88d60ad649d7123da2749a2d99133fd1098d5887e0225",
+    "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+    "source_unchanged": true,
+    "cases": [
+      {
+        "bounds": [
+          256,
+          0,
+          768,
+          512
+        ],
+        "tensor_shape": [
+          1,
+          4,
+          512,
+          512
+        ],
+        "max_absolute_error": 6.556510925292969e-07,
+        "mean_absolute_error": 3.711607376999382e-08,
+        "threshold_05_differing_pixels": 0
+      },
+      {
+        "bounds": [
+          64,
+          768,
+          575,
+          1281
+        ],
+        "tensor_shape": [
+          1,
+          4,
+          544,
+          512
+        ],
+        "max_absolute_error": 2.2649765014648438e-06,
+        "mean_absolute_error": 6.24810070348758e-08,
+        "threshold_05_differing_pixels": 0
+      }
+    ],
+    "profile_node_events_by_provider": {
+      "DmlExecutionProvider": 2100,
+      "CPUExecutionProvider": 1496
+    },
+    "fallback": "simulated GPU failure recovered exact CPU probabilities",
+    "pytorch_onnx_parity_verified": false,
+    "professional_quality_verified": false
+  },
+  "controlled_plan": {
+    "protocol": "synthetic-strand-component-v2",
+    "cases": [
+      [
+        "dark-fine",
+        [
+          35,
+          22,
+          18
+        ],
+        1,
+        0
+      ],
+      [
+        "blond-fine",
+        [
+          190,
+          160,
+          105
+        ],
+        1,
+        1
+      ],
+      [
+        "brown-medium",
+        [
+          65,
+          36,
+          20
+        ],
+        2,
+        0
+      ],
+      [
+        "dark-thick",
+        [
+          25,
+          20,
+          15
+        ],
+        4,
+        1
+      ],
+      [
+        "blue-low-contrast",
+        [
+          49,
+          63,
+          107
+        ],
+        1,
+        0
+      ],
+      [
+        "no-strands",
+        [
+          65,
+          36,
+          20
+        ],
+        0,
+        1
+      ]
+    ],
+    "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+    "compositing": "Dilated repair context remains unchanged where refined alpha < 0.02.",
+    "background_bounds": [
+      [
+        0,
+        256,
+        512,
+        768
+      ],
+      [
+        5741,
+        256,
+        6253,
+        768
+      ]
+    ],
+    "fixture": "512px analytic opaque core plus supersampled curved strands; known alpha and clean target.",
+    "hair_gate": "Oracle all-ones support; not an evaluation of HairSegmenter or removable-strand semantics.",
+    "coarse_alpha": "Ground truth downsampled to 64 and bilinearly enlarged; no MODNet evaluation.",
+    "trimap_radius": 8,
+    "real_portrait_quality": false,
+    "model_sha256": "bf28d2e0be2c073286e88d60ad649d7123da2749a2d99133fd1098d5887e0225",
+    "source_hashes": {
+      "training/trimap_matting.py": "20ff88e3f724a42e252ec0910714fa3464738c7294bd8f56e69e9f6706b66b37",
+      "scripts/benchmark_native_hair.py": "99c6f7d6f298acb98837ad6f9f5e9f3340131c1233a7d85bfd9c29b391dcdb51"
+    }
+  },
+  "controlled_results": {
+    "protocol": "synthetic-strand-component-v2",
+    "plan_sha256": "61ba9c3fdf0762026da63c86b181b6c83b8dbf23c2861b806a675f146d1b5400",
+    "cases": [
+      {
+        "name": "dark-fine",
+        "strand_width": 1,
+        "true_changed_pixels": 2517,
+        "selected_pixels": 3455,
+        "repair_pixels": 9143,
+        "true_selected": 2349,
+        "other_selected": 1106,
+        "missed_changed": 168,
+        "selected_opaque_core": 0,
+        "coarse_unknown_alpha_mae": 0.06983993202447891,
+        "refined_unknown_alpha_mae": 0.005142886191606522,
+        "input_mae_all": 0.23849868774414062,
+        "result_mae_all": 0.056926727294921875,
+        "input_mae_strands": 24.83949089050293,
+        "result_mae_strands": 4.71301794052124,
+        "outside_mask_changed": 0,
+        "proposals": {
+          "components": 9,
+          "pixels": 9143,
+          "alpha_threshold": 0.25,
+          "hair_threshold": 0.15,
+          "core_opening_diameter": 25,
+          "core_protection_radius": 8,
+          "mask_dilation_radius": 3,
+          "component_area_range": [
+            4,
+            2048
+          ],
+          "review_required": true,
+          "learned_stray_hair_classifier": false,
+          "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair."
+        }
+      },
+      {
+        "name": "blond-fine",
+        "strand_width": 1,
+        "true_changed_pixels": 2517,
+        "selected_pixels": 2955,
+        "repair_pixels": 9146,
+        "true_selected": 2349,
+        "other_selected": 606,
+        "missed_changed": 168,
+        "selected_opaque_core": 0,
+        "coarse_unknown_alpha_mae": 0.06983993202447891,
+        "refined_unknown_alpha_mae": 0.005715429782867432,
+        "input_mae_all": 0.399749755859375,
+        "result_mae_all": 0.06889470666646957,
+        "input_mae_strands": 41.633689880371094,
+        "result_mae_strands": 6.352668285369873,
+        "outside_mask_changed": 0,
+        "proposals": {
+          "components": 9,
+          "pixels": 9146,
+          "alpha_threshold": 0.25,
+          "hair_threshold": 0.15,
+          "core_opening_diameter": 25,
+          "core_protection_radius": 8,
+          "mask_dilation_radius": 3,
+          "component_area_range": [
+            4,
+            2048
+          ],
+          "review_required": true,
+          "learned_stray_hair_classifier": false,
+          "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair."
+        }
+      },
+      {
+        "name": "brown-medium",
+        "strand_width": 2,
+        "true_changed_pixels": 3719,
+        "selected_pixels": 4347,
+        "repair_pixels": 10231,
+        "true_selected": 3474,
+        "other_selected": 873,
+        "missed_changed": 245,
+        "selected_opaque_core": 0,
+        "coarse_unknown_alpha_mae": 0.09211134165525436,
+        "refined_unknown_alpha_mae": 0.004228194244205952,
+        "input_mae_all": 0.47555795311927795,
+        "result_mae_all": 0.08477783203125,
+        "input_mae_strands": 33.521018981933594,
+        "result_mae_strands": 5.297391891479492,
+        "outside_mask_changed": 0,
+        "proposals": {
+          "components": 9,
+          "pixels": 10231,
+          "alpha_threshold": 0.25,
+          "hair_threshold": 0.15,
+          "core_opening_diameter": 25,
+          "core_protection_radius": 8,
+          "mask_dilation_radius": 3,
+          "component_area_range": [
+            4,
+            2048
+          ],
+          "review_required": true,
+          "learned_stray_hair_classifier": false,
+          "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair."
+        }
+      },
+      {
+        "name": "dark-thick",
+        "strand_width": 4,
+        "true_changed_pixels": 6458,
+        "selected_pixels": 7376,
+        "repair_pixels": 12732,
+        "true_selected": 6026,
+        "other_selected": 1350,
+        "missed_changed": 432,
+        "selected_opaque_core": 0,
+        "coarse_unknown_alpha_mae": 0.12078314274549484,
+        "refined_unknown_alpha_mae": 0.00534274335950613,
+        "input_mae_all": 0.9281501770019531,
+        "result_mae_all": 0.19494247436523438,
+        "input_mae_strands": 37.675594329833984,
+        "result_mae_strands": 7.261794090270996,
+        "outside_mask_changed": 0,
+        "proposals": {
+          "components": 9,
+          "pixels": 12732,
+          "alpha_threshold": 0.25,
+          "hair_threshold": 0.15,
+          "core_opening_diameter": 25,
+          "core_protection_radius": 8,
+          "mask_dilation_radius": 3,
+          "component_area_range": [
+            4,
+            2048
+          ],
+          "review_required": true,
+          "learned_stray_hair_classifier": false,
+          "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair."
+        }
+      },
+      {
+        "name": "blue-low-contrast",
+        "strand_width": 1,
+        "true_changed_pixels": 2516,
+        "selected_pixels": 5265,
+        "repair_pixels": 9235,
+        "true_selected": 2353,
+        "other_selected": 2912,
+        "missed_changed": 163,
+        "selected_opaque_core": 0,
+        "coarse_unknown_alpha_mae": 0.06983993202447891,
+        "refined_unknown_alpha_mae": 0.008461826480925083,
+        "input_mae_all": 0.1051228865981102,
+        "result_mae_all": 0.0581614188849926,
+        "input_mae_strands": 10.952835083007812,
+        "result_mae_strands": 3.1132750511169434,
+        "outside_mask_changed": 0,
+        "proposals": {
+          "components": 9,
+          "pixels": 9235,
+          "alpha_threshold": 0.25,
+          "hair_threshold": 0.15,
+          "core_opening_diameter": 25,
+          "core_protection_radius": 8,
+          "mask_dilation_radius": 3,
+          "component_area_range": [
+            4,
+            2048
+          ],
+          "review_required": true,
+          "learned_stray_hair_classifier": false,
+          "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair."
+        }
+      },
+      {
+        "name": "no-strands",
+        "strand_width": 0,
+        "true_changed_pixels": 0,
+        "selected_pixels": 0,
+        "repair_pixels": 0,
+        "true_selected": 0,
+        "other_selected": 0,
+        "missed_changed": 0,
+        "selected_opaque_core": 0,
+        "coarse_unknown_alpha_mae": 0.09698958694934845,
+        "refined_unknown_alpha_mae": 0.0038722336757928133,
+        "input_mae_all": 0.0,
+        "result_mae_all": 0.0,
+        "input_mae_strands": 0,
+        "result_mae_strands": 0,
+        "outside_mask_changed": 0,
+        "proposals": {
+          "components": 0,
+          "pixels": 0,
+          "alpha_threshold": 0.25,
+          "hair_threshold": 0.15,
+          "core_opening_diameter": 25,
+          "core_protection_radius": 8,
+          "mask_dilation_radius": 3,
+          "component_area_range": [
+            4,
+            2048
+          ],
+          "review_required": true,
+          "learned_stray_hair_classifier": false,
+          "limitation": "May include intentional curls or background mistakes; no semantic decision to remove hair."
+        }
+      }
+    ],
+    "seconds": 11.511542899999768,
+    "matting_providers": [
+      "DmlExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "inpainting_providers": "DmlExecutionProvider+CPUExecutionProvider",
+    "source_unchanged": true,
+    "training_performed": false,
+    "professional_quality_verified": false,
+    "production_enabled": false
+  },
+  "selected_context_errors": [
+    {
+      "name": "dark-fine",
+      "selected_context_mean_absolute_error_rgb8": 2.767028331756592,
+      "selected_context_max_absolute_error_rgb8": 50
+    },
+    {
+      "name": "blond-fine",
+      "selected_context_mean_absolute_error_rgb8": 3.4169416427612305,
+      "selected_context_max_absolute_error_rgb8": 75
+    },
+    {
+      "name": "brown-medium",
+      "selected_context_mean_absolute_error_rgb8": 2.8900344371795654,
+      "selected_context_max_absolute_error_rgb8": 63
+    },
+    {
+      "name": "dark-thick",
+      "selected_context_mean_absolute_error_rgb8": 3.115802526473999,
+      "selected_context_max_absolute_error_rgb8": 40
+    },
+    {
+      "name": "blue-low-contrast",
+      "selected_context_mean_absolute_error_rgb8": 2.5459020137786865,
+      "selected_context_max_absolute_error_rgb8": 19
+    },
+    {
+      "name": "no-strands",
+      "selected_context_mean_absolute_error_rgb8": 0,
+      "selected_context_max_absolute_error_rgb8": 0
+    }
+  ],
+  "compositing_comparison": [
+    {
+      "name": "dark-fine",
+      "v1_selected_context": 6793,
+      "v2_selected_context": 1106,
+      "v1_result_mae_all": 0.1110280379652977,
+      "v2_result_mae_all": 0.056926727294921875,
+      "input_mae_all": 0.23849868774414062
+    },
+    {
+      "name": "blond-fine",
+      "v1_selected_context": 6797,
+      "v2_selected_context": 606,
+      "v1_result_mae_all": 0.13476307690143585,
+      "v2_result_mae_all": 0.06889470666646957,
+      "input_mae_all": 0.399749755859375
+    },
+    {
+      "name": "brown-medium",
+      "v1_selected_context": 6757,
+      "v2_selected_context": 873,
+      "v1_result_mae_all": 0.1413014680147171,
+      "v2_result_mae_all": 0.08477783203125,
+      "input_mae_all": 0.47555795311927795
+    },
+    {
+      "name": "dark-thick",
+      "v1_selected_context": 6706,
+      "v2_selected_context": 1350,
+      "v1_result_mae_all": 0.2498982697725296,
+      "v2_result_mae_all": 0.19494247436523438,
+      "input_mae_all": 0.9281501770019531
+    },
+    {
+      "name": "blue-low-contrast",
+      "v1_selected_context": 6882,
+      "v2_selected_context": 2912,
+      "v1_result_mae_all": 0.09343719482421875,
+      "v2_result_mae_all": 0.0581614188849926,
+      "input_mae_all": 0.1051228865981102
+    },
+    {
+      "name": "no-strands",
+      "v1_selected_context": 0,
+      "v2_selected_context": 0,
+      "v1_result_mae_all": 0.0,
+      "v2_result_mae_all": 0.0,
+      "input_mae_all": 0.0
+    }
+  ],
+  "rgb16_fixture_note": "Constructed from the same NASA RGB8 source; not an independent RAW portrait.",
+  "finding": "Native neural alpha and masked reconstruction execute locally. Separating repair context from alpha-supported compositing reduces selected background and controlled target error. Controlled synthetic strands improve against known targets, but selected context still changes and intentional curls may be selected. Geometric proposals do not establish which real hairs should be removed.",
+  "training_performed": false,
+  "professional_quality_verified": false,
+  "production_enabled": false
+}

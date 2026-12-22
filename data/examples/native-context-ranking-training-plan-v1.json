@@ -1,0 +1,51 @@
+{
+  "protocol": "native-context-ranking-training-v1",
+  "parent_checkpoint_sha256": "9d95f1427570ae725e42f841132445ba2a931c6ee9fd10db799f014a97904428",
+  "dense_plan_sha256": "a4f3e3b0c2071c864a0e45356281b19738b7bdb6509246028a90bba0a2852ece",
+  "dense_report_sha256": "276d114f706903aeb7e2a5b01e0ca6b10b7640b4c7ae3d94b24569f9e8038d78",
+  "previous_evaluation_sha256": "9a81ff91ad86603e42ce01eb4e9689acf1cb5945317b7900a21b0a9ee813602d",
+  "benchmark_sha256": "c844c34c8f1d44385181ab64367cce812ad49b772a36deac2f7e3484d5e8c983",
+  "initial_steps": 13000,
+  "additional_steps": 3000,
+  "checkpoint_interval": 500,
+  "variants": {
+    "control": false,
+    "context": true
+  },
+  "batch_groups": 16,
+  "sampled_candidates_max": 32,
+  "architecture_change": "Add Linear(128,64), SiLU, Linear(64,1) joint inside/ring residual score to the focused parent. Final linear weights/bias start at zero. 24865 versus 33186 parameters.",
+  "initialization": "Same full parent weights, both parent AdamW groups and all RNG states. New context branch uses a fixed CPU seed and a fresh third AdamW group. Initial logits must match exactly between variants. Global gradient clipping can differ once the new branch receives gradients.",
+  "new_branch_seed": 20261222,
+  "sampling": "Same training-only subset for both variants: minimum-cost candidate, minimum-cost texture-feasible candidate if any, random distinct others up to 32; original order retained. All candidates used for development inference.",
+  "augmentation": "Per-group random horizontal reflection and 0/90/180/270 rotation, shared across every candidate; native pixels only.",
+  "loss": "Both variants use ordinary equal-group soft-label cross entropy softmax(-cost). Same target-assisted training subset as the previous experiment; all validation candidates scored.",
+  "precision": "Float32, cuDNN/matmul TF32 disabled, deterministic algorithms.",
+  "temperature_rgb8": 1.0,
+  "gradient_clip": 1.0,
+  "threads": 2,
+  "inference_chunk": 384,
+  "optimizer": "Restore both parent groups unchanged, lr .0003 and weight decay .0001; new branch same settings.",
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "train_groups": 3069,
+  "code_sha256": {
+    "training/context_transport_ranker.py": "45ce786c1eaa7b3ae29b642598e88d4be2abcefb60327bffbd063f1e183c2366",
+    "training/transport_batching.py": "cf9d4d7a89b1ac364ad91d69ce652bd751e7a25e537dd3d12ec0763d9ca36d8f",
+    "training/train_context_ranker.py": "1b48b69968ef5cbc65b76abb3fb4a4a3d88c5bb91333116885bf9a9dfc0fb5e7"
+  },
+  "limitations": [
+    "Same development cohort used repeatedly for architecture and checkpoint selection; no independent quality claim.",
+    "Synthetic hidden-pixel reconstruction, not professional beauty after images.",
+    "This isolates an added nonlinear scoring head, not a new restoration network or automated defect detector.",
+    "No Photoshop runtime validation or product release in this experiment."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

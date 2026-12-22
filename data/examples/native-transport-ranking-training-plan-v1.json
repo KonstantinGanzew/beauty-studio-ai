@@ -1,0 +1,40 @@
+{
+  "protocol": "native-transport-ranking-training-v1",
+  "architecture": "native-skin-donor-ranker-48-v1",
+  "data_plan_sha256": "ca16c824c7bd6c46a14a757fe9b23c4cc3e78378c8e30c1ce23087b6bfbdde51",
+  "data_manifest_sha256": "83812c7ccca392bdd2a261d5ccea257510e7d9863c8e9ef4bd216bbac23e2a37",
+  "seed": 20261223,
+  "steps": 6000,
+  "checkpoint_interval": 500,
+  "batch_groups": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "temperature_rgb8": 1.0,
+  "threads": 2,
+  "augmentation": "Per-group random horizontal reflection and 0/90/180/270 rotation, shared across every candidate; native pixels only.",
+  "optimizer": "AdamW",
+  "loss": "Equal group-weight soft-label cross entropy; target probability softmax(-RGB8 reconstruction cost / 1).",
+  "selection": "Retain all checkpoints; minimum validation masked RGB8 MAE. Also record minimum MAE checkpoint passing all prior radius and boundary gates, if any.",
+  "gates": {
+    "each_radius_mae_ratio_max": 0.95,
+    "each_radius_gradient_error_ratio_max": 1.05,
+    "each_radius_gradient_energy_ratio_min": 0.85,
+    "each_radius_gradient_energy_ratio_max": 1.15,
+    "outside_max_rgb8": 0
+  },
+  "code_sha256": {
+    "training/train_transport_ranker.py": "7061d545e502e261bb77d7810b9f9ade317b64fa5ea24a10ad734e82f20c204f",
+    "training/transport_ranker.py": "4a6b5ad49b20e1487bd7c0375c1c00ced378e57128b8920e0b297932cb618c59"
+  },
+  "parameter_count": 24737,
+  "limitations": [
+    "Previous development subjects; not fresh final test data.",
+    "Target-assisted selection reads hidden pixels and is not a deployable method.",
+    "Finite donor set does not bound arbitrary learned spatial transport.",
+    "Original pixels are reconstruction targets, not professional beauty retouch labels.",
+    "Donor copying may reproduce inappropriate marks; no semantic or professional qualification."
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

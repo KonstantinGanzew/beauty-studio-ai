@@ -1,0 +1,43 @@
+{
+  "protocol": "nahass-real-crop-numerical-parity-v1",
+  "model_sha256": "d034098527120209551547071d86f169bb96cdb2ebe87114e65454c714392b52",
+  "providers": [
+    "DmlExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "fallback": null,
+  "crops": [
+    {
+      "crop_sha256": "6d8dedcb81d9bf06a0bc4e8a5656d845a25258919a4fc8a172c519f41f8990de",
+      "width": 404,
+      "height": 219,
+      "torch_onnx_max_absolute_error": 9.5367431640625e-07,
+      "cpu_auto_max_absolute_error": 7.152557373046875e-07,
+      "torch_cpu_argmax_disagreements": 0,
+      "cpu_auto_argmax_disagreements": 0,
+      "cpu_auto_sclera_095_disagreements": 0
+    },
+    {
+      "crop_sha256": "14eda42c2d25381623f708b9eb6b86adf9d7c6e1af826e6286e6a03c61897b42",
+      "width": 399,
+      "height": 260,
+      "torch_onnx_max_absolute_error": 1.4901161193847656e-06,
+      "cpu_auto_max_absolute_error": 1.0132789611816406e-06,
+      "torch_cpu_argmax_disagreements": 0,
+      "cpu_auto_argmax_disagreements": 0,
+      "cpu_auto_sclera_095_disagreements": 0
+    },
+    {
+      "crop_sha256": "9615244446a236445380b6b4ce5cb644cf51afd1d4ec902069dd2bc270f3e537",
+      "width": 399,
+      "height": 260,
+      "torch_onnx_max_absolute_error": 1.5497207641601562e-06,
+      "cpu_auto_max_absolute_error": 6.854534149169922e-07,
+      "torch_cpu_argmax_disagreements": 0,
+      "cpu_auto_argmax_disagreements": 0,
+      "cpu_auto_sclera_095_disagreements": 0
+    }
+  ],
+  "quality_evaluation": false,
+  "production_enabled": false
+}

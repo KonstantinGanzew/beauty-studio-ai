@@ -1,0 +1,62 @@
+{
+  "protocol": "body-photometric-assets-v1",
+  "repository": "chocotan2026/pixelmaster",
+  "revision": "d5d755bdb0d8986767365370ca9313b7c2d5292d",
+  "code_revision_read_only": "2de19727ac8ea3d39d769b8aea0680d0e5a7ce89",
+  "assets": [
+    {
+      "name": "body_neutral_gray",
+      "module": "dodge_burn",
+      "path": ".artifacts/pixelmaster-body-v1/models/body_neutral_gray.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/body_neutral_gray.onnx?download=true",
+      "bytes": 5683160,
+      "sha256": "321a54045cacef15b817f6b716fecfac7e9d2ec4e6a83cf87ad1ec35e37d8697",
+      "metadata": ".artifacts/pixelmaster-body-v1/models/body_neutral_gray.onnx.export.json",
+      "metadata_sha256": "c09118526c4274d87da307eb0cbdb8d804311bb6c60647f0a028dd61037cc8ea"
+    },
+    {
+      "name": "body_skin_unify",
+      "module": "skin_tone",
+      "path": ".artifacts/pixelmaster-body-v1/models/body_skin_unify.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/body_skin_unify.onnx?download=true",
+      "bytes": 6325470,
+      "sha256": "01bb095fef4bdb82c7892bcee9d11b23f23794d7ac0c7de12c3b77321e40d661",
+      "metadata": ".artifacts/pixelmaster-body-v1/models/body_skin_unify.onnx.export.json",
+      "metadata_sha256": "72037b15485258a0d3bfa959dcf2aabcdcfd78539996427e6fef376217a774ea"
+    }
+  ],
+  "references": [
+    {
+      "path": "body_neutral_gray-export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/body_neutral_gray.onnx.export.json",
+      "sha256": "c09118526c4274d87da307eb0cbdb8d804311bb6c60647f0a028dd61037cc8ea",
+      "bytes": 2368
+    },
+    {
+      "path": "body_neutral_gray-README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/models/body_neutral_gray/README.md",
+      "sha256": "082e1b5cd48167bb57bb121ee6e3d64c39a05816bbf9a1b5c26da1394c3bfff4",
+      "bytes": 6276
+    },
+    {
+      "path": "body_skin_unify-export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/body_skin_unify.onnx.export.json",
+      "sha256": "72037b15485258a0d3bfa959dcf2aabcdcfd78539996427e6fef376217a774ea",
+      "bytes": 722
+    },
+    {
+      "path": "body_skin_unify-README.md",
+      "url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/ml/models/body_skin_unify/README.md",
+      "http_error": 404
+    }
+  ],
+  "inventory_report": ".artifacts/pixelmaster-inventory-v2/report.json",
+  "inventory_sha256": "94f268744aa3ee76289dc3626cea250a99de2c10a6a328234f46207812159892",
+  "model_card_url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/README.md?download=true",
+  "model_card_sha256": "6a42040a9935b9950467cee2e101b602ba59c432d525467e733442006d48b2e7",
+  "published_weight_license": "GPL-3.0-or-later",
+  "training_data_rights_verified": false,
+  "professional_targets_verified": false,
+  "upstream_code_executed": false,
+  "production_enabled": false
+}

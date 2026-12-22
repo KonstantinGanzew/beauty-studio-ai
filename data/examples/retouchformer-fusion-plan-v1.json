@@ -1,0 +1,15 @@
+{
+  "protocol": "retouchformer-fusion-v1",
+  "created_on": "2026-12-22",
+  "phase": "Exploratory recombination of already evaluated face-scale outputs; not independent validation.",
+  "source_study": ".artifacts/retouchformer-face-scale-v1",
+  "hypothesis": "Preserve the native neural high-frequency correction and replace its coarse component with the whole-face correction only where the latter has substantial amplitude.",
+  "method": "native_delta + gate * (context_delta - expanded_area512(native_delta))",
+  "gate": {"low_rgb8": 1.0, "high_rgb8": 4.0, "signal": "maximum absolute context correction across RGB; not confidence"},
+  "cases": "All ten source/control combinations from retouchformer-face-scale-v1, with no case exclusion.",
+  "gate_requirement": "Pass the source study component criteria and exceed the native method's mean introduced-region error reduction. Also report every case and both size groups, including regressions.",
+  "source_rgb_resampled_for_output": false,
+  "new_model_inference": false,
+  "training_allowed": false,
+  "production_enabled": false
+}

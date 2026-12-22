@@ -1,0 +1,4 @@
+# Optional development dependencies; never needed by the Photoshop service.
+# Setup-Training.ps1 selects the official CPU or CUDA 12.8 torch wheel first.
+-r requirements-dev.txt
+torch==2.7.1

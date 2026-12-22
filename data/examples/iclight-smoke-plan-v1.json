@@ -1,0 +1,42 @@
+{
+  "protocol": "iclight-smoke-v1",
+  "source": ".artifacts/astronaut.png",
+  "source_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+  "source_url": "https://github.com/scikit-image/scikit-image/blob/v0.24.0/skimage/data/astronaut.png",
+  "source_credit": "NASA portrait, distributed as skimage.data.astronaut; engineering use, no training.",
+  "catalog_sha256": "1bf8036803928abeccb553334b588e4d5e6b7309333ed1914f7ec0fcccdb3d87",
+  "steps": 25,
+  "seed": 12345,
+  "cfg": 2.0,
+  "prompt": "portrait photograph, soft studio lighting, best quality",
+  "negative_prompt": "lowres, bad anatomy, bad hands, cropped, worst quality",
+  "background_source": "none",
+  "first_pass_size": [
+    512,
+    512
+  ],
+  "second_pass_size": [
+    512,
+    512
+  ],
+  "second_pass_strength": 0.5,
+  "second_pass_inference_steps": 50,
+  "differences_from_upstream_demo": [
+    "MediaPipe foreground instead of BRIA",
+    "highres_scale=1.0 instead of UI default 1.5",
+    "single-chunk prompts only"
+  ],
+  "model_sha256": {
+    "skin": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+    "face_landmarks": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+  },
+  "code_sha256": {
+    "training/iclight_reference.py": "2d77f9429e56bbfba92b2ae3b51fc9d3aa072ff9e950dc42b50f9f19b3874b1b",
+    "scripts/evaluate_iclight_smoke.py": "52d4499a1503aa3ef58ad7acf65709200f94e92dbdb6a60783b19df7d8cc5397"
+  },
+  "question": "Does raw image generation visibly preserve facial structure and fine detail? Pixel differences include intentional relighting; they are not a quality score.",
+  "training_performed": false,
+  "professional_reference_available": false,
+  "reserved_test_images_opened": false,
+  "production_enabled": false
+}

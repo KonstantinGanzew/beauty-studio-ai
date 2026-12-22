@@ -1,0 +1,14 @@
+{
+  "protocol": "native-donor-symmetry-review-v1",
+  "diagnostic_plan_sha256": "8e8841087a4cc14c63fbad9d5a3a9bf5a53aabe306a982f6a022c12f0ad992be",
+  "code_sha256": "916e120baddde1bb718aaa7680e5008ddb7da7c13b6838e22daded2a9f2c9248",
+  "verification": "All scores, choices, 576 saved images, outside pixels and metrics; independently assemble pixels from selected candidate channels and recompute float64 sum/8.",
+  "visual_rule": "First small case, known bright insertion, top three orbit-mean MAE regressions against LaMa per model. Compare source, hidden, LaMa and identity/mean for all three models. No outcome-based model selection.",
+  "known_failure": [
+    "d88e1c52-3d6b-4514-8aa9-e9d18dc35858-0",
+    12,
+    1
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false
+}

@@ -1,0 +1,199 @@
+{
+  "protocol": "scin-partial-head-transfer-v1",
+  "report_sha256": "48a56ffc4d755b2436d13f4ff3a9e1dd69c6973c6fd2a5100e935913bb969ebc",
+  "plan_sha256": "89e674af4f4bc01c2ccf4e84c0ece01f0d62c6fb9f56f3a564651af0b6c07e66",
+  "manifest_sha256": "5b28b754297270e2956b9068729d05fce73dd3e44e402481e17ab6beb69593fc",
+  "seed_sha256": "ba861a593b2c856034161e01f2dbc12d1635e254b93a749c0cc726b48c99e7fc",
+  "counts": {
+    "train": {
+      "crops": 6,
+      "candidate": 994,
+      "retained": 27074,
+      "unknown": 856668
+    },
+    "validation": {
+      "crops": 3,
+      "candidate": 839,
+      "retained": 14249,
+      "unknown": 427280
+    }
+  },
+  "trainable_parameters": 68,
+  "frozen_backbone_verified": true,
+  "device": "cuda",
+  "seconds": 9.265999999995984,
+  "selected_step": 400,
+  "validation_baseline": {
+    "balanced_bce": 4.891635894775391,
+    "candidate_pixels": 839,
+    "retained_pixels": 14249,
+    "unknown_pixels": 0,
+    "true_positive": 136,
+    "false_positive": 0,
+    "candidate_recall": 0.16209773539928488,
+    "retained_false_positive_rate": 0.0,
+    "unknown_prediction_fraction": null
+  },
+  "validation_selected": {
+    "balanced_bce": 2.5164077281951904,
+    "candidate_pixels": 839,
+    "retained_pixels": 14249,
+    "unknown_pixels": 0,
+    "true_positive": 162,
+    "false_positive": 343,
+    "candidate_recall": 0.19308700834326578,
+    "retained_false_positive_rate": 0.024071864692259106,
+    "unknown_prediction_fraction": null
+  },
+  "validation_crops": [
+    {
+      "id": "scin-0008-native",
+      "split": "validation",
+      "baseline": {
+        "candidate_pixels": 596,
+        "retained_pixels": 4500,
+        "unknown_pixels": 142360,
+        "true_positive": 0,
+        "false_positive": 0,
+        "candidate_recall": 0.0,
+        "retained_false_positive_rate": 0.0,
+        "unknown_prediction_fraction": 0.0018474290531048047
+      },
+      "selected": {
+        "candidate_pixels": 596,
+        "retained_pixels": 4500,
+        "unknown_pixels": 142360,
+        "true_positive": 0,
+        "false_positive": 0,
+        "candidate_recall": 0.0,
+        "retained_false_positive_rate": 0.0,
+        "unknown_prediction_fraction": 0.008064062939027818
+      }
+    },
+    {
+      "id": "scin-0018-native",
+      "split": "validation",
+      "baseline": {
+        "candidate_pixels": 0,
+        "retained_pixels": 3525,
+        "unknown_pixels": 143931,
+        "true_positive": 0,
+        "false_positive": 0,
+        "candidate_recall": null,
+        "retained_false_positive_rate": 0.0,
+        "unknown_prediction_fraction": 0.0
+      },
+      "selected": {
+        "candidate_pixels": 0,
+        "retained_pixels": 3525,
+        "unknown_pixels": 143931,
+        "true_positive": 0,
+        "false_positive": 0,
+        "candidate_recall": null,
+        "retained_false_positive_rate": 0.0,
+        "unknown_prediction_fraction": 0.0034391479250474185
+      }
+    },
+    {
+      "id": "scin-0022-native",
+      "split": "validation",
+      "baseline": {
+        "candidate_pixels": 243,
+        "retained_pixels": 6224,
+        "unknown_pixels": 140989,
+        "true_positive": 136,
+        "false_positive": 0,
+        "candidate_recall": 0.5596707818930041,
+        "retained_false_positive_rate": 0.0,
+        "unknown_prediction_fraction": 0.028938427820610117
+      },
+      "selected": {
+        "candidate_pixels": 243,
+        "retained_pixels": 6224,
+        "unknown_pixels": 140989,
+        "true_positive": 162,
+        "false_positive": 343,
+        "candidate_recall": 0.6666666666666666,
+        "retained_false_positive_rate": 0.055109254498714656,
+        "unknown_prediction_fraction": 0.08597124598372922
+      }
+    }
+  ],
+  "pilot_gates": {
+    "candidate_recall": false,
+    "retained_false_positives": false,
+    "each_crop_retained_false_positives": false,
+    "recall_improvement": false
+  },
+  "pilot_passed": false,
+  "cpu_check": {
+    "id": "scin-0008-native",
+    "reference_device": "cuda",
+    "max_probability_difference": 0.0008594095706939697,
+    "threshold_disagreements": 1
+  },
+  "expert_verified": false,
+  "independent_test": false,
+  "production_enabled": false,
+  "reserved_test_pixels_read_in_this_pilot": false,
+  "test_history_note": "This pilot excludes four reserved case images. Earlier proposal work used all 24 SCIN images; this is not a never-exposed independent test claim.",
+  "grouping_note": "Case-only groups; unique-person separation not verified. No identity matching attempted.",
+  "original_workspace_unchanged": true,
+  "original_workspace_revision_count": 0,
+  "separate_review_drafts": 9,
+  "real_drafts_unchanged_by_browser": true,
+  "browser": [
+    {
+      "task": "partial-skin-defects",
+      "crops": 2,
+      "synthetic_edits_exercised": true,
+      "real_annotations_read_only": false,
+      "javascript_errors": [],
+      "blocked_external_attempts": [
+        {
+          "host": "me.kis.v2.scr.kaspersky-labs.com",
+          "type": "script"
+        }
+      ],
+      "remote_responses": [],
+      "expert_review_performed": false
+    },
+    {
+      "task": "partial-skin-defects",
+      "crops": 9,
+      "synthetic_edits_exercised": false,
+      "real_annotations_read_only": true,
+      "javascript_errors": [],
+      "blocked_external_attempts": [
+        {
+          "host": "me.kis.v2.scr.kaspersky-labs.com",
+          "type": "script"
+        }
+      ],
+      "remote_responses": [],
+      "expert_review_performed": false
+    }
+  ],
+  "gallery": [
+    {
+      "report": "scin-partial-label-review-v1",
+      "images_loaded": 18,
+      "local_links": 18,
+      "javascript_errors": [],
+      "external_requests": []
+    },
+    {
+      "report": "scin-partial-predictions-v1",
+      "images_loaded": 36,
+      "local_links": 36,
+      "javascript_errors": [],
+      "external_requests": []
+    }
+  ],
+  "browser_sha256": {
+    ".artifacts\\scin-partial-browser-v1\\synthetic-check\\verification.json": "de704f8b11c8673e23e78614701ce72de03bcce1e2e5317b124aedb0caf03803",
+    ".artifacts\\scin-partial-browser-v1\\real-read-only\\verification.json": "13a8a724e02967bae0419247fe3bc9668e3791a54f256c02bec85d8e1cbc18ae",
+    ".artifacts\\scin-partial-reports-browser-v1\\verification.json": "43769072025b5f10a20f39964186c9bf3cba9997361390ce2de70faeeb52c552"
+  },
+  "limitation": "Nonexpert sparse cosmetic choices on clinical photos. Case groups are not verified unique persons. Validation selects the checkpoint and is not an independent test. Untagged pixels have no ground truth. Passing these pilot gates would not authorize automatic retouching or establish professional quality."
+}

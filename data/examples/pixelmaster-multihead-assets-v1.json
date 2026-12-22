@@ -1,0 +1,24 @@
+{
+  "protocol": "pixelmaster-multihead-assets-v1",
+  "repository": "chocotan2026/pixelmaster",
+  "revision": "d5d755bdb0d8986767365370ca9313b7c2d5292d",
+  "parent_catalog_sha256": "69b791352a03e6cbf75de72c6d5fd36a85e5c66540024d3f03508f4c323b525f",
+  "assets": [
+    {
+      "path": "blemish_multihead.onnx.export.json",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/blemish_multihead.onnx.export.json?download=true",
+      "bytes": 1714,
+      "sha256": "b751a0e6a8d6e2efcd0f13913177e175e4208c2d354c8c48f2b42b693aac1525"
+    },
+    {
+      "path": "blemish_multihead.onnx",
+      "url": "https://huggingface.co/chocotan2026/pixelmaster/resolve/d5d755bdb0d8986767365370ca9313b7c2d5292d/ml/exports/retouch/blemish_multihead.onnx?download=true",
+      "bytes": 13853901,
+      "sha256": "7e9de14fe2a3009acf8706b58ddc90a6bf36c5b05d2d13a0ffdff4322867118e"
+    }
+  ],
+  "published_weight_license": "GPL-3.0-or-later",
+  "training_target_provenance_verified": false,
+  "production_enabled": false,
+  "source_archive_contains_weights": false
+}

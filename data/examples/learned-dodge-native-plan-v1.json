@@ -1,0 +1,95 @@
+{
+  "protocol": "learned-dodge-native-study-v1",
+  "training_plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+  "cases": [
+    {
+      "id": "learned-dodge-control8-v1",
+      "input": ".artifacts/photometric-highres/validation/source.png",
+      "input_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "depth": 8,
+      "variant": "rgb-control",
+      "device": "auto",
+      "precision": "auto",
+      "strength": 0.5
+    },
+    {
+      "id": "learned-dodge-intrinsic8-v1",
+      "input": ".artifacts/photometric-highres/validation/source.png",
+      "input_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "depth": 8,
+      "variant": "rgb-intrinsic",
+      "device": "auto",
+      "precision": "auto",
+      "strength": 0.5
+    },
+    {
+      "id": "learned-dodge-control16-v1",
+      "input": ".artifacts/rgb16-highres/input.png",
+      "input_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "depth": 16,
+      "variant": "rgb-control",
+      "device": "auto",
+      "precision": "auto",
+      "strength": 0.5
+    },
+    {
+      "id": "learned-dodge-intrinsic16-v1",
+      "input": ".artifacts/rgb16-highres/input.png",
+      "input_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "depth": 16,
+      "variant": "rgb-intrinsic",
+      "device": "auto",
+      "precision": "auto",
+      "strength": 0.5
+    },
+    {
+      "id": "learned-dodge-intrinsic8-cpu-v1",
+      "input": ".artifacts/photometric-highres/validation/source.png",
+      "input_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "depth": 8,
+      "variant": "rgb-intrinsic",
+      "device": "cpu",
+      "precision": "auto",
+      "strength": 0.5
+    },
+    {
+      "id": "learned-dodge-intrinsic8-cuda-float32-v1",
+      "input": ".artifacts/photometric-highres/validation/source.png",
+      "input_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "depth": 8,
+      "variant": "rgb-intrinsic",
+      "device": "cuda",
+      "precision": "float32",
+      "strength": 0.5
+    }
+  ],
+  "code_sha256": {
+    "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+    "scripts/run_learned_dodge_previews.py": "fae86bfce0e1349712ee8c8ac1a83940ba6ecdf3ac8905ebb1852da76b54b0ef",
+    "scripts/verify_learned_dodge.py": "ceda9d0703fa6229ff53c1c86496ffd430a4f25389d96fa077cc6dfd213a3c84",
+    "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+    "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+    "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+    "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+    "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+    "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+    "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+    "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+    "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+  },
+  "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+  "fixed_before_training_outcomes": true,
+  "underlying_photographs": 1,
+  "rgb16_source": "Existing engineering conversion; not native RAW.",
+  "source_is_preservation_control_not_expert_target": true,
+  "checks": [
+    "native dtype and ICC",
+    "source bytes unchanged",
+    "zero changes outside/protected",
+    "saved neural features and field reconstruction",
+    "strength 0 and 1",
+    "CPU and CUDA float16/float32 full-pipeline differences, reported without equivalence assumption"
+  ],
+  "quality_gate": "No professional target is available; native preview cannot establish retouch quality.",
+  "production_enabled": false
+}

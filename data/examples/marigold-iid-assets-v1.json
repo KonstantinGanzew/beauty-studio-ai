@@ -1,0 +1,130 @@
+{
+  "protocol": "marigold-iid-lighting-audit-v1",
+  "model": "prs-eth/marigold-iid-lighting-v1-1",
+  "revision": "08c3930bb641abf786ba44ce92547507ebefbc16",
+  "reference_code_revision": "2bfbdeae5d10a50b71f1ba20c865d46e480f6010",
+  "assets": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/README.md?download=true",
+      "bytes": 6501,
+      "sha256": "431d75f76c4089344c9d7b49951d208f4fe5774e61038f434157b779341aab30",
+      "kind": "metadata"
+    },
+    {
+      "path": "model_index.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/model_index.json?download=true",
+      "bytes": 857,
+      "sha256": "f23f8eeb8fd4a6cd70cfc3d62dee4375d38dac0220e13ceff26f5f976c6f0d41",
+      "kind": "metadata"
+    },
+    {
+      "path": "scheduler/scheduler_config.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/scheduler/scheduler_config.json?download=true",
+      "bytes": 533,
+      "sha256": "506414f187b3d1e96d8b3e121bca0e35158ece49b76b34d22dd756ca6332bd76",
+      "kind": "metadata"
+    },
+    {
+      "path": "text_encoder/config.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/text_encoder/config.json?download=true",
+      "bytes": 633,
+      "sha256": "6b34b0bf6cff02e2afe88145740ef5e0316caf7add8307c8ec0b021a7923cc42",
+      "kind": "metadata"
+    },
+    {
+      "path": "text_encoder/model.fp16.safetensors",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/text_encoder/model.fp16.safetensors?download=true",
+      "bytes": 680820392,
+      "sha256": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f",
+      "kind": "weights"
+    },
+    {
+      "path": "tokenizer/merges.txt",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/tokenizer/merges.txt?download=true",
+      "bytes": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "kind": "metadata"
+    },
+    {
+      "path": "tokenizer/special_tokens_map.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/tokenizer/special_tokens_map.json?download=true",
+      "bytes": 460,
+      "sha256": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+      "kind": "metadata"
+    },
+    {
+      "path": "tokenizer/tokenizer_config.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/tokenizer/tokenizer_config.json?download=true",
+      "bytes": 855,
+      "sha256": "516314ccab66918d7cb647480ac27abd3520d14e1e5825aac99f50c851c16071",
+      "kind": "metadata"
+    },
+    {
+      "path": "tokenizer/vocab.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/tokenizer/vocab.json?download=true",
+      "bytes": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "kind": "metadata"
+    },
+    {
+      "path": "unet/config.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/unet/config.json?download=true",
+      "bytes": 1954,
+      "sha256": "9073c69ca6dd9868a6f013501bc7ae876ff97c8e4d48c5ce393029f61d95d6b7",
+      "kind": "metadata"
+    },
+    {
+      "path": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/unet/diffusion_pytorch_model.fp16.safetensors?download=true",
+      "bytes": 1732019968,
+      "sha256": "8c2e8da73793181f87c9c7a752a939d6f6834104e9854bf1c53c6b37de3594d9",
+      "kind": "weights"
+    },
+    {
+      "path": "vae/config.json",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/vae/config.json?download=true",
+      "bytes": 711,
+      "sha256": "52dbd493c4a9bd8d46867790f61f0bc4bc441d509ada5e07ce6c1c81c3c89da5",
+      "kind": "metadata"
+    },
+    {
+      "path": "vae/diffusion_pytorch_model.fp16.safetensors",
+      "url": "https://huggingface.co/prs-eth/marigold-iid-lighting-v1-1/resolve/08c3930bb641abf786ba44ce92547507ebefbc16/vae/diffusion_pytorch_model.fp16.safetensors?download=true",
+      "bytes": 167335342,
+      "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a",
+      "kind": "weights"
+    }
+  ],
+  "references": [
+    {
+      "path": "LICENSE-MODEL.txt",
+      "url": "https://raw.githubusercontent.com/prs-eth/Marigold/2bfbdeae5d10a50b71f1ba20c865d46e480f6010/LICENSE-MODEL.txt",
+      "bytes": 10977,
+      "sha256": "c6eb688db91701503e4378447f33a0bb23b05b9d7eae7e26bfe8153d49327b3e"
+    },
+    {
+      "path": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/prs-eth/Marigold/2bfbdeae5d10a50b71f1ba20c865d46e480f6010/LICENSE.txt",
+      "bytes": 10173,
+      "sha256": "0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/prs-eth/Marigold/2bfbdeae5d10a50b71f1ba20c865d46e480f6010/README.md",
+      "bytes": 23699,
+      "sha256": "8799649a5fa9824bd0aec21f74798bc57f2a71d22db98569625f1940f7f0afdc"
+    },
+    {
+      "path": "requirements.txt",
+      "url": "https://raw.githubusercontent.com/prs-eth/Marigold/2bfbdeae5d10a50b71f1ba20c865d46e480f6010/requirements.txt",
+      "bytes": 107,
+      "sha256": "37a5ce564e6f91ae1225d174a1a677b176ad318337c6eff3813ad2dabf344c96"
+    }
+  ],
+  "model_license": "CreativeML Open RAIL++-M",
+  "reference_code_license": "Apache-2.0",
+  "variant": "fp16 safetensors; CPU computation may cast these same weights to float32",
+  "training_images_downloaded": false,
+  "production_enabled": false
+}

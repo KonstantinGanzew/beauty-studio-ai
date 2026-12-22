@@ -1,0 +1,582 @@
+{
+  "protocol": "eye-candidate-summary-v1",
+  "validation_images": 32,
+  "manifest_sha256": "3d34ff84b639201eb560d1b53f869bd31cbdd815231c60a08ac9bc8c6fcd607e",
+  "models": {
+    "eyelid": "58f2000ec0721af218a69fddf149966ea2120cbbcd7c403fba318a8549f883d0",
+    "iris": "485c60bd0aabe3991049fac63a88e44daf4364d12c0ca0863fcb41b27f362db9"
+  },
+  "baseline_sha256": "1cd79977c9e13b3940e749998515636551c71090fc5fa16c4d4bc8a9df8e553f",
+  "dataset_attribution": {
+    "dataset": "EasyPortrait v2",
+    "authors": "Alexander Kapitanov, Karina Kvanchiani and contributors",
+    "source": "https://github.com/hukenovs/easyportrait",
+    "revision": "1b3d3e508813f57f585bd8943b4af9d61268d359",
+    "license": "Public license with attribution and conditions reserved (custom; not standard CC BY-SA)",
+    "changes": "Selected evaluation subset; original image and annotation bytes are unchanged.",
+    "purpose": "Local evaluation of teeth segmentation; no training on validation or test."
+  },
+  "ungated_validation": {
+    "pair-rgb": {
+      "opening": {
+        "0.5": {
+          "tp": 161382,
+          "fp": 10326,
+          "fn": 87090,
+          "skin_false_pixels": 3888,
+          "precision": 0.9398630232720665,
+          "recall": 0.6494977301265333,
+          "iou": 0.6235828715832425
+        },
+        "0.9": {
+          "tp": 140632,
+          "fp": 3784,
+          "fn": 107840,
+          "skin_false_pixels": 1137,
+          "precision": 0.973797917128296,
+          "recall": 0.5659873144660162,
+          "iou": 0.5574971457566916
+        },
+        "0.95": {
+          "tp": 132922,
+          "fp": 2539,
+          "fn": 115550,
+          "skin_false_pixels": 658,
+          "precision": 0.9812565978399687,
+          "recall": 0.5349576612254097,
+          "iou": 0.5295465138977973
+        },
+        "0.99": {
+          "tp": 113662,
+          "fp": 942,
+          "fn": 134810,
+          "skin_false_pixels": 121,
+          "precision": 0.9917803916093679,
+          "recall": 0.4574438970990695,
+          "iou": 0.4557161987699167
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 9756,
+        "fp": 713,
+        "fn": 238716,
+        "skin_false_pixels": 151,
+        "precision": 0.9318941637214634,
+        "recall": 0.03926398145465083,
+        "iou": 0.03915163432790898
+      },
+      "candidate_pixels": 10469,
+      "images_with_candidate": 24,
+      "protected_overlap": 0
+    },
+    "pair-gray": {
+      "opening": {
+        "0.5": {
+          "tp": 143177,
+          "fp": 9703,
+          "fn": 105295,
+          "skin_false_pixels": 4032,
+          "precision": 0.9365319204604919,
+          "recall": 0.576229917254258,
+          "iou": 0.5545734482424712
+        },
+        "0.9": {
+          "tp": 123618,
+          "fp": 3638,
+          "fn": 124854,
+          "skin_false_pixels": 1329,
+          "precision": 0.9714119570000629,
+          "recall": 0.49751279822273736,
+          "iou": 0.49033358454642817
+        },
+        "0.95": {
+          "tp": 116370,
+          "fp": 2496,
+          "fn": 132102,
+          "skin_false_pixels": 840,
+          "precision": 0.9790015647872394,
+          "recall": 0.4683425094175601,
+          "iou": 0.46368461317777565
+        },
+        "0.99": {
+          "tp": 98673,
+          "fp": 821,
+          "fn": 149799,
+          "skin_false_pixels": 250,
+          "precision": 0.9917482461253945,
+          "recall": 0.39711919250458805,
+          "iou": 0.3958113545105559
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 8658,
+        "fp": 457,
+        "fn": 239814,
+        "skin_false_pixels": 123,
+        "precision": 0.9498628634119584,
+        "recall": 0.03484497247174732,
+        "iou": 0.03478100181176159
+      },
+      "candidate_pixels": 9115,
+      "images_with_candidate": 21,
+      "protected_overlap": 0
+    },
+    "single-rgb": {
+      "opening": {
+        "0.5": {
+          "tp": 22903,
+          "fp": 146,
+          "fn": 225569,
+          "skin_false_pixels": 54,
+          "precision": 0.9936656687925723,
+          "recall": 0.09217537589748544,
+          "iou": 0.09212124624926595
+        },
+        "0.9": {
+          "tp": 14183,
+          "fp": 16,
+          "fn": 234289,
+          "skin_false_pixels": 0,
+          "precision": 0.9988731600816959,
+          "recall": 0.057080878328342834,
+          "iou": 0.057077202923279995
+        },
+        "0.95": {
+          "tp": 11494,
+          "fp": 3,
+          "fn": 236978,
+          "skin_false_pixels": 0,
+          "precision": 0.9997390623640949,
+          "recall": 0.046258733378408835,
+          "iou": 0.04625817486668679
+        },
+        "0.99": {
+          "tp": 7181,
+          "fp": 0,
+          "fn": 241291,
+          "skin_false_pixels": 0,
+          "precision": 1.0,
+          "recall": 0.02890064071605654,
+          "iou": 0.02890064071605654
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 248472,
+        "skin_false_pixels": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "iou": 0.0
+      },
+      "candidate_pixels": 0,
+      "images_with_candidate": 0,
+      "protected_overlap": 0
+    },
+    "single-gray": {
+      "opening": {
+        "0.5": {
+          "tp": 17241,
+          "fp": 211,
+          "fn": 231231,
+          "skin_false_pixels": 11,
+          "precision": 0.987909695163878,
+          "recall": 0.06938810006761326,
+          "iou": 0.06932922636448813
+        },
+        "0.9": {
+          "tp": 11852,
+          "fp": 58,
+          "fn": 236620,
+          "skin_false_pixels": 1,
+          "precision": 0.9951301427371957,
+          "recall": 0.04769953958594932,
+          "iou": 0.047688407838087955
+        },
+        "0.95": {
+          "tp": 10294,
+          "fp": 30,
+          "fn": 238178,
+          "skin_false_pixels": 0,
+          "precision": 0.9970941495544363,
+          "recall": 0.04142921536430664,
+          "iou": 0.041424213889626645
+        },
+        "0.99": {
+          "tp": 7013,
+          "fp": 0,
+          "fn": 241459,
+          "skin_false_pixels": 0,
+          "precision": 1.0,
+          "recall": 0.028224508194082232,
+          "iou": 0.028224508194082232
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 248467,
+        "skin_false_pixels": 0,
+        "precision": 0.625,
+        "recall": 2.01229917254258e-05,
+        "iou": 2.0122748767481637e-05
+      },
+      "candidate_pixels": 8,
+      "images_with_candidate": 1,
+      "protected_overlap": 0
+    },
+    "easyportrait-full-frame": {
+      "opening": {
+        "0.5": {
+          "tp": 223747,
+          "fp": 10583,
+          "fn": 24725,
+          "skin_false_pixels": 4926,
+          "precision": 0.954837195408185,
+          "recall": 0.9004918059177695,
+          "iou": 0.8637046187103125
+        },
+        "0.9": {
+          "tp": 184196,
+          "fp": 779,
+          "fn": 64276,
+          "skin_false_pixels": 409,
+          "precision": 0.9957886200837951,
+          "recall": 0.7413149167713062,
+          "iou": 0.7389980381222142
+        },
+        "0.95": {
+          "tp": 170156,
+          "fp": 302,
+          "fn": 78316,
+          "skin_false_pixels": 201,
+          "precision": 0.9982283025730678,
+          "recall": 0.6848095560063105,
+          "iou": 0.6839782292361742
+        },
+        "0.99": {
+          "tp": 140785,
+          "fp": 22,
+          "fn": 107687,
+          "skin_false_pixels": 15,
+          "precision": 0.9998437577677246,
+          "recall": 0.5666030780128143,
+          "iou": 0.5665529147585052
+        }
+      }
+    }
+  },
+  "semantic_gated_validation": {
+    "pair-rgb": {
+      "opening": {
+        "0.5": {
+          "tp": 161382,
+          "fp": 10326,
+          "fn": 87090,
+          "skin_false_pixels": 3888,
+          "precision": 0.9398630232720665,
+          "recall": 0.6494977301265333,
+          "iou": 0.6235828715832425
+        },
+        "0.9": {
+          "tp": 140632,
+          "fp": 3784,
+          "fn": 107840,
+          "skin_false_pixels": 1137,
+          "precision": 0.973797917128296,
+          "recall": 0.5659873144660162,
+          "iou": 0.5574971457566916
+        },
+        "0.95": {
+          "tp": 132922,
+          "fp": 2539,
+          "fn": 115550,
+          "skin_false_pixels": 658,
+          "precision": 0.9812565978399687,
+          "recall": 0.5349576612254097,
+          "iou": 0.5295465138977973
+        },
+        "0.99": {
+          "tp": 113662,
+          "fp": 942,
+          "fn": 134810,
+          "skin_false_pixels": 121,
+          "precision": 0.9917803916093679,
+          "recall": 0.4574438970990695,
+          "iou": 0.4557161987699167
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 7682,
+        "fp": 1,
+        "fn": 240790,
+        "skin_false_pixels": 0,
+        "precision": 0.9998698425094364,
+        "recall": 0.030916964486944202,
+        "iou": 0.030916840059080866
+      },
+      "candidate_pixels": 7683,
+      "images_with_candidate": 24,
+      "protected_overlap": 0
+    },
+    "pair-gray": {
+      "opening": {
+        "0.5": {
+          "tp": 143177,
+          "fp": 9703,
+          "fn": 105295,
+          "skin_false_pixels": 4032,
+          "precision": 0.9365319204604919,
+          "recall": 0.576229917254258,
+          "iou": 0.5545734482424712
+        },
+        "0.9": {
+          "tp": 123618,
+          "fp": 3638,
+          "fn": 124854,
+          "skin_false_pixels": 1329,
+          "precision": 0.9714119570000629,
+          "recall": 0.49751279822273736,
+          "iou": 0.49033358454642817
+        },
+        "0.95": {
+          "tp": 116370,
+          "fp": 2496,
+          "fn": 132102,
+          "skin_false_pixels": 840,
+          "precision": 0.9790015647872394,
+          "recall": 0.4683425094175601,
+          "iou": 0.46368461317777565
+        },
+        "0.99": {
+          "tp": 98673,
+          "fp": 821,
+          "fn": 149799,
+          "skin_false_pixels": 250,
+          "precision": 0.9917482461253945,
+          "recall": 0.39711919250458805,
+          "iou": 0.3958113545105559
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 7007,
+        "fp": 1,
+        "fn": 241465,
+        "skin_false_pixels": 0,
+        "precision": 0.999857305936073,
+        "recall": 0.02820036060401172,
+        "iou": 0.028200247109343872
+      },
+      "candidate_pixels": 7008,
+      "images_with_candidate": 21,
+      "protected_overlap": 0
+    },
+    "single-rgb": {
+      "opening": {
+        "0.5": {
+          "tp": 22903,
+          "fp": 146,
+          "fn": 225569,
+          "skin_false_pixels": 54,
+          "precision": 0.9936656687925723,
+          "recall": 0.09217537589748544,
+          "iou": 0.09212124624926595
+        },
+        "0.9": {
+          "tp": 14183,
+          "fp": 16,
+          "fn": 234289,
+          "skin_false_pixels": 0,
+          "precision": 0.9988731600816959,
+          "recall": 0.057080878328342834,
+          "iou": 0.057077202923279995
+        },
+        "0.95": {
+          "tp": 11494,
+          "fp": 3,
+          "fn": 236978,
+          "skin_false_pixels": 0,
+          "precision": 0.9997390623640949,
+          "recall": 0.046258733378408835,
+          "iou": 0.04625817486668679
+        },
+        "0.99": {
+          "tp": 7181,
+          "fp": 0,
+          "fn": 241291,
+          "skin_false_pixels": 0,
+          "precision": 1.0,
+          "recall": 0.02890064071605654,
+          "iou": 0.02890064071605654
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 248472,
+        "skin_false_pixels": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "iou": 0.0
+      },
+      "candidate_pixels": 0,
+      "images_with_candidate": 0,
+      "protected_overlap": 0
+    },
+    "single-gray": {
+      "opening": {
+        "0.5": {
+          "tp": 17241,
+          "fp": 211,
+          "fn": 231231,
+          "skin_false_pixels": 11,
+          "precision": 0.987909695163878,
+          "recall": 0.06938810006761326,
+          "iou": 0.06932922636448813
+        },
+        "0.9": {
+          "tp": 11852,
+          "fp": 58,
+          "fn": 236620,
+          "skin_false_pixels": 1,
+          "precision": 0.9951301427371957,
+          "recall": 0.04769953958594932,
+          "iou": 0.047688407838087955
+        },
+        "0.95": {
+          "tp": 10294,
+          "fp": 30,
+          "fn": 238178,
+          "skin_false_pixels": 0,
+          "precision": 0.9970941495544363,
+          "recall": 0.04142921536430664,
+          "iou": 0.041424213889626645
+        },
+        "0.99": {
+          "tp": 7013,
+          "fp": 0,
+          "fn": 241459,
+          "skin_false_pixels": 0,
+          "precision": 1.0,
+          "recall": 0.028224508194082232,
+          "iou": 0.028224508194082232
+        }
+      },
+      "candidate_inside_whole_eye_only": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 248472,
+        "skin_false_pixels": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "iou": 0.0
+      },
+      "candidate_pixels": 0,
+      "images_with_candidate": 0,
+      "protected_overlap": 0
+    },
+    "easyportrait-full-frame": {
+      "opening": {
+        "0.5": {
+          "tp": 223747,
+          "fp": 10583,
+          "fn": 24725,
+          "skin_false_pixels": 4926,
+          "precision": 0.954837195408185,
+          "recall": 0.9004918059177695,
+          "iou": 0.8637046187103125
+        },
+        "0.9": {
+          "tp": 184196,
+          "fp": 779,
+          "fn": 64276,
+          "skin_false_pixels": 409,
+          "precision": 0.9957886200837951,
+          "recall": 0.7413149167713062,
+          "iou": 0.7389980381222142
+        },
+        "0.95": {
+          "tp": 170156,
+          "fp": 302,
+          "fn": 78316,
+          "skin_false_pixels": 201,
+          "precision": 0.9982283025730678,
+          "recall": 0.6848095560063105,
+          "iou": 0.6839782292361742
+        },
+        "0.99": {
+          "tp": 140785,
+          "fp": 22,
+          "fn": 107687,
+          "skin_false_pixels": 15,
+          "precision": 0.9998437577677246,
+          "recall": 0.5666030780128143,
+          "iou": 0.5665529147585052
+        }
+      }
+    }
+  },
+  "input_report_sha256": {
+    "ungated": "d05c3a0db27cabf20f23cc9a06ade078e6949e97c025fb410b383f937188133a",
+    "gated": "03a720017924eef68fd46958c56915b411cd69e203b11a80ddbb264b93929c34"
+  },
+  "runtime": [
+    {
+      "kind": "eyelid",
+      "model_sha256": "58f2000ec0721af218a69fddf149966ea2120cbbcd7c403fba318a8549f883d0",
+      "equivalence": [
+        {
+          "seed": 19,
+          "max_absolute_difference": 6.496906280517578e-06
+        },
+        {
+          "seed": 2026,
+          "max_absolute_difference": 2.4437904357910156e-06
+        }
+      ],
+      "profile_node_events_by_provider": {
+        "DmlExecutionProvider": 2
+      },
+      "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+      "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+      "matlab_runtime_equivalence_verified": false,
+      "production_enabled": false
+    },
+    {
+      "kind": "iris",
+      "model_sha256": "485c60bd0aabe3991049fac63a88e44daf4364d12c0ca0863fcb41b27f362db9",
+      "equivalence": [
+        {
+          "seed": 19,
+          "max_absolute_difference": 3.5762786865234375e-07
+        },
+        {
+          "seed": 2026,
+          "max_absolute_difference": 4.172325134277344e-07
+        }
+      ],
+      "profile_node_events_by_provider": {
+        "DmlExecutionProvider": 2
+      },
+      "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+      "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+      "matlab_runtime_equivalence_verified": false,
+      "production_enabled": false
+    }
+  ],
+  "source_hashes_at_report_assembly": {
+    "training/eye_deeplab.py": "46cb65fbb0a8c41e46f2b83c8cd480ef3835680b64d542805c6781f1da9a949f",
+    "training/eye_deeplab_export.py": "9d4484bc3e02c30e0a85ad07a3b0c196f1927ae460ab8dd038f1181ec0f4c0b7",
+    "training/eye_candidate.py": "9387658b215c67846e1ff54203f667a16bb90a42bd0cbccc0cf4a5e9b8223dda",
+    "training/eye_regions.py": "6bda7997719567e27179db45b0d3730110ef9ffddc4daee34db24caf31d9258d",
+    "training/eye_support.py": "8bbeee38cedf991707f87996acfb87efd990ea9740f5ff10cf8194a73d328112",
+    "scripts/evaluate_eye_support.py": "7053e9253c36b93604921ceedd534e9e6bc3865f0dd6a93d0b9b23645684e2a9"
+  },
+  "test_inference_used": false,
+  "professional_quality_evaluated": false,
+  "production_enabled": false,
+  "matlab_runtime_equivalence_verified": false,
+  "sclera_ground_truth_available": false,
+  "vessel_ground_truth_available": false,
+  "limitation": "Containment inside whole-eye annotation is not sclera precision or vessel-removal quality."
+}

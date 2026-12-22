@@ -1,0 +1,428 @@
+{
+  "completed": true,
+  "verified_images_and_metrics": 1152,
+  "boundary_selection_components_checked": 1152,
+  "independent_dirichlet_components": 576,
+  "independent_float64_solution_max_abs": 7.389644451905042e-13,
+  "independent_rgb8_rounding_max_difference": 1,
+  "reports": {
+    "direct": {
+      "report_sha256": "fc9394198aaefcdfebab44b5f6f07716bb6b64881bd5c42f8639969004a9ed4d",
+      "variants": [
+        {
+          "mode": "boundary",
+          "radii": {
+            "3": {
+              "missing_mae_rgb8": 3.145713601532567,
+              "gradient_error_rgb8": 2.512192234848485,
+              "target_gradient_rgb8": 1.908380681818182,
+              "result_gradient_rgb8": 1.6843039772727273,
+              "gradient_energy_ratio": 0.9191879096842267,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 3.0846354166666665,
+              "passed": false
+            },
+            "6": {
+              "missing_mae_rgb8": 3.927129424778761,
+              "gradient_error_rgb8": 2.5911718749999997,
+              "target_gradient_rgb8": 1.9619618055555557,
+              "result_gradient_rgb8": 1.7521440972222224,
+              "gradient_energy_ratio": 0.9366375103048428,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 3.813468215811966,
+              "passed": false
+            },
+            "12": {
+              "missing_mae_rgb8": 5.4248275699168556,
+              "gradient_error_rgb8": 2.6843115651709404,
+              "target_gradient_rgb8": 1.9765917134081197,
+              "result_gradient_rgb8": 1.7805196647970085,
+              "gradient_energy_ratio": 0.9274389563843237,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 5.332222222222223,
+              "passed": false
+            }
+          },
+          "all_radius_gates_passed": false,
+          "components_with_no_texture_feasible_candidate": 25
+        },
+        {
+          "mode": "target-cost",
+          "radii": {
+            "3": {
+              "missing_mae_rgb8": 2.602729885057471,
+              "gradient_error_rgb8": 2.259509154040404,
+              "target_gradient_rgb8": 1.908380681818182,
+              "result_gradient_rgb8": 1.5194523358585859,
+              "gradient_energy_ratio": 0.8272625637810529,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 2.794332837301587,
+              "passed": false
+            },
+            "6": {
+              "missing_mae_rgb8": 3.4218596361848572,
+              "gradient_error_rgb8": 2.4630034722222223,
+              "target_gradient_rgb8": 1.9619618055555557,
+              "result_gradient_rgb8": 1.6292881944444444,
+              "gradient_energy_ratio": 0.8695710034589772,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 3.7889957264957266,
+              "passed": false
+            },
+            "12": {
+              "missing_mae_rgb8": 5.062003968253968,
+              "gradient_error_rgb8": 2.6042689135950856,
+              "target_gradient_rgb8": 1.9765917134081197,
+              "result_gradient_rgb8": 1.7080599793002136,
+              "gradient_energy_ratio": 0.8920000468660341,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 5.460086805555555,
+              "passed": false
+            }
+          },
+          "all_radius_gates_passed": false,
+          "components_with_no_texture_feasible_candidate": 25
+        },
+        {
+          "mode": "target-texture-constrained",
+          "radii": {
+            "3": {
+              "missing_mae_rgb8": 3.733057950191571,
+              "gradient_error_rgb8": 2.5185053661616164,
+              "target_gradient_rgb8": 1.908380681818182,
+              "result_gradient_rgb8": 1.8306897095959593,
+              "gradient_energy_ratio": 0.9711264798929626,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 3.843936011904762,
+              "passed": false
+            },
+            "6": {
+              "missing_mae_rgb8": 4.489168510324483,
+              "gradient_error_rgb8": 2.624574652777778,
+              "target_gradient_rgb8": 1.9619618055555557,
+              "result_gradient_rgb8": 1.8625434027777776,
+              "gradient_energy_ratio": 0.9614955778354226,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 4.83336672008547,
+              "passed": false
+            },
+            "12": {
+              "missing_mae_rgb8": 6.487209467120181,
+              "gradient_error_rgb8": 2.713908920940171,
+              "target_gradient_rgb8": 1.9765917134081197,
+              "result_gradient_rgb8": 1.8734642094017093,
+              "gradient_energy_ratio": 0.960239836311205,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 6.823368055555555,
+              "passed": false
+            }
+          },
+          "all_radius_gates_passed": false,
+          "components_with_no_texture_feasible_candidate": 25
+        }
+      ]
+    },
+    "fitted": {
+      "report_sha256": "78bd11edb5ddb614bb8c0c82c0737f8acc8d51d97bb626fbd5afd2c7fbc9b739",
+      "variants": [
+        {
+          "mode": "boundary",
+          "radii": {
+            "3": {
+              "missing_mae_rgb8": 2.3698515325670497,
+              "gradient_error_rgb8": 2.299597537878788,
+              "target_gradient_rgb8": 1.908380681818182,
+              "result_gradient_rgb8": 1.7865767045454546,
+              "gradient_energy_ratio": 0.9714356784339693,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 1.9720362103174605,
+              "passed": true
+            },
+            "6": {
+              "missing_mae_rgb8": 2.9790283923303837,
+              "gradient_error_rgb8": 2.483350694444445,
+              "target_gradient_rgb8": 1.9619618055555557,
+              "result_gradient_rgb8": 1.8311111111111111,
+              "gradient_energy_ratio": 0.977506366566197,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 2.091412927350427,
+              "passed": false
+            },
+            "12": {
+              "missing_mae_rgb8": 3.8449192176870746,
+              "gradient_error_rgb8": 2.61655523838141,
+              "target_gradient_rgb8": 1.9765917134081197,
+              "result_gradient_rgb8": 1.8553748497596154,
+              "gradient_energy_ratio": 0.9678685881837239,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 2.2497395833333336,
+              "passed": false
+            }
+          },
+          "all_radius_gates_passed": false,
+          "components_with_no_texture_feasible_candidate": 23
+        },
+        {
+          "mode": "target-cost",
+          "radii": {
+            "3": {
+              "missing_mae_rgb8": 1.6825909961685823,
+              "gradient_error_rgb8": 1.855587121212121,
+              "target_gradient_rgb8": 1.908380681818182,
+              "result_gradient_rgb8": 1.5527935606060606,
+              "gradient_energy_ratio": 0.8505593947948866,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 1.5200892857142858,
+              "passed": true
+            },
+            "6": {
+              "missing_mae_rgb8": 2.3460852999016715,
+              "gradient_error_rgb8": 2.191953125,
+              "target_gradient_rgb8": 1.9619618055555557,
+              "result_gradient_rgb8": 1.6162065972222224,
+              "gradient_energy_ratio": 0.8734724431949643,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 1.8575387286324787,
+              "passed": true
+            },
+            "12": {
+              "missing_mae_rgb8": 3.1504314688838493,
+              "gradient_error_rgb8": 2.458028679220085,
+              "target_gradient_rgb8": 1.9765917134081197,
+              "result_gradient_rgb8": 1.7023904914529915,
+              "gradient_energy_ratio": 0.8995958044486361,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 2.1262499999999998,
+              "passed": false
+            }
+          },
+          "all_radius_gates_passed": false,
+          "components_with_no_texture_feasible_candidate": 23
+        },
+        {
+          "mode": "target-texture-constrained",
+          "radii": {
+            "3": {
+              "missing_mae_rgb8": 1.901999521072797,
+              "gradient_error_rgb8": 2.013494318181818,
+              "target_gradient_rgb8": 1.908380681818182,
+              "result_gradient_rgb8": 1.806818181818182,
+              "gradient_energy_ratio": 0.9566900446635769,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 1.6711309523809526,
+              "passed": true
+            },
+            "6": {
+              "missing_mae_rgb8": 2.5568461160275318,
+              "gradient_error_rgb8": 2.357421875,
+              "target_gradient_rgb8": 1.9619618055555557,
+              "result_gradient_rgb8": 1.8764322916666667,
+              "gradient_energy_ratio": 0.9646937220765601,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 1.9728565705128205,
+              "passed": true
+            },
+            "12": {
+              "missing_mae_rgb8": 3.4103009259259256,
+              "gradient_error_rgb8": 2.5736052684294872,
+              "target_gradient_rgb8": 1.9765917134081197,
+              "result_gradient_rgb8": 1.8896693042200852,
+              "gradient_energy_ratio": 0.9664990670133422,
+              "outside_max_rgb8": 0,
+              "boundary_error_rgb8": 2.2295486111111114,
+              "passed": false
+            }
+          },
+          "all_radius_gates_passed": false,
+          "components_with_no_texture_feasible_candidate": 23
+        }
+      ]
+    }
+  },
+  "flat_controls": [
+    {
+      "id": "flat-1-r3",
+      "colour": [
+        60,
+        40,
+        30
+      ],
+      "radius": 3,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-1-r6",
+      "colour": [
+        60,
+        40,
+        30
+      ],
+      "radius": 6,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-1-r12",
+      "colour": [
+        60,
+        40,
+        30
+      ],
+      "radius": 12,
+      "exact_donors": 60
+    },
+    {
+      "id": "flat-2-r3",
+      "colour": [
+        100,
+        75,
+        60
+      ],
+      "radius": 3,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-2-r6",
+      "colour": [
+        100,
+        75,
+        60
+      ],
+      "radius": 6,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-2-r12",
+      "colour": [
+        100,
+        75,
+        60
+      ],
+      "radius": 12,
+      "exact_donors": 60
+    },
+    {
+      "id": "flat-3-r3",
+      "colour": [
+        145,
+        110,
+        90
+      ],
+      "radius": 3,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-3-r6",
+      "colour": [
+        145,
+        110,
+        90
+      ],
+      "radius": 6,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-3-r12",
+      "colour": [
+        145,
+        110,
+        90
+      ],
+      "radius": 12,
+      "exact_donors": 60
+    },
+    {
+      "id": "flat-4-r3",
+      "colour": [
+        185,
+        145,
+        120
+      ],
+      "radius": 3,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-4-r6",
+      "colour": [
+        185,
+        145,
+        120
+      ],
+      "radius": 6,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-4-r12",
+      "colour": [
+        185,
+        145,
+        120
+      ],
+      "radius": 12,
+      "exact_donors": 60
+    },
+    {
+      "id": "flat-5-r3",
+      "colour": [
+        220,
+        185,
+        165
+      ],
+      "radius": 3,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-5-r6",
+      "colour": [
+        220,
+        185,
+        165
+      ],
+      "radius": 6,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-5-r12",
+      "colour": [
+        220,
+        185,
+        165
+      ],
+      "radius": 12,
+      "exact_donors": 60
+    },
+    {
+      "id": "flat-6-r3",
+      "colour": [
+        150,
+        150,
+        150
+      ],
+      "radius": 3,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-6-r6",
+      "colour": [
+        150,
+        150,
+        150
+      ],
+      "radius": 6,
+      "exact_donors": 72
+    },
+    {
+      "id": "flat-6-r12",
+      "colour": [
+        150,
+        150,
+        150
+      ],
+      "radius": 12,
+      "exact_donors": 60
+    }
+  ],
+  "code_sha256": "ef11fdb670bd0fd4abb953b1c1d474ba7a5ca8568e8d51fdea3e3cefde5cb647",
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "neural_model_trained": false
+}

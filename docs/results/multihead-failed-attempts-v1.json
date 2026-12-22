@@ -1,0 +1,40 @@
+{
+  "attempts": [
+    {
+      "revision": 1,
+      "completed": false,
+      "completed_inferences": 3,
+      "saved_rgb_compositions": 6,
+      "plan_sha256": "a3e4c3a59b4acead460cc7f98e2599e44839e872c4832825e836be3d40cca242",
+      "reason": "The first 1024 input was rejected by the fixed-512 ONNX graph after three 512 inputs; CPU fallback rejected the same invalid dimensions.",
+      "evidence_scope": "Stored artifacts and observed terminal failures, not a completed evaluation report.",
+      "executed_source_sha256": {
+        "evaluate_multihead.py": "aee59ac4a54ab9606c21d5667a8b68e9a053298bd2ec5e0c14059282228034cd",
+        "multihead_candidate.py": "1124866374f169be60c2102b7443106e703ab141ee47c30bfdb84088d2c55ec3",
+        "probe_multihead.py": "d0dbdb425ebb3c037a4cb9f3b4c39c0b7ee5bf45d1c9f75abbe6252b03eac6d0"
+      },
+      "saved_raw_sha256": {
+        "scin-0000-native/both-512.npy": "fec3f2e7ea73e60dd15261704c6fba53d64cf0c570443aae4da5cd0b01354e3b",
+        "scin-0000-native/face-512.npy": "059f09d94affa6a604e5500e2688e34f4b161ff335d9de18b462c5983e7c7930",
+        "scin-0000-native/unrestricted-512.npy": "e051da82595aa7ff1dca139057d1b90767e42dde8f08c16255614168a00af1ba"
+      }
+    },
+    {
+      "revision": 2,
+      "completed": false,
+      "completed_inferences": 0,
+      "saved_rgb_compositions": 0,
+      "plan_sha256": "9ad262c1c963f6cbdf02b785d6aff1c7618468d86398c4946344191bbc12e6a3",
+      "reason": "Initialization incorrectly required a literal batch dimension 1, rejecting the actual symbolic batch dimension before inference.",
+      "evidence_scope": "Stored artifacts and observed terminal failures, not a completed evaluation report.",
+      "executed_source_sha256": {
+        "evaluate_multihead.py": "82c601f2719f13474c8992d7ec37e39f0685827d0dfcf751127b72e0e48f76e7",
+        "multihead_candidate.py": "50db5dbd80ba13de80e018d9472d44b6b742977d16813ff6e6f7fde073c8bf03"
+      },
+      "saved_raw_sha256": {}
+    }
+  ],
+  "successful_successor": "multihead-evaluation-plan-v3.json",
+  "successor_plan_sha256": "f10bd5c37cb5cd6cc10f2a0c77d8bf6070b1dd02903ce1695a633fab2c55835c",
+  "production_enabled": false
+}

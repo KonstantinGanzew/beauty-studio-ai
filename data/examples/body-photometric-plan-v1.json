@@ -1,0 +1,1619 @@
+{
+  "protocol": "body-photometric-native-v1",
+  "data": "data/local/body-photometric-v1",
+  "cases": [
+    {
+      "id": "scin-0000-native",
+      "case_id": "339612674991011131",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0000.png",
+      "source_image_sha256": "f28bdf68e7d668afab5b0387630f708a2170b8204f1c80d31a294b3a17e3f918",
+      "origin_xy": [
+        230,
+        300
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 43146,
+      "body_map_sha256": "69d53b698e2b9a89e07e31a54d4092a1cb848faf7ea8f481d7f2217cb94e8ab7",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  262,
+                  150
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  262,
+                  150
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  262,
+                  150
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  262,
+                  150
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "95fb5c5e49eae55f6d6f99abcf6edf7572d38b4eb21847652dbdfc9d2c8b3c16",
+        "dodge_burn-positive.png": "733c4d586c5fb4145893cf44e426b4aff40f604f2f199759a497f0662fca3d5d",
+        "mask.png": "5bacb689313eb85c8aa8bcd31f050e10f7c86b5c468b7d6d1ed4aa71778ded1c",
+        "skin_tone-negative.png": "27a76aca83c0796801c13b02f6208e84902f740607594d1d95575f7bc7da506b",
+        "skin_tone-positive.png": "c3b7abe9c8393d30cef28d240ff7ce7e9ebd1990a9b907bfa770fb6a3cfe084c",
+        "target.png": "b1991ac33487412d2ba5b231261b791f3f9f320b497687ac45d70aa28208a3b1"
+      }
+    },
+    {
+      "id": "scin-0001-native",
+      "case_id": "3043670062961372946",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0001.png",
+      "source_image_sha256": "2ccfc518cb6cd8e0436f8104b0667b84859beca11dfcd8cfe25bf97089fc47fa",
+      "origin_xy": [
+        190,
+        180
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 31373,
+      "body_map_sha256": "8d77e4279ef9b024d50b561bf3c4caaae5fe618807a74b6103ba544be9f6e613",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  194,
+                  387
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  194,
+                  387
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  194,
+                  387
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  194,
+                  387
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "4a1025a64d3eb658fd67f8d876f80bd2287518eeb07e141d97f6e1cc2455ec49",
+        "dodge_burn-positive.png": "6245c98e1a2ac13eec8fcb83bff91489e0f9dd2ab6d395b79f4b28155e80317f",
+        "mask.png": "dd87b46f506a4e8ffe1289a43331a675a933749d8c413fb30111ad9d2a466bc3",
+        "skin_tone-negative.png": "be05ff9be4d89b289176d9e384b0287ee1361e3e8c73ab399c3616bd240eda2a",
+        "skin_tone-positive.png": "ab9bbed316098711227c2f0ce261a8a80fc01a409441fc9e03337aa5b3d7ac9a",
+        "target.png": "35c548f6e8a6e3956d1b9fa9a308c2065da03efc3700427d18e029d423936311"
+      }
+    },
+    {
+      "id": "scin-0003-native",
+      "case_id": "6857595741723301953",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0003.png",
+      "source_image_sha256": "69e5bd2ffe49ea8a3777663ab24865bb9826ae15c8698b6a3321e21db264f185",
+      "origin_xy": [
+        296,
+        304
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 200704,
+        "reflected_pixels": 61440
+      },
+      "body_pixels": 59699,
+      "body_map_sha256": "5f046838efd5c22dac955affd3a9909c7c0128ce992509c3e2d2485f646d95d3",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  407,
+                  321
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  407,
+                  321
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  407,
+                  321
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  407,
+                  321
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "1e90e257247b301ba9d52f3701ea892dd654550a294ca90d6e84e7369efbc8bd",
+        "dodge_burn-positive.png": "1cf49f74a399850ab354a4e0aa5534f5e85f209f78f4c1c8520ad4ddff02af3c",
+        "mask.png": "e866e97d3104c17b01dbce04bff825e68337dbaf7a0c166d98cba0b359d953ea",
+        "skin_tone-negative.png": "f157089e49dd65abf81f56e5b33c9eb1aeeec17eb10a8fbd4ea1bdd4b8ac8455",
+        "skin_tone-positive.png": "778f8d368a6ef251b961e2ef0b8d9ed1a793122b9836a9e294d1709a7c95f5de",
+        "target.png": "31433027a0f0ee5bfccb98670649a7edb09604bbe6e5b812d903b2ae3ff730a6"
+      }
+    },
+    {
+      "id": "scin-0005-native",
+      "case_id": "-1698000878108568001",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0005.png",
+      "source_image_sha256": "7e553d977cd4eb8a6df5898f0d2e7618aa5d1258d9ffd3d6cfa9113a7cec6b96",
+      "origin_xy": [
+        300,
+        260
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 5616,
+      "body_map_sha256": "229218951dfb8268cd64ff08add7c094a8187358af35ae057260ffb763fb31fe",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  240,
+                  190
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  240,
+                  190
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  240,
+                  190
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  240,
+                  190
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "585f8da10517a2e54fbe9f676b327a676210a545411fa41d3c563a11090afa70",
+        "dodge_burn-positive.png": "517f24a13f10f9105d5cb50fa9c88ae71422686878e1ad3474e975dc582f3acc",
+        "mask.png": "02fef35f1af66c258e2e3760bd5a287a88cec1fb7db249aa2c361c66b0ae851b",
+        "skin_tone-negative.png": "fa6efd80697555b653cf72796b524d218f4982d0044d94915db4f73c8875abd6",
+        "skin_tone-positive.png": "1a65947a9e17b706a2049eff07245a5a1f7b4738afd42d6b265e6b8ef5b93e49",
+        "target.png": "2fdcaebc43cf6cb04764206e6dcaa7e374c75d234b4d5bd17753793a4fda55ca"
+      }
+    },
+    {
+      "id": "scin-0007-native",
+      "case_id": "581680478044802339",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0007.png",
+      "source_image_sha256": "076458cb8841a4e46ae7d7effb07b7cbf0d9abe7e073d50a1a5ad7e43cea8d2d",
+      "origin_xy": [
+        100,
+        80
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 240640,
+        "reflected_pixels": 21504
+      },
+      "body_pixels": 116148,
+      "body_map_sha256": "dcec7e42b0786b012dcddc21b14bec7e43d2ebec79d721859119cbf37a3a9ca7",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  210,
+                  257
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  210,
+                  257
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  210,
+                  257
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  210,
+                  257
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "ef0833ae03188879110c8893e08e10f1ecda43596fab7d3d61ec87cd682c7b31",
+        "dodge_burn-positive.png": "799ed68fe498a6e472414a6b665484251b9cca6c30d87442c15406c26e6c5186",
+        "mask.png": "579e06cc9e8a4e3a8d48c9ae32d45dcbf94cd3bff9729967ce97c3de676f0ab9",
+        "skin_tone-negative.png": "b2a4de48762d9ba493cbf1fb95d477c485e379b0cbcfce28cfa0a8a57115369f",
+        "skin_tone-positive.png": "b17dc5147f35d3a5057a010548a130700f85dc064746ac2114c9e629a882e054",
+        "target.png": "2c01164a26543d694487f85f2d5610d4110a3ba9195332d8c535eaf953b2c066"
+      }
+    },
+    {
+      "id": "scin-0008-native",
+      "case_id": "-5482041191223063337",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0008.png",
+      "source_image_sha256": "d21fe6ebc61899e7fc2ee9ba6b77d4015339a7874642bfdc6b02ae8513a2423c",
+      "origin_xy": [
+        360,
+        140
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 103120,
+      "body_map_sha256": "21cecc8f785ad3c8979e3cca0c67d1cbab11aac0d747f845346f14b2795984e8",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  286,
+                  255
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  286,
+                  255
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  286,
+                  255
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  286,
+                  255
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "47cfd8254da0038f1ddcfaba2ed316e494d79e175b33bae009896f27a8d80b9b",
+        "dodge_burn-positive.png": "32cdeeea051896771dbf256c2aff067b39c915c19faccae76cfd19f8e2267858",
+        "mask.png": "849955092d39da65f740b5574f9a75d7c0382fa0ed711f4b1290502da24b797c",
+        "skin_tone-negative.png": "add4faf73fbba3b827dcc1733122b1f84744fca05a9f7fcbd70c02314b90872b",
+        "skin_tone-positive.png": "4f7fc2a127cad4f8112bb91ae6dfbf4dd72764b3a1a684f97a3c39b60dfc2537",
+        "target.png": "dc4befad8a36b8e5aeb8fee2d10e24a66a8a957fd7cd8bee8b6a8251fc58f8b5"
+      }
+    },
+    {
+      "id": "scin-0009-native",
+      "case_id": "-9099005241992076854",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0009.png",
+      "source_image_sha256": "641a164a7ae99a1a0396ab309f260bb531e66ed9d414e0754058ad469065ee9a",
+      "origin_xy": [
+        300,
+        150
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 91518,
+      "body_map_sha256": "4d704f46fa5ac34c82aebfb432941db37341ee8c406ba07608da4e6d48901fb8",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  372,
+                  279
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  372,
+                  279
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  372,
+                  279
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  372,
+                  279
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "028325486f7184d1dec025a55c2aae9d3514751863c8baf879b2cda3de4424ef",
+        "dodge_burn-positive.png": "cddf16af4c6930c716516afa96674d28bf3510efa10e29078638575bf4a5f463",
+        "mask.png": "07364498742cedee1705a61402327b0b61d4cf7ed4817eb21d8b7f68a0d00deb",
+        "skin_tone-negative.png": "8a410d6377ab0685354e50e48b83ea2da99848d8afcd740737f18253b44f5944",
+        "skin_tone-positive.png": "6a478da2635151d95b6fe24f82437981cd7ede66827ef5fdad33894483834a8b",
+        "target.png": "e87bad81659f9daa4654943bcccfd105fc2c96edc3a98e0bf97a9ea96b86d51f"
+      }
+    },
+    {
+      "id": "scin-0014-native",
+      "case_id": "-63753751533757188",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0014.png",
+      "source_image_sha256": "ba63ec3f43e9d361d376abc30ff4bb0293ce165b940887d6148dfdbaeb2aa347",
+      "origin_xy": [
+        150,
+        696
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 229376,
+        "reflected_pixels": 32768
+      },
+      "body_pixels": 19057,
+      "body_map_sha256": "82920c04232c962c53f806e6c8e6ece29e25304f845f192c9edc5bd4e8e9050d",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  176,
+                  354
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  176,
+                  354
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  176,
+                  354
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  176,
+                  354
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "fe1fc1be4a12c41457b1dc743390767a63deb4faf4e2ea29513701565ccfae88",
+        "dodge_burn-positive.png": "45330273b46323ccfb3feadf20cc5319bd3fdee35a1e50582aadd9e392cd5a91",
+        "mask.png": "9e628e5c404f0510a1da47c81b3dc8ff5c638efaa51f43a5d33c2d1047ff3bef",
+        "skin_tone-negative.png": "3fcd6e31e6371aeb6e31307bfaa49f6e509c1075b330d6b48695a8df6321f6e3",
+        "skin_tone-positive.png": "223e7db8c5a1ea841b6ba4ee64a7732c645eddbb0e4034c1a539ac47245079b8",
+        "target.png": "84e148c25887e534ef66f45fb849613ae3e8fc0fb5ade02be5d6828e5161b5f4"
+      }
+    },
+    {
+      "id": "scin-0017-native",
+      "case_id": "-3106778686281302656",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0017.png",
+      "source_image_sha256": "a8fd1bacfed06eefd18dfc5a44c348ad5e0880d382df552d749046730c482ad5",
+      "origin_xy": [
+        140,
+        180
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 130441,
+      "body_map_sha256": "db3f6e45851b031acd57a84616b19de488e0331786b717f1b492e95fddea3cfc",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  209,
+                  282
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  209,
+                  282
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  209,
+                  282
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  209,
+                  282
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "1f505f038972cc8b8ddfb18416edd5d62df3a11c38a94c775f8e28258adf07a2",
+        "dodge_burn-positive.png": "22ce0f00ec8068165d66e4b8f74a5a738f4f41db411cdf3db8568f2c877464d8",
+        "mask.png": "b17bae02d2d540cb60616deb21e7d86fc6cf466679e46af3fa8bac9717e14a90",
+        "skin_tone-negative.png": "231dea5faa4269757a08ac4bcd027d6158d631377c2a91ff3b61bc0b3c7ee10b",
+        "skin_tone-positive.png": "6ebda5f2bb740514c0387fd4d93c4a169aea2a410acdfc8124f57cf857e31ede",
+        "target.png": "932d63b2462d1edd68fa1f4e2f3e8244cdc8318be37d7c9ce3506d1b0c1e452f"
+      }
+    },
+    {
+      "id": "scin-0024-native",
+      "case_id": "8370988571035598148",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0024.png",
+      "source_image_sha256": "95f0e19aa121dd556d2d8d4b57b9afff99d6de4ebc81f0f5cecbae8eb481dcca",
+      "origin_xy": [
+        340,
+        450
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 142937,
+      "body_map_sha256": "5da624f36647d61e936830e3450c4f85d38b92b489b75d1999c2cc6bd149f7a6",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  304,
+                  254
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  304,
+                  254
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  304,
+                  254
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  304,
+                  254
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "5f80ccf01b1fc7141441452e0017442abbb12d93a69869857e3da16a3ad1543a",
+        "dodge_burn-positive.png": "48c3047554ee12b48f1e36c2f2c2c2627042a57c89f0625303753a8dcf69b2ca",
+        "mask.png": "503d71f2f625317a33c62bc60ec2b24c2a94b0e47fd7ac5c7c8e983550de42c7",
+        "skin_tone-negative.png": "93b0a09c902ee038a31eef569ec3ca356f6ae3502f1956c0974c2f46e2540554",
+        "skin_tone-positive.png": "11bf085887bd6b8143fc951a61a9cff75f454ecbeacccca5f594f31377eabb66",
+        "target.png": "15ce72ad13ea9d6a5154c6af41cf97da23428a869ebb2c1421ababd8ab3f02f6"
+      }
+    },
+    {
+      "id": "scin-0025-native",
+      "case_id": "-6775873808112170724",
+      "source_image": "data/local/scin-acne-annotation-v1/images/scin-0025.png",
+      "source_image_sha256": "c40896b4abd28e721f3ac94ab07a43f3eec49f2dd103ed9b18063df1f09a1687",
+      "origin_xy": [
+        300,
+        240
+      ],
+      "geometry": {
+        "mode": "source",
+        "halo": 64,
+        "input_size": 512,
+        "real_source_pixels": 262144,
+        "reflected_pixels": 0
+      },
+      "body_pixels": 21203,
+      "body_map_sha256": "ec080bb97184164d788872d59169b7dd75373c51a6ba5507c4e09778bd87e1cc",
+      "inputs": [
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  349,
+                  330
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.07289786399087897,
+                  0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.07289786636829376,
+            "field_max": 0.10020173341035843
+          }
+        },
+        {
+          "module": "skin_tone",
+          "file": "skin_tone-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  349,
+                  330
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.07289786399087897,
+                  -0.10020173482367901
+                ]
+              }
+            ],
+            "limit_stops": 0.18,
+            "field_min": -0.10020173341035843,
+            "field_max": 0.07289786636829376
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-negative.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": -1,
+            "blobs": [
+              {
+                "center_xy": [
+                  349,
+                  330
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  -0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": -0.24098001420497894,
+            "field_max": -0.0
+          }
+        },
+        {
+          "module": "dodge_burn",
+          "file": "dodge_burn-positive.png",
+          "parameters": {
+            "seed": 20261222,
+            "sign": 1,
+            "blobs": [
+              {
+                "center_xy": [
+                  349,
+                  330
+                ],
+                "sigma_xy": [
+                  32.06541793829279,
+                  14.14063239920607
+                ],
+                "rotation_radians": 2.073141974968199,
+                "peak_stops": [
+                  0.24098000845637224
+                ]
+              }
+            ],
+            "limit_stops": 0.4,
+            "field_min": 0.0,
+            "field_max": 0.24098001420497894
+          }
+        }
+      ],
+      "files_sha256": {
+        "dodge_burn-negative.png": "f76e682f6c2a0268fa3d89f49dc4f95a8bd3b0ea42e87918eb19c03c3030f5e7",
+        "dodge_burn-positive.png": "6a203e56d52553c7062422ad25082f4e4b69ab50264814440799f1f4e86cb287",
+        "mask.png": "c6cf18c0592075201f9e2faf87c5f048ab456f16e04f7a846db4956d3a1981b9",
+        "skin_tone-negative.png": "f01b052ab0ca081592d792c9a63dad5e11bb6b102d8e20399cfde264cfdc6c5d",
+        "skin_tone-positive.png": "49fa6b2e42c44fda2cc675a6896cb0b917eac53d6fa9b029553cf59fe8b745c0",
+        "target.png": "d2a5926457d7106eac8415737c87ff2aafe97a2e71335d454aab26c6bfe1098f"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "id": "scin-0002-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0004-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0006-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0012-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0013-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0018-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0020-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0022-native",
+      "body_pixels": 0,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    },
+    {
+      "id": "scin-0023-native",
+      "body_pixels": 1964,
+      "reason": "Insufficient body mask or interior for a defined synthetic perturbation."
+    }
+  ],
+  "catalog": "data/examples/body-photometric-assets-v1.json",
+  "catalog_sha256": "4487d384b79de5922881cda5abd58fbe6bc896b703a51da4826b1ce333dcc15c",
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "semantic_report": "runs/scin-semantic-restrictions-v1/report.json",
+  "semantic_report_sha256": "3c310cbc50e4c87bf5711dd758f9e3e90fd6b9d956eaffc7d40d58e202b89328",
+  "inference": "Native 512px context window; no photo resize. Binary mask: central 384px body probability >= .55, eroded 2px, zero elsewhere. Raw network RGB endpoint is clipped and quantized once at full strength with exact outside protection.",
+  "variants": [
+    "identity",
+    "negative",
+    "positive"
+  ],
+  "models": {
+    "body_neutral_gray": "dodge_burn",
+    "body_skin_unify": "skin_tone"
+  },
+  "strength": 1.0,
+  "cpu_gpu_max_absolute_tolerance": 0.001,
+  "selection": "All 20 existing SCIN cases considered; retain all with >=4096 body-mask pixels and sufficient interior. Selection uses source masks only, never candidate model outputs.",
+  "gates": {
+    "correction_improvement_min": 0.1,
+    "identity_mean_change_max_rgb8": 0.5,
+    "identity_worst_mean_change_max_rgb8": 1.0,
+    "outside_max_change_rgb8": 0
+  },
+  "limitations": "Sparse SCIN development photographs, neural body masks and synthetic paired perturbations. Not expert Beauty targets; source controls may need real retouching. Published model training overlap is unknown. No training or reserved-test access.",
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "code_sha256": {
+    "scripts/prepare_body_photometric.py": "665862eee8d70d1aa2d2d9e0d117289a787ac246453e3a3652b9246c62d97d94",
+    "scripts/evaluate_body_photometric.py": "f22bf8fc544570bee98537230ed6094922b2502398bde4377a01e8d06d82909a",
+    "training/body_photometric_candidate.py": "b048a69ee644471e19201fece434b48952159aa5b95a11f806d55c3d9a1ec759",
+    "training/pixelmaster_candidate.py": "f08a265f2d67c3e3c1ff4bc92961f7d94e2eb637d34cd4501b3acda3e265f18a",
+    "training/photometric_pairs.py": "bb3c26b645985e9ee0d57b67b1ee7ea360a9eb5fcf78c809e3153eca636decfb",
+    "training/skin_context.py": "830d48072df611f04443bc674c0ed2a34b49d03809c1ec5fe77492275e856e7d",
+    "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa"
+  }
+}

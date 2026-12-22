@@ -1,0 +1,44 @@
+{
+  "protocol": "intrinsic-extended-v1",
+  "parent_plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+  "capacity_summary_sha256": "b0db1aed7f6a8ef07a54fa3e57d2613bd84056bcaec583376cbe8bb5d27e65c3",
+  "variants": [
+    "rgb-control",
+    "rgb-intrinsic"
+  ],
+  "steps": 30000,
+  "evaluate_every": 2500,
+  "seed": 42,
+  "subjects_per_batch": 4,
+  "warmup_steps": 500,
+  "learning_rate": 0.001,
+  "minimum_learning_rate": 1e-05,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "loss": "unchanged balanced squared exposure field plus 0.001 total variation",
+  "learning_rate_schedule": "linear warmup, then cosine to minimum; step counts include warmup",
+  "checkpoint_selection": "minimum validation correction RGB8 MAE among checkpoints passing both identity limits and exact protected/outside; earliest ties; initial zero model included",
+  "gates": {
+    "mean_correction_error_improvement_min": 0.1,
+    "mean_identity_rgb8_change_max": 0.5,
+    "worst_identity_mean_rgb8_change_max": 1.0,
+    "outside_and_protected_max_error": 0
+  },
+  "training_subjects": 512,
+  "validation_subjects": 32,
+  "train_rgb_diagnostic": "all five pairs for first 16 sorted training subject IDs; not full training RGB statistics",
+  "code_sha256": {
+    "training/intrinsic_extended.py": "4f3bf40810839dda6d9a8b19fa0c404aad281bd3c97c8a4f101f97de79b6b35e",
+    "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+    "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+    "training/train_intrinsic_fields.py": "62e1882115fcf4870ee7cb51a4ecff359dd9492195252df27a2d43e89763def6",
+    "training/paired_data.py": "0b4a73a30ea1549d9cdc9635ad26451b65656d2b9521b2236dcb8f7e744dadfe",
+    "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+    "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2"
+  },
+  "new_marigold_inference": false,
+  "test_images_opened": false,
+  "validation_is_reused_development_set": true,
+  "professional_quality_verified": false,
+  "production_enabled": false
+}

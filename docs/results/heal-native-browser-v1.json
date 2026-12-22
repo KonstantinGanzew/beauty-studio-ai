@@ -1,0 +1,116 @@
+{
+  "gallery_report_sha256": "a6228aefd90cf987edf6b6da1bd5c8ffa22217948c2f9c7a6c164a2796997255",
+  "pages": [
+    {
+      "path": "index.html",
+      "images_loaded": 20,
+      "local_links": 23
+    },
+    {
+      "path": "scin-0000-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0001-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0002-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0003-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0004-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0005-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0006-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0007-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0008-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0009-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0012-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0013-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0014-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0017-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0018-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0020-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0022-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0023-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0024-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    },
+    {
+      "path": "scin-0025-native/index.html",
+      "images_loaded": 30,
+      "local_links": 33
+    }
+  ],
+  "pages_loaded": 21,
+  "images_loaded": 620,
+  "javascript_errors": [],
+  "external_requests": [],
+  "professional_quality_verified": false,
+  "code_sha256": "8d977a7a0906839db4c1f9103e551bc4b3e9a8a67a83e2e6cff1fbc87837398b"
+}

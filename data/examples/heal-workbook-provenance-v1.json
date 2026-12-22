@@ -1,0 +1,183 @@
+{
+  "completed": true,
+  "workbook_sha256": "6ec1b681a3451dff7a676b881adb6e30ec90e5e00db64e76187ee38ef3beabc5",
+  "source_cells": [
+    {
+      "cell": "A2",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A3",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A4",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A5",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A6",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A7",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A8",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A9",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A10",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A11",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A12",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A13",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A14",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A15",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A16",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A17",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A18",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A19",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A20",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A21",
+      "text": "mendeley"
+    },
+    {
+      "cell": "A22",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A23",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A24",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A25",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A26",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A27",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A28",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A29",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A30",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A31",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A32",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A33",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A34",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A35",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A36",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A37",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A38",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A39",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A40",
+      "text": "roboflow"
+    },
+    {
+      "cell": "A41",
+      "text": "roboflow"
+    }
+  ],
+  "author_provided_label_counts": {
+    "Acne": 7,
+    "Hyperpigmentation": 7,
+    "Vitiligo": 6,
+    "Dark circle": 10,
+    "Redness ": 10
+  },
+  "external_source_links": [
+    "https://universe.roboflow.com/harsh-iqsff/redness-pdald/dataset/1",
+    "https://universe.roboflow.com/skin-condition-detection/dark-circles-19mqw/dataset/1",
+    "https://data.mendeley.com/datasets/3hckgznc67/1"
+  ],
+  "image_count": 39,
+  "contact_sheet_sha256": "f467763348b77b4cb193990eaa34336d2fd2d35d4279c19b599071e351961c16",
+  "coordinates_or_pixel_masks_in_sheet_columns": false,
+  "training_data_admitted": false,
+  "code_sha256": "e8ba8c8e76d965fcbf1c8881f1851da668063a4ed077bbc745f436ed1328dfec"
+}

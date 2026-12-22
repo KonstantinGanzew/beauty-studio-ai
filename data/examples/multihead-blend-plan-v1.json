@@ -1,0 +1,27 @@
+{
+  "protocol": "native-multihead-soft-blend-v1",
+  "parent_plan_sha256": "f10bd5c37cb5cd6cc10f2a0c77d8bf6070b1dd02903ce1695a633fab2c55835c",
+  "raw_report_sha256": "c76f3146260bb8cbf0123264c0648bff12389a153bcb05f7a6f4e87bbebc3cb0",
+  "source_reference_url": "https://raw.githubusercontent.com/chocotan/pixelmaster/2de19727ac8ea3d39d769b8aea0680d0e5a7ce89/rust/pm-gpu-engine/src/shaders/retouch_composite.wgsl",
+  "source_reference_sha256": "b9d8f87bf0bc4251b1a38ca13639e447118f97e4830fe399c4649c2486050b20",
+  "reference_license": "GPL-3.0-or-later; read only, not executed or bundled",
+  "composition": "Native central 384 pixels of 512 prediction. Full overall/acne/spot strength; texture recovery zero. Alpha=max(three learned masks), discarded at <=1e-4 and outside source-only support. Linear RGB endpoint blend in sRGB encoded space, rounded to RGB8.",
+  "correction_to_parent": "The parent's raw endpoint and 0.5 hard gate are diagnostic ablations, not the author's soft-mask pipeline. Source-mask conditioning does not replace learned-output-mask composition.",
+  "strength": 1.0,
+  "cases": 20,
+  "compositions": 60,
+  "new_model_inferences": 0,
+  "threshold_tuning": false,
+  "expert_verified": false,
+  "production_enabled": false,
+  "limitations": [
+    "Sequential exploratory follow-up on previously inspected development data.",
+    "No reproduction of the author's preceding stages, source ROI/segmentation or Gaussian texture recovery.",
+    "Partial clinical SCIN views and nonexpert sparse drafts are not Beauty validation.",
+    "Changed pixels do not establish restored defects, retained pores or identity."
+  ],
+  "code_sha256": {
+    "training/multihead_blend.py": "faf60aee82e1e02235f1ab63fbc3c237b2cca57409161269cda99e5713dc09fc",
+    "scripts/evaluate_multihead_blend.py": "8be2c15a69f4c11288c6603db67e16868498fd3ee2f85f8238adbc3d6aa6ddfc"
+  }
+}

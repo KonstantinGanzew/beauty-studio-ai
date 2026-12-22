@@ -1,0 +1,20 @@
+{
+  "protocol": "scin-partial-crops-v1",
+  "selection_plan": "data/examples/scin-partial-selection-v1.json",
+  "selection_plan_sha256": "f87cd77af03f34e07398f11fd14962c0f0471409a233cf1cccb08e8b9dbacfea",
+  "selection_basis": "One native 384-pixel region per preselected source, chosen by image inspection before detector-output inspection. Visual candidate/retain decisions are non-expert drafts, not diagnoses.",
+  "size": 384,
+  "crops": [
+    {"id": "scin-0000-native", "source_id": "scin-0000", "origin_xy": [230, 300]},
+    {"id": "scin-0001-native", "source_id": "scin-0001", "origin_xy": [190, 180]},
+    {"id": "scin-0002-native", "source_id": "scin-0002", "origin_xy": [100, 360]},
+    {"id": "scin-0003-native", "source_id": "scin-0003", "origin_xy": [296, 304]},
+    {"id": "scin-0004-native", "source_id": "scin-0004", "origin_xy": [160, 400]},
+    {"id": "scin-0005-native", "source_id": "scin-0005", "origin_xy": [300, 260]},
+    {"id": "scin-0008-native", "source_id": "scin-0008", "origin_xy": [360, 140]},
+    {"id": "scin-0018-native", "source_id": "scin-0018", "origin_xy": [170, 150]},
+    {"id": "scin-0022-native", "source_id": "scin-0022", "origin_xy": [250, 220]}
+  ],
+  "reserved_test_pixels_read": false,
+  "production_enabled": false
+}

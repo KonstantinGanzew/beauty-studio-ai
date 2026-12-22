@@ -1,0 +1,9 @@
+fastapi==0.115.12
+uvicorn==0.34.3
+numpy==2.2.6
+Pillow==11.3.0
+mediapipe==0.10.32
+opencv-contrib-python==5.1.0.95
+onnx==1.18.0
+onnxruntime-directml==1.22.0; sys_platform == 'win32'
+onnxruntime==1.22.0; sys_platform != 'win32'

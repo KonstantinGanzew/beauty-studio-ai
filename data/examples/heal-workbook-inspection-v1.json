@@ -1,0 +1,277 @@
+{
+  "completed": true,
+  "metadata_sha256": "01a89379550ec4c18cf2ba85d859bc3c38ff7082cbda40247966f3eb325918d2",
+  "workbook_sha256": "6ec1b681a3451dff7a676b881adb6e30ec90e5e00db64e76187ee38ef3beabc5",
+  "publisher_checksum": "md5:8fc40416f57324a20124fe6f5578f7a6",
+  "declared_license": "CC BY 4.0",
+  "sheet_names": [
+    "Sheet1"
+  ],
+  "sheets": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "rows": 44,
+      "first_row": [
+        {
+          "cell": "A1",
+          "text": "Sumber"
+        },
+        {
+          "cell": "B1",
+          "text": "Gambar"
+        },
+        {
+          "cell": "C1",
+          "text": "Label"
+        }
+      ],
+      "formula_count": 0
+    }
+  ],
+  "embedded_images": [
+    {
+      "part": "xl/media/image39.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image7.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image1.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image2.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image3.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image4.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image5.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image6.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image8.png",
+      "width": 243,
+      "height": 153,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image9.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image10.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image11.png",
+      "width": 369,
+      "height": 279,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image12.png",
+      "width": 368,
+      "height": 279,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image13.png",
+      "width": 368,
+      "height": 279,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image14.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image15.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image16.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image17.png",
+      "width": 368,
+      "height": 278,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image18.png",
+      "width": 368,
+      "height": 279,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image19.png",
+      "width": 368,
+      "height": 279,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image20.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image21.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image22.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image23.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image24.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image25.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image26.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image27.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image28.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image29.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image30.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image31.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image32.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image33.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image34.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image35.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image36.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image37.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    },
+    {
+      "part": "xl/media/image38.png",
+      "width": 800,
+      "height": 800,
+      "format": "PNG"
+    }
+  ],
+  "external_link_domains": {
+    "universe.roboflow.com": 2,
+    "data.mendeley.com": 1
+  },
+  "formula_count": 0,
+  "active_or_external_parts": [],
+  "spreadsheet_application_executed": false,
+  "external_links_followed": false,
+  "training_data_admitted": false,
+  "code_sha256": "90eae235c2e97170802e021a5ba443f44e2e312788278d0b1e523825d5799cfb"
+}

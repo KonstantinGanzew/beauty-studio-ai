@@ -1,0 +1,754 @@
+{
+  "protocol": "learned-dodge-native-study-v1",
+  "plan_sha256": "ee58817c521784389cb8b7dd8281f35410426dd11bd130dea352d56420589cd0",
+  "sequence_sha256": "d061a888ad358c8189e0c5faef58b6292783afc9e8c8bc0d94e4f4ebe4ca4a9a",
+  "cases": [
+    {
+      "id": "learned-dodge-control8-v1",
+      "report_sha256": "623f2a7194cad29f639b5964f25224904d1c347a32b3238dbeff88e1fa9d2315",
+      "protocol": "learned-dodge-native-preview-v1",
+      "variant": "rgb-control",
+      "requested_device": "auto",
+      "requested_precision": "auto",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_unchanged": true,
+      "original_shape_hwc": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint8",
+      "roi_xyxy": [
+        2194,
+        425,
+        3550,
+        1780
+      ],
+      "analysis_shape_hwc": [
+        384,
+        384,
+        3
+      ],
+      "approximate_yaw_degrees": 2.226158771886557,
+      "strength": 0.5,
+      "intrinsic": {
+        "used": false,
+        "device": null,
+        "compute_dtype": null,
+        "fallback": null
+      },
+      "noise": [],
+      "decoder": {
+        "device": "cuda",
+        "fallback": null,
+        "checkpoint_sha256": "61913532999ed53ab087564bc33ebc67d0b285b6bc063d4d6b2062963c10b604",
+        "selected_step": 1600,
+        "validation_gate_passed": false,
+        "plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+        "training_report_sha256": "ef368d9e53fe1d92e766b3b7b91ef8bce21fcae234770bfd910d40360fcf99d1"
+      },
+      "outside_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 240048,
+      "network_attempts": [],
+      "seconds_including_load_and_save": 15.6825353000022,
+      "torch_cpu_threads": 2,
+      "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+      "effect_contains_full_strength": true,
+      "result_strength_applied_once": true,
+      "files_sha256": {
+        "analysis-components.npy": "e6a2cf0d7fa1b0dba04f1bb93e736af410f97c44e33e27ac20a655c8880f59d2",
+        "analysis-features.npy": "2c8a10ec3cb0d7ee1e9b17ce0ed1f1e7924790a150939fd38d944b84b45d5a74",
+        "analysis-mask.png": "17b5808b3b5a0259453ed7ef5c2a119186d0d733866f23bada58466c90ace589",
+        "analysis-source.png": "a5bd6172851b2dd7d59e179f2fab217ef93f380311bad6300fc6212855c21cb8",
+        "decoder-field.npy": "3d98270be3ee3331b103ac4ac55e7b2ce6cd35dde3944b1d58bd2d2df8508ab9",
+        "effect.png": "d36181037717217060d30ec78b6260229d121896e42631683a071bace198dcc9",
+        "face-landmarks.npy": "86c5c6fa330fc9b8bfc24519f98919cd8fbcf3b7a4bb537161161a462a2bc5ce",
+        "mask.png": "8b8ba9af1121f437c1a2f42a7a3a42fae0670807ada5ab43f863e8e71a975e13",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "result-preview.png": "bc8c44f931a95fb221773fd7472697d85b69dcc8f050e978ea5120e046cc814a",
+        "result.png": "47905dee389263576fbbb1e8d9d09cee75199dbf76daff1191655d3013c92469",
+        "roi-fields.npy": "bf4e621c40bb24edef2ab0505f35ca6d8b4c8c9e5f37a8ea8ef55066ce65db45",
+        "source-preview.png": "a2f4bdbddfb7b3141eaa5b9f0bb6be27723bc7e39bede7c669f2b9fc21f04b70",
+        "source.png": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d"
+      },
+      "code_sha256": {
+        "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+        "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+        "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+        "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+        "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+        "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+        "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+        "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+        "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+      },
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "scope": "One face only. Synthetic training and validation do not establish professional retouch quality.",
+      "source_pixels_and_icc_exact": true,
+      "saved_features_recomputed_exactly": true,
+      "native_field_and_composite_exact": true,
+      "strength_zero_and_one_exact": true,
+      "cpu_decoder_reload_max_field_error": 3.3527612686157227e-08,
+      "browser": {
+        "images_loaded": 2,
+        "local_links": 7,
+        "javascript_errors": [],
+        "external_requests": []
+      },
+      "rgb16_source_has_sub8bit_samples": null,
+      "rgb16_result_has_sub8bit_samples": null
+    },
+    {
+      "id": "learned-dodge-intrinsic8-v1",
+      "report_sha256": "604173b13ffbbeccd23606e12c8a11947f8cc3b29837799b9bafae9554541631",
+      "protocol": "learned-dodge-native-preview-v1",
+      "variant": "rgb-intrinsic",
+      "requested_device": "auto",
+      "requested_precision": "auto",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_unchanged": true,
+      "original_shape_hwc": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint8",
+      "roi_xyxy": [
+        2194,
+        425,
+        3550,
+        1780
+      ],
+      "analysis_shape_hwc": [
+        384,
+        384,
+        3
+      ],
+      "approximate_yaw_degrees": 2.226158771886557,
+      "strength": 0.5,
+      "intrinsic": {
+        "used": true,
+        "device": "cuda",
+        "compute_dtype": "torch.float16",
+        "fallback": null
+      },
+      "noise": [
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 42,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "3b1947fd9bc53c126825e3a4729589c41d1c915f481b5bf5b6ab6ba8588c5084"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 43,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "a8c72f2e6e56728e348731f25c1e00b485c59f34bc49dd2fb81ed42729aac3b8"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 44,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "14fd5cfcad12843ad27561e089ede2527a0c3e8e226ba81523bb948dee9b135e"
+        }
+      ],
+      "decoder": {
+        "device": "cuda",
+        "fallback": null,
+        "checkpoint_sha256": "edb493a7e2a7057345f3734186ac20262688e4475e52f8eea66c488f1d0ee898",
+        "selected_step": 600,
+        "validation_gate_passed": false,
+        "plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+        "training_report_sha256": "ef368d9e53fe1d92e766b3b7b91ef8bce21fcae234770bfd910d40360fcf99d1"
+      },
+      "outside_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 223546,
+      "network_attempts": [],
+      "seconds_including_load_and_save": 56.055327200003376,
+      "torch_cpu_threads": 2,
+      "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+      "effect_contains_full_strength": true,
+      "result_strength_applied_once": true,
+      "files_sha256": {
+        "analysis-components.npy": "dc3faa53536056e9c8fa7eb63ac07854862b194ef39c11fc1f16c183587b935d",
+        "analysis-features.npy": "eb6e89a385e97f733449d5ec621fe3a45f858617ca62e47a87e1b329d8e82e68",
+        "analysis-mask.png": "17b5808b3b5a0259453ed7ef5c2a119186d0d733866f23bada58466c90ace589",
+        "analysis-source.png": "a5bd6172851b2dd7d59e179f2fab217ef93f380311bad6300fc6212855c21cb8",
+        "decoder-field.npy": "91bb55c22285f09b3d6ff8c9653fc5a600d3e0998975040076fe009814632072",
+        "effect.png": "ae68a86c92485750a687c32b61430e4c2a3ab4728a028c0459aad7464b6ff286",
+        "face-landmarks.npy": "86c5c6fa330fc9b8bfc24519f98919cd8fbcf3b7a4bb537161161a462a2bc5ce",
+        "mask.png": "8b8ba9af1121f437c1a2f42a7a3a42fae0670807ada5ab43f863e8e71a975e13",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "result-preview.png": "e8472e9dda00f8a96f116578a1ad97d001e1d98c2677478c99e0bca54a3efeb0",
+        "result.png": "629da84bd8f29d00d0bb5774451d36e5f18b4c799633349db277f5a0d1f5155e",
+        "roi-fields.npy": "27a7783023a6a88fa5e764f4c58efc756fb0b201577e087fb1493a4ebdeccef1",
+        "source-preview.png": "e340fe4a229ec650283192c2b0f6cb3ebde141729aa102debc5cb081af82a25e",
+        "source.png": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d"
+      },
+      "code_sha256": {
+        "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+        "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+        "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+        "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+        "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+        "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+        "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+        "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+        "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+      },
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "scope": "One face only. Synthetic training and validation do not establish professional retouch quality.",
+      "source_pixels_and_icc_exact": true,
+      "saved_features_recomputed_exactly": true,
+      "native_field_and_composite_exact": true,
+      "strength_zero_and_one_exact": true,
+      "cpu_decoder_reload_max_field_error": 7.450580596923828e-09,
+      "browser": {
+        "images_loaded": 2,
+        "local_links": 7,
+        "javascript_errors": [],
+        "external_requests": []
+      },
+      "rgb16_source_has_sub8bit_samples": null,
+      "rgb16_result_has_sub8bit_samples": null
+    },
+    {
+      "id": "learned-dodge-control16-v1",
+      "report_sha256": "4bcec13d00a75f8b7a64b2f969e58cd031de652365f1ec1a064cd8bb989c87c3",
+      "protocol": "learned-dodge-native-preview-v1",
+      "variant": "rgb-control",
+      "requested_device": "auto",
+      "requested_precision": "auto",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "source_unchanged": true,
+      "original_shape_hwc": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint16",
+      "roi_xyxy": [
+        2194,
+        425,
+        3550,
+        1780
+      ],
+      "analysis_shape_hwc": [
+        384,
+        384,
+        3
+      ],
+      "approximate_yaw_degrees": 2.226158771886557,
+      "strength": 0.5,
+      "intrinsic": {
+        "used": false,
+        "device": null,
+        "compute_dtype": null,
+        "fallback": null
+      },
+      "noise": [],
+      "decoder": {
+        "device": "cuda",
+        "fallback": null,
+        "checkpoint_sha256": "61913532999ed53ab087564bc33ebc67d0b285b6bc063d4d6b2062963c10b604",
+        "selected_step": 1600,
+        "validation_gate_passed": false,
+        "plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+        "training_report_sha256": "ef368d9e53fe1d92e766b3b7b91ef8bce21fcae234770bfd910d40360fcf99d1"
+      },
+      "outside_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 707570,
+      "network_attempts": [],
+      "seconds_including_load_and_save": 45.10315470000205,
+      "torch_cpu_threads": 2,
+      "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+      "effect_contains_full_strength": true,
+      "result_strength_applied_once": true,
+      "files_sha256": {
+        "analysis-components.npy": "e6a2cf0d7fa1b0dba04f1bb93e736af410f97c44e33e27ac20a655c8880f59d2",
+        "analysis-features.npy": "8d5577c5f4c5672dafc66fe755a98cfbadc366069c76d84e2af07270f94f1343",
+        "analysis-mask.png": "bcc1b536d52257a98e786db4f1f5caece20ba84a4891258ff3fa2aa24882923e",
+        "analysis-source.png": "5397d301d172036e21299e108325059302fdf5ed1d188a1d79db67eef7bc1d3e",
+        "decoder-field.npy": "c82380c17cd09b5afbb45332d715b0d89d26e6461c974d3790773ed94e428a4b",
+        "effect.png": "cf7e74462d486a3898617b5a1d15f5185f37798df166dd17340df00975c4fb5c",
+        "face-landmarks.npy": "86c5c6fa330fc9b8bfc24519f98919cd8fbcf3b7a4bb537161161a462a2bc5ce",
+        "mask.png": "b64b43f2d051a0d26eb3dedd1faa248e15f7f092ba896d985bd5f59c98f5757e",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "result-preview.png": "c044909173688e74cd73664244a37c865991b0e0b1faf23df80d4c9c21a1b764",
+        "result.png": "1ce5f3f497e21e7f3d8fc0daca417a621f106789cba31929c4979e17f9496b28",
+        "roi-fields.npy": "cc51813f61635ea6753d11d6d30ed5617444a5bdc3fe2824478d77021535914f",
+        "source-preview.png": "c3e32fe9234e495d14b5e247fdb931c0190893b15183e2a8f7627a9479c0288d",
+        "source.png": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1"
+      },
+      "code_sha256": {
+        "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+        "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+        "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+        "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+        "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+        "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+        "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+        "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+        "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+      },
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "scope": "One face only. Synthetic training and validation do not establish professional retouch quality.",
+      "source_pixels_and_icc_exact": true,
+      "saved_features_recomputed_exactly": true,
+      "native_field_and_composite_exact": true,
+      "strength_zero_and_one_exact": true,
+      "cpu_decoder_reload_max_field_error": 3.3527612686157227e-08,
+      "browser": {
+        "images_loaded": 2,
+        "local_links": 7,
+        "javascript_errors": [],
+        "external_requests": []
+      },
+      "rgb16_source_has_sub8bit_samples": true,
+      "rgb16_result_has_sub8bit_samples": true
+    },
+    {
+      "id": "learned-dodge-intrinsic16-v1",
+      "report_sha256": "9a84a4ba7e78bd7dc32bce6d85527a69edbc797015d35f8513893fa6fe73f597",
+      "protocol": "learned-dodge-native-preview-v1",
+      "variant": "rgb-intrinsic",
+      "requested_device": "auto",
+      "requested_precision": "auto",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "source_unchanged": true,
+      "original_shape_hwc": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint16",
+      "roi_xyxy": [
+        2194,
+        425,
+        3550,
+        1780
+      ],
+      "analysis_shape_hwc": [
+        384,
+        384,
+        3
+      ],
+      "approximate_yaw_degrees": 2.226158771886557,
+      "strength": 0.5,
+      "intrinsic": {
+        "used": true,
+        "device": "cuda",
+        "compute_dtype": "torch.float16",
+        "fallback": null
+      },
+      "noise": [
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 42,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "3b1947fd9bc53c126825e3a4729589c41d1c915f481b5bf5b6ab6ba8588c5084"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 43,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "a8c72f2e6e56728e348731f25c1e00b485c59f34bc49dd2fb81ed42729aac3b8"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 44,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "14fd5cfcad12843ad27561e089ede2527a0c3e8e226ba81523bb948dee9b135e"
+        }
+      ],
+      "decoder": {
+        "device": "cuda",
+        "fallback": null,
+        "checkpoint_sha256": "edb493a7e2a7057345f3734186ac20262688e4475e52f8eea66c488f1d0ee898",
+        "selected_step": 600,
+        "validation_gate_passed": false,
+        "plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+        "training_report_sha256": "ef368d9e53fe1d92e766b3b7b91ef8bce21fcae234770bfd910d40360fcf99d1"
+      },
+      "outside_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 710781,
+      "network_attempts": [],
+      "seconds_including_load_and_save": 61.49887909999961,
+      "torch_cpu_threads": 2,
+      "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+      "effect_contains_full_strength": true,
+      "result_strength_applied_once": true,
+      "files_sha256": {
+        "analysis-components.npy": "48d600221c981d571e31d2a93ad6081b3923effda1c7564bdddde5a8898a761f",
+        "analysis-features.npy": "0f569f3b97c4f0ec2afdd1859e3a7283fa75ddc6537fff214d5ceff1c1f713f1",
+        "analysis-mask.png": "bcc1b536d52257a98e786db4f1f5caece20ba84a4891258ff3fa2aa24882923e",
+        "analysis-source.png": "5397d301d172036e21299e108325059302fdf5ed1d188a1d79db67eef7bc1d3e",
+        "decoder-field.npy": "b3f90abf5a4d407e23210f3bbe0b8c35c543d907bdfc16e9e04e0dc6ac1404d7",
+        "effect.png": "b514576f9448c3827003c86c1db71d5efb6399a494561684573b74e60928e0fa",
+        "face-landmarks.npy": "86c5c6fa330fc9b8bfc24519f98919cd8fbcf3b7a4bb537161161a462a2bc5ce",
+        "mask.png": "b64b43f2d051a0d26eb3dedd1faa248e15f7f092ba896d985bd5f59c98f5757e",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "result-preview.png": "3644224186134d16ad7c35ae3ef4e6053e943c7297ed6893772f0fdbaa013843",
+        "result.png": "58a5a87e11e11719d685b83a67b2c982a340c2808612fe413901a53eb333ecfa",
+        "roi-fields.npy": "bb71115359342ecc91a1601a1c38c16af10d4a62457adee80739da317fb100dc",
+        "source-preview.png": "1537aaf709572577a5315b9856d3fe3e976d909f8d2053d92e2c47f9a471cbe4",
+        "source.png": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1"
+      },
+      "code_sha256": {
+        "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+        "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+        "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+        "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+        "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+        "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+        "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+        "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+        "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+      },
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "scope": "One face only. Synthetic training and validation do not establish professional retouch quality.",
+      "source_pixels_and_icc_exact": true,
+      "saved_features_recomputed_exactly": true,
+      "native_field_and_composite_exact": true,
+      "strength_zero_and_one_exact": true,
+      "cpu_decoder_reload_max_field_error": 9.313225746154785e-09,
+      "browser": {
+        "images_loaded": 2,
+        "local_links": 7,
+        "javascript_errors": [],
+        "external_requests": []
+      },
+      "rgb16_source_has_sub8bit_samples": true,
+      "rgb16_result_has_sub8bit_samples": true
+    },
+    {
+      "id": "learned-dodge-intrinsic8-cpu-v1",
+      "report_sha256": "301e46014a3b2893952d7c4a639514e1f5a472b938a7c3a0a49fbd0b8ea33c2d",
+      "protocol": "learned-dodge-native-preview-v1",
+      "variant": "rgb-intrinsic",
+      "requested_device": "cpu",
+      "requested_precision": "auto",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_unchanged": true,
+      "original_shape_hwc": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint8",
+      "roi_xyxy": [
+        2194,
+        425,
+        3550,
+        1780
+      ],
+      "analysis_shape_hwc": [
+        384,
+        384,
+        3
+      ],
+      "approximate_yaw_degrees": 2.226158771886557,
+      "strength": 0.5,
+      "intrinsic": {
+        "used": true,
+        "device": "cpu",
+        "compute_dtype": "torch.float32",
+        "fallback": null
+      },
+      "noise": [
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 42,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "3b1947fd9bc53c126825e3a4729589c41d1c915f481b5bf5b6ab6ba8588c5084"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 43,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "a8c72f2e6e56728e348731f25c1e00b485c59f34bc49dd2fb81ed42729aac3b8"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 44,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "14fd5cfcad12843ad27561e089ede2527a0c3e8e226ba81523bb948dee9b135e"
+        }
+      ],
+      "decoder": {
+        "device": "cpu",
+        "fallback": null,
+        "checkpoint_sha256": "edb493a7e2a7057345f3734186ac20262688e4475e52f8eea66c488f1d0ee898",
+        "selected_step": 600,
+        "validation_gate_passed": false,
+        "plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+        "training_report_sha256": "ef368d9e53fe1d92e766b3b7b91ef8bce21fcae234770bfd910d40360fcf99d1"
+      },
+      "outside_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 223420,
+      "network_attempts": [],
+      "seconds_including_load_and_save": 209.33759599999757,
+      "torch_cpu_threads": 2,
+      "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+      "effect_contains_full_strength": true,
+      "result_strength_applied_once": true,
+      "files_sha256": {
+        "analysis-components.npy": "b8b8bf039052a46305965db6d1908900f108a3488d81e0aca876d852c1dcfc81",
+        "analysis-features.npy": "46be96eadce9a5d1fb78e2e61d0748b9f2a5ead0ba8c496f73e59f04e2f2a909",
+        "analysis-mask.png": "17b5808b3b5a0259453ed7ef5c2a119186d0d733866f23bada58466c90ace589",
+        "analysis-source.png": "a5bd6172851b2dd7d59e179f2fab217ef93f380311bad6300fc6212855c21cb8",
+        "decoder-field.npy": "b9368c1d4d633f200be3a0df6915cd8af6284a11859c85c726c4baf51ccd1552",
+        "effect.png": "a56f9b7134b9f0a41f063f7bc23f4da32b4e88bbdecbcb2f51df04511110deec",
+        "face-landmarks.npy": "86c5c6fa330fc9b8bfc24519f98919cd8fbcf3b7a4bb537161161a462a2bc5ce",
+        "mask.png": "8b8ba9af1121f437c1a2f42a7a3a42fae0670807ada5ab43f863e8e71a975e13",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "result-preview.png": "7fafe732840f8d6167655da91674aa8a0ca4b3738a72db6c0aecd2616fdd4f16",
+        "result.png": "42b5137d831d29bcdd9bf65c13e993d28f0e7f89a3251d0c69e537c6df1b246a",
+        "roi-fields.npy": "637ba2e7d6de488a9a4f31e6b9478a88d488ed835d38bed06e20abd36f25beed",
+        "source-preview.png": "237d82a822992406ca365a51349aefcfd230c65f087e184b682a1b640edfde00",
+        "source.png": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d"
+      },
+      "code_sha256": {
+        "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+        "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+        "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+        "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+        "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+        "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+        "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+        "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+        "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+      },
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "scope": "One face only. Synthetic training and validation do not establish professional retouch quality.",
+      "source_pixels_and_icc_exact": true,
+      "saved_features_recomputed_exactly": true,
+      "native_field_and_composite_exact": true,
+      "strength_zero_and_one_exact": true,
+      "cpu_decoder_reload_max_field_error": 0.0,
+      "browser": {
+        "images_loaded": 2,
+        "local_links": 7,
+        "javascript_errors": [],
+        "external_requests": []
+      },
+      "rgb16_source_has_sub8bit_samples": null,
+      "rgb16_result_has_sub8bit_samples": null
+    },
+    {
+      "id": "learned-dodge-intrinsic8-cuda-float32-v1",
+      "report_sha256": "456efecf3d477db27323bde47bb701cd6a67e1c59ab5fd20a1d503d5abafa72e",
+      "protocol": "learned-dodge-native-preview-v1",
+      "variant": "rgb-intrinsic",
+      "requested_device": "cuda",
+      "requested_precision": "float32",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "source_unchanged": true,
+      "original_shape_hwc": [
+        3909,
+        6253,
+        3
+      ],
+      "dtype": "uint8",
+      "roi_xyxy": [
+        2194,
+        425,
+        3550,
+        1780
+      ],
+      "analysis_shape_hwc": [
+        384,
+        384,
+        3
+      ],
+      "approximate_yaw_degrees": 2.226158771886557,
+      "strength": 0.5,
+      "intrinsic": {
+        "used": true,
+        "device": "cuda",
+        "compute_dtype": "torch.float32",
+        "fallback": null
+      },
+      "noise": [
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 42,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "3b1947fd9bc53c126825e3a4729589c41d1c915f481b5bf5b6ab6ba8588c5084"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 43,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "a8c72f2e6e56728e348731f25c1e00b485c59f34bc49dd2fb81ed42729aac3b8"
+        },
+        {
+          "policy": "cpu-float32-normal-rounded-to-fp16-v1",
+          "seed": 44,
+          "shape": [
+            1,
+            12,
+            48,
+            48
+          ],
+          "float32_sha256": "14fd5cfcad12843ad27561e089ede2527a0c3e8e226ba81523bb948dee9b135e"
+        }
+      ],
+      "decoder": {
+        "device": "cuda",
+        "fallback": null,
+        "checkpoint_sha256": "edb493a7e2a7057345f3734186ac20262688e4475e52f8eea66c488f1d0ee898",
+        "selected_step": 600,
+        "validation_gate_passed": false,
+        "plan_sha256": "e1293d612eddca12f06b89e09f855ca20a7b065ddd792c180a8bc3f5e59d9f22",
+        "training_report_sha256": "ef368d9e53fe1d92e766b3b7b91ef8bce21fcae234770bfd910d40360fcf99d1"
+      },
+      "outside_max_error": 0,
+      "protected_max_error": 0,
+      "changed_pixels": 223418,
+      "network_attempts": [],
+      "seconds_including_load_and_save": 78.58960899999511,
+      "torch_cpu_threads": 2,
+      "base_model_manifest_sha256": "428a811b4bc28075bcedd546618f52f52e5e23f924b34023e58324f8a5262980",
+      "effect_contains_full_strength": true,
+      "result_strength_applied_once": true,
+      "files_sha256": {
+        "analysis-components.npy": "0e15482e8d02f005f037491785941ee28e12eabcfa98858f0deccc3e99b21732",
+        "analysis-features.npy": "b129a47a08d96f6b8146524771bd776a929d6ddd29322ce35d6991ffeed51ffe",
+        "analysis-mask.png": "17b5808b3b5a0259453ed7ef5c2a119186d0d733866f23bada58466c90ace589",
+        "analysis-source.png": "a5bd6172851b2dd7d59e179f2fab217ef93f380311bad6300fc6212855c21cb8",
+        "decoder-field.npy": "373429d14196d941d3454906f8663922bba49584c592d393f3279465e010fb6c",
+        "effect.png": "24ba4a66cfae3b2b5ccc53c8973572e6c841a7e0a3494cd17159ffa0ff37056c",
+        "face-landmarks.npy": "86c5c6fa330fc9b8bfc24519f98919cd8fbcf3b7a4bb537161161a462a2bc5ce",
+        "mask.png": "8b8ba9af1121f437c1a2f42a7a3a42fae0670807ada5ab43f863e8e71a975e13",
+        "protected.png": "50096dab4cfd6d20de28b2355b82e18c44a3b6827b6922fc06e14e1e9459b239",
+        "result-preview.png": "7436118a5c595104b32b539d4927ffab63427fe4219b6a3cd0cc086e4f875b5c",
+        "result.png": "b16a215092b673082fda4ce7ffea8d561f0e032b8ffc8b6910adf567ad399240",
+        "roi-fields.npy": "a4ca4d6bd2e157fe654b742567cb128c2ae6a7bd5264db175e9ac780fb7ec2aa",
+        "source-preview.png": "b9a221d65814d7eb7df03dc045367dfa161ad2bb69a522ddb78afc507e00e3e2",
+        "source.png": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d"
+      },
+      "code_sha256": {
+        "scripts/review_learned_dodge.py": "911028ad6fc3e5b25b784dfa078f3d9a0154d06681b14516b2efbb957d0f6a89",
+        "training/intrinsic_features.py": "236cabed9ad656dd64f6fc6a50013cf016e8c2edb3620b4ef4372f819e02e112",
+        "training/intrinsic_field_candidate.py": "5095e281c6a36447af38efd8af7e5ecbb49a58fb5f6b145983efb0116aa1d737",
+        "training/intrinsic_field_net.py": "180d5b3c9f2b79c4772d5e715d82e7f1d5cda7e8f03e4241d8f6acb543e8254d",
+        "training/marigold_stable.py": "8b0287b4a39d8f1192a6fa5679f789dbc1834e561852f74f99e0c452fce12f0c",
+        "training/marigold_reference.py": "7ebd7f66a9be5c91637fd9b3f31a20cfe7c1ee47aa1f4c93cbbae23687413b30",
+        "beautystudio/photometric.py": "2f43512fdfe1684c7371142dc0d40a82ffea4ef48350dcc994feb4cc01c438aa",
+        "beautystudio/imaging.py": "42938c0df7f06b0cb67e81445943e9957966945bdb7657b902dd8553c91de4d2",
+        "beautystudio/faces.py": "4a4e31d16c7ee843346304c3dfdbd41c6d71421fc6270c413aa5e892e1db1710",
+        "beautystudio/engines.py": "cfbb2405afcca95c69c1a46a319ff7700ca2b4ffe6ac27fd512d1963d01fb294"
+      },
+      "professional_quality_verified": false,
+      "production_enabled": false,
+      "scope": "One face only. Synthetic training and validation do not establish professional retouch quality.",
+      "source_pixels_and_icc_exact": true,
+      "saved_features_recomputed_exactly": true,
+      "native_field_and_composite_exact": true,
+      "strength_zero_and_one_exact": true,
+      "cpu_decoder_reload_max_field_error": 9.313225746154785e-09,
+      "browser": {
+        "images_loaded": 2,
+        "local_links": 7,
+        "javascript_errors": [],
+        "external_requests": []
+      },
+      "rgb16_source_has_sub8bit_samples": null,
+      "rgb16_result_has_sub8bit_samples": null
+    }
+  ],
+  "full_pipeline_comparisons": {
+    "cuda_half_vs_cpu": {
+      "max_sample_error": 1,
+      "mean_sample_error": 3.508847006101862e-05,
+      "changed_pixels": 2573,
+      "masks_exactly_equal": true
+    },
+    "cuda_float32_vs_cpu": {
+      "max_sample_error": 1,
+      "mean_sample_error": 4.0911546903636166e-08,
+      "changed_pixels": 3,
+      "masks_exactly_equal": true
+    }
+  },
+  "underlying_photographs": 1,
+  "source_files": 2,
+  "new_marigold_inference_calls": 12,
+  "browser_images": 12,
+  "professional_quality_verified": false,
+  "production_enabled": false,
+  "photoshop_2021_runtime_verified": false,
+  "new_photoshop_processing_test": false,
+  "forced_cpu_run_is_not_injected_full_pipeline_gpu_failure": true
+}

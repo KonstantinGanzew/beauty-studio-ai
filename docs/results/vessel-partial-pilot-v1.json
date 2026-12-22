@@ -1,0 +1,422 @@
+{
+  "protocol": "partial-vessel-pilot-summary-v1",
+  "checked_on": "2026-12-22",
+  "parameters": 10897,
+  "optimizer_steps": 1000,
+  "training_sources": [
+    "dzenanz",
+    "rnbc",
+    "rotfloleb"
+  ],
+  "validation_sources": [
+    "ard0"
+  ],
+  "training_elapsed_seconds_excluding_setup": 13.706661999996868,
+  "manifest_sha256": "a09bef6f26ab7f8ccfc46eeceb338d5a8f6c5fc694fa37ad893b6ffa09ef0ecf",
+  "annotation_sha256": "f4656e69462fa316e57652670bac6e3b60643a9658048172f41e77eee72a5101",
+  "source_hashes_at_run": {
+    "training/vessel_network.py": "e405cc39c068818962a71a37a8ca444ef6b034f10f2a2bf3f993dab13fffcbeb",
+    "training/vessel_annotations.py": "10cf92efacf06e0a6f85e2ed6b765eec8742c612601b8389fd0ec1618d0e02a4",
+    "training/train_vessels.py": "0eacf2e9008a97e984318735742b472435d02ff642e17844206dbfeb9bf15552"
+  },
+  "lowest_validation_loss_step": 0,
+  "initial_validation": {
+    "mean_patch_partial_loss": 0.46784285207589466,
+    "thresholds": {
+      "0.5": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1513,
+        "tn": 57190,
+        "selected_unknown": 0,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.0,
+        "recall_on_labelled_pixels": 0.0,
+        "f1_on_labelled_pixels": 0.0,
+        "retained_pixel_false_positive_rate": 0.0
+      },
+      "0.9": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1513,
+        "tn": 57190,
+        "selected_unknown": 0,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.0,
+        "recall_on_labelled_pixels": 0.0,
+        "f1_on_labelled_pixels": 0.0,
+        "retained_pixel_false_positive_rate": 0.0
+      },
+      "0.95": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1513,
+        "tn": 57190,
+        "selected_unknown": 0,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.0,
+        "recall_on_labelled_pixels": 0.0,
+        "f1_on_labelled_pixels": 0.0,
+        "retained_pixel_false_positive_rate": 0.0
+      }
+    },
+    "per_patch": [
+      {
+        "id": "ard0-0",
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 895,
+            "selected_unknown": 0,
+            "unknown": 48217
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 895,
+            "selected_unknown": 0,
+            "unknown": 48217
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1513,
+            "tn": 895,
+            "selected_unknown": 0,
+            "unknown": 48217
+          }
+        }
+      },
+      {
+        "id": "ard0-1",
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5670,
+            "selected_unknown": 0,
+            "unknown": 44955
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5670,
+            "selected_unknown": 0,
+            "unknown": 44955
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5670,
+            "selected_unknown": 0,
+            "unknown": 44955
+          }
+        }
+      },
+      {
+        "id": "ard0-2",
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 50625,
+            "selected_unknown": 0,
+            "unknown": 0
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 50625,
+            "selected_unknown": 0,
+            "unknown": 0
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 50625,
+            "selected_unknown": 0,
+            "unknown": 0
+          }
+        }
+      }
+    ]
+  },
+  "last_cuda_validation": {
+    "mean_patch_partial_loss": 0.5203054198840013,
+    "thresholds": {
+      "0.5": {
+        "tp": 1513,
+        "fp": 1505,
+        "fn": 0,
+        "tn": 55685,
+        "selected_unknown": 69719,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.501325381047051,
+        "recall_on_labelled_pixels": 1.0,
+        "f1_on_labelled_pixels": 0.6678437431030677,
+        "retained_pixel_false_positive_rate": 0.02631578947368421
+      },
+      "0.9": {
+        "tp": 1137,
+        "fp": 895,
+        "fn": 376,
+        "tn": 56295,
+        "selected_unknown": 43008,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.5595472440944882,
+        "recall_on_labelled_pixels": 0.751487111698612,
+        "f1_on_labelled_pixels": 0.6414668547249648,
+        "retained_pixel_false_positive_rate": 0.015649589089001575
+      },
+      "0.95": {
+        "tp": 175,
+        "fp": 453,
+        "fn": 1338,
+        "tn": 56737,
+        "selected_unknown": 22526,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.2786624203821656,
+        "recall_on_labelled_pixels": 0.11566424322538003,
+        "f1_on_labelled_pixels": 0.16347501167678655,
+        "retained_pixel_false_positive_rate": 0.007920965203706942
+      }
+    },
+    "per_patch": [
+      {
+        "id": "ard0-0",
+        "thresholds": {
+          "0.5": {
+            "tp": 1513,
+            "fp": 895,
+            "fn": 0,
+            "tn": 0,
+            "selected_unknown": 41853,
+            "unknown": 48217
+          },
+          "0.9": {
+            "tp": 1137,
+            "fp": 895,
+            "fn": 376,
+            "tn": 0,
+            "selected_unknown": 27531,
+            "unknown": 48217
+          },
+          "0.95": {
+            "tp": 175,
+            "fp": 453,
+            "fn": 1338,
+            "tn": 442,
+            "selected_unknown": 11341,
+            "unknown": 48217
+          }
+        }
+      },
+      {
+        "id": "ard0-1",
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5670,
+            "selected_unknown": 27866,
+            "unknown": 44955
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5670,
+            "selected_unknown": 15477,
+            "unknown": 44955
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5670,
+            "selected_unknown": 11185,
+            "unknown": 44955
+          }
+        }
+      },
+      {
+        "id": "ard0-2",
+        "thresholds": {
+          "0.5": {
+            "tp": 0,
+            "fp": 610,
+            "fn": 0,
+            "tn": 50015,
+            "selected_unknown": 0,
+            "unknown": 0
+          },
+          "0.9": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 50625,
+            "selected_unknown": 0,
+            "unknown": 0
+          },
+          "0.95": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 50625,
+            "selected_unknown": 0,
+            "unknown": 0
+          }
+        }
+      }
+    ]
+  },
+  "inspected_checkpoint": "last.pt; explicit diagnostic export, not promotion of best.pt",
+  "onnx": {
+    "sha256": "a0f84145cf549f04fe058c2c1e842c22206d15138b582096a7a567231250a6a8",
+    "bytes": 47767,
+    "torch_onnx_checks": [
+      {
+        "seed": 19,
+        "max_absolute_error": 1.1920928955078125e-07
+      },
+      {
+        "seed": 2026,
+        "max_absolute_error": 1.203734427690506e-07
+      }
+    ]
+  },
+  "cpu_real_crop_metrics": {
+    "train": {
+      "0.5": {
+        "tp": 8914,
+        "fp": 7112,
+        "fn": 22,
+        "tn": 158768,
+        "selected_unknown": 291137,
+        "unknown": 368928,
+        "precision_on_labelled_pixels": 0.5562211406464496,
+        "recall_on_labelled_pixels": 0.997538048343778,
+        "f1_on_labelled_pixels": 0.7142055925006009,
+        "retained_pixel_false_positive_rate": 0.04287436701229805
+      },
+      "0.9": {
+        "tp": 8006,
+        "fp": 1686,
+        "fn": 930,
+        "tn": 164194,
+        "selected_unknown": 185238,
+        "unknown": 368928,
+        "precision_on_labelled_pixels": 0.8260420965744945,
+        "recall_on_labelled_pixels": 0.8959265890778872,
+        "f1_on_labelled_pixels": 0.8595662443633241,
+        "retained_pixel_false_positive_rate": 0.010163973957077405
+      },
+      "0.95": {
+        "tp": 6409,
+        "fp": 1024,
+        "fn": 2527,
+        "tn": 164856,
+        "selected_unknown": 126264,
+        "unknown": 368928,
+        "precision_on_labelled_pixels": 0.862235974707386,
+        "recall_on_labelled_pixels": 0.7172112802148612,
+        "f1_on_labelled_pixels": 0.7830655507361476,
+        "retained_pixel_false_positive_rate": 0.006173137207619966
+      }
+    },
+    "val": {
+      "0.5": {
+        "tp": 1513,
+        "fp": 1505,
+        "fn": 0,
+        "tn": 55685,
+        "selected_unknown": 69719,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.501325381047051,
+        "recall_on_labelled_pixels": 1.0,
+        "f1_on_labelled_pixels": 0.6678437431030677,
+        "retained_pixel_false_positive_rate": 0.02631578947368421
+      },
+      "0.9": {
+        "tp": 1137,
+        "fp": 895,
+        "fn": 376,
+        "tn": 56295,
+        "selected_unknown": 43008,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.5595472440944882,
+        "recall_on_labelled_pixels": 0.751487111698612,
+        "f1_on_labelled_pixels": 0.6414668547249648,
+        "retained_pixel_false_positive_rate": 0.015649589089001575
+      },
+      "0.95": {
+        "tp": 175,
+        "fp": 454,
+        "fn": 1338,
+        "tn": 56736,
+        "selected_unknown": 22526,
+        "unknown": 93172,
+        "precision_on_labelled_pixels": 0.27821939586645467,
+        "recall_on_labelled_pixels": 0.11566424322538003,
+        "f1_on_labelled_pixels": 0.16339869281045752,
+        "retained_pixel_false_positive_rate": 0.00793845077810806
+      }
+    }
+  },
+  "runtime": {
+    "kind": "partial-vessel",
+    "model_sha256": "a0f84145cf549f04fe058c2c1e842c22206d15138b582096a7a567231250a6a8",
+    "equivalence": [
+      {
+        "seed": 19,
+        "max_absolute_difference": 2.086162567138672e-07
+      },
+      {
+        "seed": 2026,
+        "max_absolute_difference": 1.2060627341270447e-07
+      }
+    ],
+    "profile_node_events_by_provider": {
+      "DmlExecutionProvider": 2
+    },
+    "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+    "input": "Two seeded synthetic RGB tensors; not a segmentation-quality assessment.",
+    "production_enabled": false
+  },
+  "real_crop_parity": {
+    "torch_onnx_max_absolute_error": 4.172325134277344e-07,
+    "cpu_auto_max_absolute_error": 4.76837158203125e-07
+  },
+  "threshold_disagreement_pixels": {
+    "cpu_auto_threshold_differing_pixels": {
+      "0.5": 0,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "torch_onnx_threshold_differing_pixels": {
+      "0.5": 0,
+      "0.9": 0,
+      "0.95": 0
+    }
+  },
+  "training_performed": true,
+  "expert_labels": false,
+  "subject_disjointness_verified": false,
+  "reserved_source_loaded": false,
+  "independent_test_performed": false,
+  "production_enabled": false,
+  "rgb_retouched": false,
+  "professional_quality_evaluated": false,
+  "finding": "On validation, the model selects extensive sclera rather than isolated thin vessels. Unknown pixels cannot be scored; even labelled retained regions produce false positives. The declared validation-loss criterion kept the untrained step-zero checkpoint. The trained final checkpoint is retained only for failure analysis.",
+  "limitations": "Sparse non-expert labels, three training sources and one validation source. Unknown pixels are not negatives; selected unknown pixels cannot be scored for correctness. Source groups are separate; subject disjointness is unverified. No full-image precision or retouch-quality claim."
+}

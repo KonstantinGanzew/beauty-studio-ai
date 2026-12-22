@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "kind": "partial-skin-seed",
+  "source_manifest_sha256": "21a99e4c5b3c6c1e43ab05f7dc85843598eccb00c531d178b32f0daa348ca2e1",
+  "status": "assistant-draft",
+  "expert_verified": false,
+  "policy": "Sparse nonexpert cosmetic action proposals. Circles mark candidate centers, NOT complete lesion boundaries or diagnoses. Retained rectangles/circles mean do not change these pixels in this draft; they do not establish permanence or medical normality. Everything else is unknown, including ambiguous discoloration, redaction and unreviewed boundaries. No detector output was used to choose these marks.",
+  "geometry": "Native pixel coordinates. Circle [x,y,r] includes integer centers at distance <= r. Retained rectangles [left,top,right,bottom] exclude right/bottom.",
+  "samples": [
+    {"id":"scin-0000-native","candidate_circles":[[193,197,5],[250,180,4]],"retain_rectangles":[[35,30,95,90],[80,275,145,320]],"retain_circles":[],"note":"Retain visible fine texture; ambiguous flat marks stay unknown."},
+    {"id":"scin-0001-native","candidate_circles":[[47,12,5],[41,48,5],[204,104,7],[248,211,5],[240,254,6],[248,305,6]],"retain_rectangles":[[80,175,120,210],[20,308,65,345],[312,55,355,90]],"retain_circles":[],"note":"Sparse red-center candidates on upper chest; no complete boundaries."},
+    {"id":"scin-0002-native","candidate_circles":[[110,106,4]],"retain_rectangles":[[298,117,344,148],[230,10,250,25]],"retain_circles":[],"note":"Only a compact bright center selected; flat dark marks and original redaction unknown."},
+    {"id":"scin-0003-native","candidate_circles":[],"retain_rectangles":[[30,50,90,120],[30,190,90,240]],"retain_circles":[],"note":"No sufficiently clear candidate selected at this resolution. This is NOT a confirmed-negative image."},
+    {"id":"scin-0004-native","candidate_circles":[[123,234,8]],"retain_rectangles":[[170,25,220,70],[230,135,270,175]],"retain_circles":[[270,205,5]],"note":"Retain fine texture and one flat mark by cosmetic choice; lip edge and other marks unknown."},
+    {"id":"scin-0005-native","candidate_circles":[],"retain_rectangles":[[155,15,200,40],[310,60,350,105]],"retain_circles":[[325,322,8]],"note":"Diffuse redness and tiny highlights remain unknown; retained flat mark is a choice, not a diagnosis. No complete-negative claim."},
+    {"id":"scin-0008-native","candidate_circles":[[66,80,7],[267,138,7],[239,215,7],[328,279,7]],"retain_rectangles":[[120,15,165,45],[100,285,150,320],[30,200,65,240]],"retain_circles":[],"note":"Only central candidate pixels. Broad clinical appearance differs from a Beauty portrait; no diagnosis or full boundary claim."},
+    {"id":"scin-0018-native","candidate_circles":[],"retain_rectangles":[[100,15,150,45],[20,190,65,235]],"retain_circles":[],"note":"Diffuse color patch has no reliable individual candidate boundary; unknown except two retained areas. NOT a confirmed-negative image."},
+    {"id":"scin-0022-native","candidate_circles":[[270,78,5],[300,322,5],[52,170,5]],"retain_rectangles":[[5,30,40,120],[120,120,165,155],[205,220,250,250]],"retain_circles":[[153,303,7]],"note":"Retain hair/texture and one flat mark by choice; redaction excluded."}
+  ]
+}

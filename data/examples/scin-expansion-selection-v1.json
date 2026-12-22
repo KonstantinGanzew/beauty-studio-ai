@@ -1,0 +1,109 @@
+{
+  "protocol": "scin-remaining-training-cases-v1",
+  "source_workspace_sha256": "432fe4dd2afbc35d2ec4de3e85a924d86adffa15184ee4313a1dee3dc4be3199",
+  "samples": [
+    {
+      "id": "scin-0006",
+      "case_id": "2449169882294231662",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0006.png",
+      "image_sha256": "8264c4ce053e0724edf7af121b83bf2932d4351877923749f37685a791b05186",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0007",
+      "case_id": "581680478044802339",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0007.png",
+      "image_sha256": "076458cb8841a4e46ae7d7effb07b7cbf0d9abe7e073d50a1a5ad7e43cea8d2d",
+      "width": 1080,
+      "height": 486
+    },
+    {
+      "id": "scin-0009",
+      "case_id": "-9099005241992076854",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0009.png",
+      "image_sha256": "641a164a7ae99a1a0396ab309f260bb531e66ed9d414e0754058ad469065ee9a",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0012",
+      "case_id": "4463336892130730813",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0012.png",
+      "image_sha256": "e56f7d45fee2344eb601fa8bbe767c351357262420c175b00e7aa9d28920abe6",
+      "width": 811,
+      "height": 1080
+    },
+    {
+      "id": "scin-0013",
+      "case_id": "6886983180384047204",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0013.png",
+      "image_sha256": "dde3fc64b6c78abfc7d51eaad0550128c6796fd308591fd290986ef0b082c629",
+      "width": 1080,
+      "height": 810
+    },
+    {
+      "id": "scin-0014",
+      "case_id": "-63753751533757188",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0014.png",
+      "image_sha256": "ba63ec3f43e9d361d376abc30ff4bb0293ce165b940887d6148dfdbaeb2aa347",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0017",
+      "case_id": "-3106778686281302656",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0017.png",
+      "image_sha256": "a8fd1bacfed06eefd18dfc5a44c348ad5e0880d382df552d749046730c482ad5",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0020",
+      "case_id": "-9005882062345004980",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0020.png",
+      "image_sha256": "5e9035737f7648555ffffef4a317be7a62da5e9f54535b09bd794cf1f7830aeb",
+      "width": 624,
+      "height": 588
+    },
+    {
+      "id": "scin-0023",
+      "case_id": "-4863956147628945574",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0023.png",
+      "image_sha256": "f1295ae6c09c51253f41758f56af8ba95c9a6725360d9e59617b317787a658f3",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "id": "scin-0024",
+      "case_id": "8370988571035598148",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0024.png",
+      "image_sha256": "95f0e19aa121dd556d2d8d4b57b9afff99d6de4ebc81f0f5cecbae8eb481dcca",
+      "width": 810,
+      "height": 929
+    },
+    {
+      "id": "scin-0025",
+      "case_id": "-6775873808112170724",
+      "split": "train",
+      "image": "data/local/scin-acne-annotation-v1/images/scin-0025.png",
+      "image_sha256": "c40896b4abd28e721f3ac94ab07a43f3eec49f2dd103ed9b18063df1f09a1687",
+      "width": 810,
+      "height": 1080
+    }
+  ],
+  "selection": "All eleven previously unselected cases in the fixed training partition. Selected before new detector inference.",
+  "reserved_test_pixels_read": false,
+  "expert_verified": false,
+  "production_enabled": false
+}

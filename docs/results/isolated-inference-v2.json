@@ -1,0 +1,165 @@
+{
+  "version": "0.44.0",
+  "service_pid": 30684,
+  "controlled_child_termination_code": 91,
+  "native_crash_reproduced": false,
+  "records": [
+    {
+      "label": "skin-auto",
+      "id": "bdb6b90b107c4ee28311f5f3a723bee6",
+      "wall_seconds": 4.1710000000020955,
+      "input_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "inference_worker": {
+        "isolated": true,
+        "requested_device": "auto",
+        "device": "auto",
+        "attempts": [
+          {
+            "pid": 24884,
+            "device": "auto",
+            "status": "done"
+          }
+        ]
+      },
+      "heal_provider": "not loaded",
+      "artifacts": {
+        "effect.png": "2d649543bf101d25be5bdd2aa6ef1d813670388bd92f8ebbd12de0cdef546355",
+        "mask.png": "d480de62d7f689fa13c239bd9bc9e3e06875241751d96f8128f37fd0927ab9e2",
+        "report.json": "ac7a9ab51511e667f2d7f89ef6f05de998e90c79a8edc5fd54bd71618470f214",
+        "result.png": "2d649543bf101d25be5bdd2aa6ef1d813670388bd92f8ebbd12de0cdef546355"
+      },
+      "mask_nonzero": 7088
+    },
+    {
+      "label": "heal-auto",
+      "id": "30c52de976da4c45b79f7bc94a0be245",
+      "wall_seconds": 8.390999999988708,
+      "input_sha256": "cfa3c8c9f16ed9c4f20fce993c5e95f8cf867ed2f9b2aa2fb14678e5fd05697c",
+      "inference_worker": {
+        "isolated": true,
+        "requested_device": "auto",
+        "device": "auto",
+        "attempts": [
+          {
+            "pid": 24884,
+            "device": "auto",
+            "status": "done"
+          }
+        ]
+      },
+      "heal_provider": "DmlExecutionProvider+CPUExecutionProvider",
+      "artifacts": {
+        "effect.png": "0f5efb7baa8bc5d372eb83eb6bd944094779470d0940f2ff6b8a0e7a469e59d6",
+        "mask.png": "0da77b22c05fc2177d076db3b5990824e5d810c0841948cf3085f57efc15864a",
+        "report.json": "c9edcbdd3b50f5dde70d02af71f57273061cd080bd4b7cee3770670cc1b7aab0",
+        "result.png": "0f5efb7baa8bc5d372eb83eb6bd944094779470d0940f2ff6b8a0e7a469e59d6"
+      },
+      "bits": 8,
+      "before_mae": 76.66666666666667,
+      "after_mae": 2.01,
+      "outside_max_error": 0,
+      "icc_exact": true
+    },
+    {
+      "label": "heal-recovered-cpu",
+      "id": "127ad6a43af6473e979e9dd6bfb7236d",
+      "wall_seconds": 10.796999999991385,
+      "input_sha256": "cfa3c8c9f16ed9c4f20fce993c5e95f8cf867ed2f9b2aa2fb14678e5fd05697c",
+      "inference_worker": {
+        "isolated": true,
+        "requested_device": "auto",
+        "device": "cpu",
+        "attempts": [
+          {
+            "pid": 24884,
+            "device": "auto",
+            "status": "exited",
+            "exit_code": 91
+          },
+          {
+            "pid": 14200,
+            "device": "cpu",
+            "status": "done"
+          }
+        ]
+      },
+      "heal_provider": "CPUExecutionProvider",
+      "artifacts": {
+        "effect.png": "0f5efb7baa8bc5d372eb83eb6bd944094779470d0940f2ff6b8a0e7a469e59d6",
+        "mask.png": "0da77b22c05fc2177d076db3b5990824e5d810c0841948cf3085f57efc15864a",
+        "report.json": "3a90a5488d176f0bec9760416ea7f6713263564e23a7c07b73f8dbf1884049bd",
+        "result.png": "0f5efb7baa8bc5d372eb83eb6bd944094779470d0940f2ff6b8a0e7a469e59d6"
+      },
+      "bits": 8,
+      "before_mae": 76.66666666666667,
+      "after_mae": 2.01,
+      "outside_max_error": 0,
+      "icc_exact": true
+    },
+    {
+      "label": "heal-cpu-rgb16",
+      "id": "62c63aec06754e52be5a1b6e9db2d126",
+      "wall_seconds": 2.875,
+      "input_sha256": "5ddd98a7064654a4bbb32cd3d541e917092d0ca0e5ede8edc24e85df7e6356b7",
+      "inference_worker": {
+        "isolated": true,
+        "requested_device": "auto",
+        "device": "cpu",
+        "attempts": [
+          {
+            "pid": 14200,
+            "device": "cpu",
+            "status": "done"
+          }
+        ]
+      },
+      "heal_provider": "CPUExecutionProvider",
+      "artifacts": {
+        "effect.png": "c4a83441b7f8c1904922161652af5f262dbb0382370dc56513513f638988e47a",
+        "mask.png": "0da77b22c05fc2177d076db3b5990824e5d810c0841948cf3085f57efc15864a",
+        "report.json": "a5683864939f651fc88b98a4a03880e820bcc49d3bccb73fb7017b4e6d72a39d",
+        "result.png": "c4a83441b7f8c1904922161652af5f262dbb0382370dc56513513f638988e47a"
+      },
+      "bits": 16,
+      "before_mae": 19703.333333333332,
+      "after_mae": 521.2666666666667,
+      "outside_max_error": 0,
+      "icc_exact": true
+    }
+  ],
+  "final_health": {
+    "service": "beauty-studio-ai",
+    "version": "0.44.0",
+    "models": {
+      "face_landmarks": true,
+      "skin": true,
+      "heal": true,
+      "skin_refiner_encoder": true,
+      "skin_refiner_encoder_data": true,
+      "skin_refiner_decoder": true,
+      "skin_refiner_decoder_data": true
+    },
+    "capabilities": {
+      "skin_mask": true,
+      "heal": "selection",
+      "auto_heal": false,
+      "face_protection": true,
+      "skin_refinement": true,
+      "white_teeth": true,
+      "detailed_face_skin": true,
+      "portrait_volumes": "experimental-face",
+      "heal_proposals": true
+    },
+    "skin_provider": "MediaPipe CPU",
+    "heal_provider": "CPUExecutionProvider",
+    "inference_isolated": true
+  },
+  "child_exit_codes": [
+    91,
+    0
+  ],
+  "service_exit_code": 0,
+  "portrait_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+  "quality_scope": "Technical runtime checks; synthetic Heal, no Beauty quality claim.",
+  "photoshop_processing": false
+}

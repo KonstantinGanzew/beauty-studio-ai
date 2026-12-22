@@ -1,0 +1,1731 @@
+{
+  "protocol": "hair-research-summary-v1",
+  "checked_on": "2026-12-22",
+  "validation": {
+    "protocol": "hair-coarse-person-containment-v1",
+    "cases": 32,
+    "split": "val",
+    "manifest_sha256": "3d34ff84b639201eb560d1b53f869bd31cbdd815231c60a08ac9bc8c6fcd607e",
+    "modnet_sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9",
+    "hair_sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+    "source_hashes_at_run": {
+      "training/hair_analysis.py": "892d837b317392730ae68d7663cb11cf3bfa49d05eea2816feb3499f23293d13",
+      "scripts/review_hair_analysis.py": "901e8b764733386001992ccfbce9c405b2e9f3294dfaf64af293e65648c79c9f",
+      "scripts/evaluate_hair_analysis.py": "338dd063f20733d4b7e7aee856f95e7761af2ac91b10383b5b53aff0044e42ec"
+    },
+    "aggregates": {
+      "person_alpha_05": {
+        "tp": 79665961,
+        "fp": 2388294,
+        "fn": 1230472,
+        "iou_against_binary_person_annotation": 0.9565494643453655
+      },
+      "person_alpha_095": {
+        "tp": 77320532,
+        "fp": 1507981,
+        "fn": 3575901,
+        "iou_against_binary_person_annotation": 0.9383057077500727
+      },
+      "hair_05_pixels_by_semantic_class": {
+        "background": 893556,
+        "person_other": 13090001,
+        "facial_skin": 77832,
+        "brow_left": 1310,
+        "brow_right": 1824,
+        "eye_left": 0,
+        "eye_right": 2,
+        "lips": 0,
+        "teeth": 0
+      },
+      "contained_hair_pixels_by_semantic_class": {
+        "background": 181775,
+        "person_other": 11580364,
+        "facial_skin": 75642,
+        "brow_left": 1310,
+        "brow_right": 1824,
+        "eye_left": 0,
+        "eye_right": 2,
+        "lips": 0,
+        "teeth": 0
+      }
+    },
+    "per_image": [
+      {
+        "subject_id": "5c18381a04c327847b6ab02e379798c1",
+        "image_sha256": "6b40d6422957bf4f9a8d06fd639c64ca15d9144e320b9d55d5e26a2116f413e5",
+        "annotation_sha256": "a621467ccbbdb1f8182b51d445c796ff681e11512eb8a5883440729f40b792d6",
+        "seconds": 0.5689007000037236,
+        "person_alpha_05": {
+          "tp": 1324066,
+          "fp": 20099,
+          "fn": 1744
+        },
+        "person_alpha_095": {
+          "tp": 1312165,
+          "fp": 7462,
+          "fn": 13645
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 4507,
+          "person_other": 19131,
+          "facial_skin": 6454,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 1230,
+          "person_other": 18170,
+          "facial_skin": 6380,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          618,
+          219,
+          1512,
+          872
+        ]
+      },
+      {
+        "subject_id": "c6aecc6ea40f996d850440659df9898a",
+        "image_sha256": "764f69efe02a0e240382de246f34e4b13540711ffd034348bdebf00067097fe2",
+        "annotation_sha256": "0da9cf0be4ad973f2c6bb0b8fdbed209b1113a78892eaf41036001f9164bef77",
+        "seconds": 0.2563289999961853,
+        "person_alpha_05": {
+          "tp": 2153476,
+          "fp": 38217,
+          "fn": 1901
+        },
+        "person_alpha_095": {
+          "tp": 2107150,
+          "fp": 8235,
+          "fn": 48227
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 1617,
+          "person_other": 84512,
+          "facial_skin": 290,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 58170,
+          "facial_skin": 290,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          129,
+          561,
+          1393,
+          1658
+        ]
+      },
+      {
+        "subject_id": "9ee433cd51633b27f63b369acf06f66f",
+        "image_sha256": "4669de0c2a6663bfe1f81b45138ec997892fb81d9c01aa6b64e17c46d0d2f5a5",
+        "annotation_sha256": "cdc32a8dbf54050f9f747c0c049d027f7de5f13a1ecffd8abb2fbf1353955f8b",
+        "seconds": 0.28727680000156397,
+        "person_alpha_05": {
+          "tp": 4878908,
+          "fp": 43200,
+          "fn": 30486
+        },
+        "person_alpha_095": {
+          "tp": 4638907,
+          "fp": 8327,
+          "fn": 270487
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 63248,
+          "person_other": 766889,
+          "facial_skin": 1152,
+          "brow_left": 686,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 47,
+          "person_other": 547358,
+          "facial_skin": 576,
+          "brow_left": 686,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          78,
+          0,
+          1961,
+          1535
+        ]
+      },
+      {
+        "subject_id": "3120ab5b6f8f0eda38114016f4b66f3c",
+        "image_sha256": "73cea0962fc0fd1657893a119bf339e250d72b0b4be8104cce786189176a4453",
+        "annotation_sha256": "607e0ae219eb23a0ddc969ccae5312c0b48f95ecfc37d80ae158bb81800fd470",
+        "seconds": 0.34217460000218125,
+        "person_alpha_05": {
+          "tp": 5771133,
+          "fp": 125521,
+          "fn": 13488
+        },
+        "person_alpha_095": {
+          "tp": 5626504,
+          "fp": 47955,
+          "fn": 158117
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 53679,
+          "person_other": 1157595,
+          "facial_skin": 527,
+          "brow_left": 74,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 4356,
+          "person_other": 1059291,
+          "facial_skin": 527,
+          "brow_left": 74,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          0,
+          2448,
+          2662
+        ]
+      },
+      {
+        "subject_id": "b2c1071113c0018f01a80a65f44814dd",
+        "image_sha256": "27181baf09bc67327352564043e6a449f88a6abf46fd64ac1af6a600d3ee7463",
+        "annotation_sha256": "d5e647b62bceb5bff7fa9b592c39b5057e052aae145c97efeff7a625378a8c0c",
+        "seconds": 0.1535825000028126,
+        "person_alpha_05": {
+          "tp": 478293,
+          "fp": 25017,
+          "fn": 24410
+        },
+        "person_alpha_095": {
+          "tp": 442926,
+          "fp": 5597,
+          "fn": 59777
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 10444,
+          "person_other": 74710,
+          "facial_skin": 3732,
+          "brow_left": 0,
+          "brow_right": 21,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 1533,
+          "person_other": 63556,
+          "facial_skin": 3732,
+          "brow_left": 0,
+          "brow_right": 21,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          123,
+          173,
+          825,
+          949
+        ]
+      },
+      {
+        "subject_id": "1546cfb172d67b74cda0d13e09a29591",
+        "image_sha256": "683731afe741dd68f38a23ae6e596502f8f771a0946cb9ea4f69155426247b84",
+        "annotation_sha256": "0301cb5542e3a8797929681d8d7d0a041cd2f3207dc6738b967e76a799582a6d",
+        "seconds": 0.16607880000083242,
+        "person_alpha_05": {
+          "tp": 1282033,
+          "fp": 30014,
+          "fn": 2461
+        },
+        "person_alpha_095": {
+          "tp": 1266771,
+          "fp": 17661,
+          "fn": 17723
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 3501,
+          "person_other": 30444,
+          "facial_skin": 1936,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 56,
+          "person_other": 24955,
+          "facial_skin": 1936,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          656,
+          159,
+          1358,
+          775
+        ]
+      },
+      {
+        "subject_id": "c0c1d48c3991cc560bf1c9f998312015",
+        "image_sha256": "18fa0ea522f0d23bc5f97bcbc78113e38dd1aec656a17f923d4b8a2a2d67a9dc",
+        "annotation_sha256": "9e0d030f2c2d6d6e499a26c22dc793f62c7964778b49e3f35cc293b1e178e2c0",
+        "seconds": 0.36267509999743197,
+        "person_alpha_05": {
+          "tp": 3476360,
+          "fp": 3443,
+          "fn": 146970
+        },
+        "person_alpha_095": {
+          "tp": 3395728,
+          "fp": 2,
+          "fn": 227602
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 7356,
+          "person_other": 27420,
+          "facial_skin": 1008,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 15584,
+          "facial_skin": 917,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          1008,
+          1286,
+          1800,
+          1684
+        ]
+      },
+      {
+        "subject_id": "2c493456572446191d8490e42aa6af32",
+        "image_sha256": "d6a1ba36895b2837c1294f5ff203b321d6227231e8d4dab9e566f76af4f10044",
+        "annotation_sha256": "8c20dbc2a31c8f6999f90db161a177a1236d2efba90fb0cf8b519e891429c31a",
+        "seconds": 0.23431210000126157,
+        "person_alpha_05": {
+          "tp": 2040373,
+          "fp": 16451,
+          "fn": 3425
+        },
+        "person_alpha_095": {
+          "tp": 1957338,
+          "fp": 238,
+          "fn": 86460
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 12811,
+          "person_other": 125341,
+          "facial_skin": 10029,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 71393,
+          "facial_skin": 9840,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          273,
+          531,
+          1478,
+          1676
+        ]
+      },
+      {
+        "subject_id": "086c775e8be3f7c363b9e43794e56f80",
+        "image_sha256": "bac7b823ac587cac7c0d669e92902d6411619f6aa60a5b6fd3b2a43f12e71a70",
+        "annotation_sha256": "ba23a9877c77bef6f6f6ddf768a25ccfced74b74531659f8304869c33972d0ca",
+        "seconds": 0.1992829000009806,
+        "person_alpha_05": {
+          "tp": 336238,
+          "fp": 826,
+          "fn": 3209
+        },
+        "person_alpha_095": {
+          "tp": 325266,
+          "fp": 0,
+          "fn": 14181
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 71188,
+          "person_other": 3290,
+          "facial_skin": 165,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 319,
+          "facial_skin": 26,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          790,
+          227,
+          843,
+          295
+        ]
+      },
+      {
+        "subject_id": "d6aa1c402e9a879b0a0c3049b68fc8ae",
+        "image_sha256": "a328f88b6b75f440f3c85371d761bba32b3b55e61c8dc05cd95998499bc5bd79",
+        "annotation_sha256": "ad9a129d4de983502e700ced65f7b545086471d9410cdf960f90459f86bd0fa9",
+        "seconds": 0.22563410000293516,
+        "person_alpha_05": {
+          "tp": 2885282,
+          "fp": 211066,
+          "fn": 1471
+        },
+        "person_alpha_095": {
+          "tp": 2836555,
+          "fp": 143868,
+          "fn": 50198
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 27436,
+          "person_other": 350316,
+          "facial_skin": 27,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 15190,
+          "person_other": 321537,
+          "facial_skin": 27,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          245,
+          0,
+          1676,
+          1375
+        ]
+      },
+      {
+        "subject_id": "008812f70c84c47d228a14c1b8daa216",
+        "image_sha256": "c466335bbdb70813bc297e9b7db4a72e3bc94e98fa167a35f281b15144726e09",
+        "annotation_sha256": "1d150e7edd109594680f3906a64853098cb1f889b5bb145a4baa13ab2f7b4413",
+        "seconds": 0.36956569999892963,
+        "person_alpha_05": {
+          "tp": 3344060,
+          "fp": 68698,
+          "fn": 12
+        },
+        "person_alpha_095": {
+          "tp": 3230517,
+          "fp": 16344,
+          "fn": 113555
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 175310,
+          "person_other": 381106,
+          "facial_skin": 11733,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 4,
+          "person_other": 320810,
+          "facial_skin": 11733,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          2227,
+          0,
+          3840,
+          1320
+        ]
+      },
+      {
+        "subject_id": "22bc77563468245c4aa2cec189287e0f",
+        "image_sha256": "b7319624b410b8142e7742fe666e9ab980aedf4a2f26630614e9ff5e46d1fe01",
+        "annotation_sha256": "9e8b3ada6a4a5ee80042a90562400ac6fb6a2dae79619077d96b3428a52619e1",
+        "seconds": 0.3616230000043288,
+        "person_alpha_05": {
+          "tp": 4605605,
+          "fp": 222894,
+          "fn": 5771
+        },
+        "person_alpha_095": {
+          "tp": 4486031,
+          "fp": 198901,
+          "fn": 125345
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 12093,
+          "person_other": 333751,
+          "facial_skin": 18132,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 264986,
+          "facial_skin": 18132,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          555,
+          1038,
+          2385,
+          2618
+        ]
+      },
+      {
+        "subject_id": "bcc614ac872dfbf0e3bf5b4a384e2c5b",
+        "image_sha256": "d4a7e73e694a19a0c65855d5dae8cf0a03beff42761a380712499b5c7d7a289c",
+        "annotation_sha256": "82bc1a2bb37d990ad2a629725df3e63e32a9ad4e6e6ea8232f17071f646f1ca9",
+        "seconds": 0.19671219999872847,
+        "person_alpha_05": {
+          "tp": 1137316,
+          "fp": 37046,
+          "fn": 956
+        },
+        "person_alpha_095": {
+          "tp": 1113605,
+          "fp": 13064,
+          "fn": 24667
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 20514,
+          "person_other": 77785,
+          "facial_skin": 331,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 9431,
+          "person_other": 66274,
+          "facial_skin": 331,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          288,
+          221,
+          1105,
+          1062
+        ]
+      },
+      {
+        "subject_id": "c427ceefefc8b7c345ed051888d03390",
+        "image_sha256": "23ec7a325340434948c73eea00daf53a0de1725f088f522c02f6fc4edd14144a",
+        "annotation_sha256": "094b9bb9cfbc6cc7f060ba37600bed90ac48007b6a0d54e88ee206e07d71a14a",
+        "seconds": 0.13647459999629064,
+        "person_alpha_05": {
+          "tp": 321898,
+          "fp": 885,
+          "fn": 4007
+        },
+        "person_alpha_095": {
+          "tp": 307811,
+          "fp": 425,
+          "fn": 18094
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 422,
+          "person_other": 48707,
+          "facial_skin": 334,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 83,
+          "person_other": 41070,
+          "facial_skin": 334,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          338,
+          0,
+          962,
+          688
+        ]
+      },
+      {
+        "subject_id": "68705bf1b0f3087d6397815c57e1dab1",
+        "image_sha256": "acf06c96e386572e5ac5d12d0b5c9609685ffa356cd5e2148164d21cbeb14738",
+        "annotation_sha256": "3b5e8ae9b11e4d18c54a5fcad478422198143caa0015f4146a8b775c59ad38f3",
+        "seconds": 0.35543049999978393,
+        "person_alpha_05": {
+          "tp": 6447324,
+          "fp": 65831,
+          "fn": 528047
+        },
+        "person_alpha_095": {
+          "tp": 6189028,
+          "fp": 10357,
+          "fn": 786343
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 99249,
+          "person_other": 416932,
+          "facial_skin": 829,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 77389,
+          "facial_skin": 0,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          1290,
+          161,
+          2130,
+          1470
+        ]
+      },
+      {
+        "subject_id": "7cb8729676e9496ce417e95738187156",
+        "image_sha256": "c18723ec5f7fdd2bbd401df957b442a90ac6e785eacfbc80053c534d876c6753",
+        "annotation_sha256": "b640cc18e24f853e150f34e989612bc04828ee6c4a5b9e684c3e1520025b9136",
+        "seconds": 0.18068440000206465,
+        "person_alpha_05": {
+          "tp": 1042765,
+          "fp": 7962,
+          "fn": 46724
+        },
+        "person_alpha_095": {
+          "tp": 1010368,
+          "fp": 780,
+          "fn": 79121
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 2516,
+          "person_other": 50023,
+          "facial_skin": 2652,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 36938,
+          "facial_skin": 2553,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          339,
+          0,
+          1221,
+          666
+        ]
+      },
+      {
+        "subject_id": "f405d40e2705df282949c9398f718c9e",
+        "image_sha256": "572b90403da00c79b512764e8a7bb4580888f1f62e75343caddfe7fdac7dc4f7",
+        "annotation_sha256": "c2ce4f8ef5378e60e146eecc2a62ee7ec7d7e92bbcd577c48de0291bdabd89ea",
+        "seconds": 0.17932180000207154,
+        "person_alpha_05": {
+          "tp": 932869,
+          "fp": 172084,
+          "fn": 2066
+        },
+        "person_alpha_095": {
+          "tp": 910183,
+          "fp": 133172,
+          "fn": 24752
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 1749,
+          "person_other": 75015,
+          "facial_skin": 203,
+          "brow_left": 0,
+          "brow_right": 11,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 129,
+          "person_other": 66569,
+          "facial_skin": 203,
+          "brow_left": 0,
+          "brow_right": 11,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          570,
+          63,
+          1500,
+          849
+        ]
+      },
+      {
+        "subject_id": "d87583af8958e695abc1cb446841b5f2",
+        "image_sha256": "8407aceecc696ed7f798ed5cbcf17a8c4e891345daf7d4bb5a2e9fb34fc67e5e",
+        "annotation_sha256": "f2d58a6a50aee7c8001b7e93733cfdf7d0ac104877de1896a65ce80f56f3b307",
+        "seconds": 0.17639869999402435,
+        "person_alpha_05": {
+          "tp": 887454,
+          "fp": 104491,
+          "fn": 214439
+        },
+        "person_alpha_095": {
+          "tp": 837111,
+          "fp": 78150,
+          "fn": 264782
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 11162,
+          "person_other": 195449,
+          "facial_skin": 109,
+          "brow_left": 43,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 922,
+          "person_other": 157098,
+          "facial_skin": 109,
+          "brow_left": 43,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          438,
+          0,
+          1810,
+          1440
+        ]
+      },
+      {
+        "subject_id": "1cf4e02008650dc9a27e4508fa2b99a8",
+        "image_sha256": "3e0f0dc27b5ffa932c1ece959d4901414c25c6030b0433d0f4a51688631783eb",
+        "annotation_sha256": "714d5795af3c8f474391c6b3480e2283471d03226bda10596cd4d7e2bb319866",
+        "seconds": 0.3013952999972389,
+        "person_alpha_05": {
+          "tp": 3889019,
+          "fp": 66333,
+          "fn": 12336
+        },
+        "person_alpha_095": {
+          "tp": 3817426,
+          "fp": 30535,
+          "fn": 83929
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 79827,
+          "person_other": 1140371,
+          "facial_skin": 537,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 30250,
+          "person_other": 1078873,
+          "facial_skin": 537,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          0,
+          2316,
+          3088
+        ]
+      },
+      {
+        "subject_id": "8460456649af016dba5000f717f568ec",
+        "image_sha256": "f872412d30e8ab8ef18397624f0290ea92c1ceae01ff724d02ddb912c6011fca",
+        "annotation_sha256": "19dee880e3bab1d9fb85f516b0473f8fe84a3b65388fa61a619917bbda0de93a",
+        "seconds": 0.18853200000012293,
+        "person_alpha_05": {
+          "tp": 1109029,
+          "fp": 8836,
+          "fn": 110
+        },
+        "person_alpha_095": {
+          "tp": 1092701,
+          "fp": 952,
+          "fn": 16438
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 4830,
+          "person_other": 171114,
+          "facial_skin": 413,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 4,
+          "person_other": 160037,
+          "facial_skin": 413,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          335,
+          0,
+          1495,
+          1281
+        ]
+      },
+      {
+        "subject_id": "41981abd6d6d5f8e4141e5dfe99b0a2b",
+        "image_sha256": "23d0379925d86731c7dd36efc308db669ed7ee686baaee47cfaa39319d6a35ac",
+        "annotation_sha256": "8ff93304794c7d94de9a645fdd3739a618440ed57b0e6e99cfcb52293c0628fe",
+        "seconds": 0.2936312000019825,
+        "person_alpha_05": {
+          "tp": 3757959,
+          "fp": 11641,
+          "fn": 81007
+        },
+        "person_alpha_095": {
+          "tp": 3640375,
+          "fp": 28,
+          "fn": 198591
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 3408,
+          "person_other": 1125511,
+          "facial_skin": 1417,
+          "brow_left": 474,
+          "brow_right": 67,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 1079316,
+          "facial_skin": 1417,
+          "brow_left": 474,
+          "brow_right": 67,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          660,
+          1043,
+          2316,
+          3088
+        ]
+      },
+      {
+        "subject_id": "da8d81315d20f5d93dba63713e260e9a",
+        "image_sha256": "d600cbfd708f70c2ddc9e551a3eb2e5a08c2825d489d1132b47b53b4f05e7cc2",
+        "annotation_sha256": "505663dca2c531c3732b77387543fc3880490aef4ba6fdc627e9efa24df9318c",
+        "seconds": 0.1451560999994399,
+        "person_alpha_05": {
+          "tp": 654133,
+          "fp": 12220,
+          "fn": 2407
+        },
+        "person_alpha_095": {
+          "tp": 632656,
+          "fp": 901,
+          "fn": 23884
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 12252,
+          "person_other": 182186,
+          "facial_skin": 766,
+          "brow_left": 33,
+          "brow_right": 3,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 9,
+          "person_other": 162317,
+          "facial_skin": 766,
+          "brow_left": 33,
+          "brow_right": 3,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          0,
+          864,
+          1062
+        ]
+      },
+      {
+        "subject_id": "00a235874329a295926c5f044a11083a",
+        "image_sha256": "924fe10fa8dbe7c9074e44c811a5b5569b29d591ec800dabb0f66fbd661c0bd6",
+        "annotation_sha256": "b57fa3b333522adc871ed21f586f4765c0bfe35c5eff2f849a35c9a7b2222ef4",
+        "seconds": 0.36175209999782965,
+        "person_alpha_05": {
+          "tp": 5171512,
+          "fp": 25950,
+          "fn": 20057
+        },
+        "person_alpha_095": {
+          "tp": 5060888,
+          "fp": 778,
+          "fn": 130681
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 6488,
+          "person_other": 250226,
+          "facial_skin": 743,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 3,
+          "person_other": 213808,
+          "facial_skin": 743,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          667,
+          573,
+          2175,
+          1890
+        ]
+      },
+      {
+        "subject_id": "a8dc84e579c0e4d171ae416e8cb7696c",
+        "image_sha256": "ce227a6791d3f25763fd821290a97ab4357b6fd8e40e4f7f86a50f85ff80e5ea",
+        "annotation_sha256": "dea013ef5dd1bacc604912e24cfc175843740e1c220d53902101024a8c749e77",
+        "seconds": 0.342074500003946,
+        "person_alpha_05": {
+          "tp": 5709784,
+          "fp": 10550,
+          "fn": 3612
+        },
+        "person_alpha_095": {
+          "tp": 5551271,
+          "fp": 0,
+          "fn": 162125
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 2011,
+          "person_other": 4243601,
+          "facial_skin": 6930,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 4155761,
+          "facial_skin": 6930,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          0,
+          2448,
+          3264
+        ]
+      },
+      {
+        "subject_id": "87b49178557f86e92fd6f47a8b9e1875",
+        "image_sha256": "7867dd1d041497fe0c7d6421dbc72e79e72a6b2cb85218a1af07222ca94a528a",
+        "annotation_sha256": "d52fc8bd118192559b32a045dd53011969e003bba99036935e17050a3e2fd8c7",
+        "seconds": 0.15662500000325963,
+        "person_alpha_05": {
+          "tp": 351637,
+          "fp": 3254,
+          "fn": 2272
+        },
+        "person_alpha_095": {
+          "tp": 332675,
+          "fp": 3,
+          "fn": 21234
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 4687,
+          "person_other": 1393,
+          "facial_skin": 0,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 283,
+          "facial_skin": 0,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          1145,
+          599,
+          1232,
+          685
+        ]
+      },
+      {
+        "subject_id": "40d2a0e0f79fffe8728052d0fff24626",
+        "image_sha256": "79c390eb29e9e6a90a9312cd60275ffa01f89b7e2faa7eae306c7630c34cf6df",
+        "annotation_sha256": "e17363186ba97a7d219c6a265f7d0c76ef2652955d371626d4e18a32b19f6cb2",
+        "seconds": 0.1479068000044208,
+        "person_alpha_05": {
+          "tp": 488847,
+          "fp": 2275,
+          "fn": 2052
+        },
+        "person_alpha_095": {
+          "tp": 476057,
+          "fp": 29,
+          "fn": 14842
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 1097,
+          "person_other": 41707,
+          "facial_skin": 223,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 36165,
+          "facial_skin": 223,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          457,
+          0,
+          1210,
+          559
+        ]
+      },
+      {
+        "subject_id": "fb1a65c6980c7d7f1f90d774168400d3",
+        "image_sha256": "72fda3efc9bbe8ac749d4cc530b58cc31755f698837a41989aed33c3cccc3ca2",
+        "annotation_sha256": "e478147fe207700e915622740550acc348560a1c35a2c5fdff913b428e5767c5",
+        "seconds": 0.29782060000434285,
+        "person_alpha_05": {
+          "tp": 5591038,
+          "fp": 259675,
+          "fn": 34501
+        },
+        "person_alpha_095": {
+          "tp": 5477458,
+          "fp": 152780,
+          "fn": 148081
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 136181,
+          "person_other": 722615,
+          "facial_skin": 143,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 117027,
+          "person_other": 641787,
+          "facial_skin": 143,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          0,
+          2448,
+          2480
+        ]
+      },
+      {
+        "subject_id": "4bda0e605ea63cfa8f1ff44e28748d63",
+        "image_sha256": "7f0289610082071473191e8d1bb6d8c9cc51d3dee3c651818ae84e4d39d3c877",
+        "annotation_sha256": "ba49516d47b2f0e498e45f1084121244d8b8d8d77a687fbfd6769e2e90dccddc",
+        "seconds": 0.2275448000000324,
+        "person_alpha_05": {
+          "tp": 2520421,
+          "fp": 38989,
+          "fn": 8098
+        },
+        "person_alpha_095": {
+          "tp": 2437340,
+          "fp": 258,
+          "fn": 91179
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 47609,
+          "person_other": 117255,
+          "facial_skin": 476,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 86460,
+          "facial_skin": 476,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          430,
+          198,
+          1618,
+          1223
+        ]
+      },
+      {
+        "subject_id": "2f967d7737120165a893d57c7c87e45e",
+        "image_sha256": "90678373f1fa644022e61065bcb3baa0e6426a45014fa8cbc8bcb6f24838bc65",
+        "annotation_sha256": "9e2109c4c4364cf4f4200531e4051311777647ca27c02441b94f5b866d8bba36",
+        "seconds": 0.28808220000064466,
+        "person_alpha_05": {
+          "tp": 3651444,
+          "fp": 27419,
+          "fn": 11111
+        },
+        "person_alpha_095": {
+          "tp": 3479080,
+          "fp": 0,
+          "fn": 183475
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 6362,
+          "person_other": 493570,
+          "facial_skin": 360,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 418887,
+          "facial_skin": 360,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          0,
+          2320,
+          3058
+        ]
+      },
+      {
+        "subject_id": "debb07ef1f2af4f8d8ada5ace3218fff",
+        "image_sha256": "52a628996cfe7013fcd6eba454481c9c5bd74344e939790637a56397b696423c",
+        "annotation_sha256": "1b94bdfcd32fa8da894f197ef5912b7c52e00263c6b404fbfba1ee5cc3492962",
+        "seconds": 0.18362760000309208,
+        "person_alpha_05": {
+          "tp": 1190386,
+          "fp": 700248,
+          "fn": 13926
+        },
+        "person_alpha_095": {
+          "tp": 1146488,
+          "fp": 623633,
+          "fn": 57824
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 2055,
+          "person_other": 151566,
+          "facial_skin": 1061,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 1407,
+          "person_other": 132238,
+          "facial_skin": 868,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          189,
+          313,
+          1200,
+          1283
+        ]
+      },
+      {
+        "subject_id": "9b1e08cf41f3875ea0f064df2394aad2",
+        "image_sha256": "3b92912ff587c398c76684e2f234b66d924cb884d95a1c88ada519043161b59a",
+        "annotation_sha256": "595ec2faecdac23c3ec54a3ca07e2a7c6b23027cb79cadb8d3e13c6e6743193b",
+        "seconds": 0.1815573000058066,
+        "person_alpha_05": {
+          "tp": 1205541,
+          "fp": 19857,
+          "fn": 6282
+        },
+        "person_alpha_095": {
+          "tp": 1171627,
+          "fp": 7028,
+          "fn": 40196
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 4015,
+          "person_other": 200996,
+          "facial_skin": 4900,
+          "brow_left": 0,
+          "brow_right": 1722,
+          "eye_left": 0,
+          "eye_right": 2,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 0,
+          "person_other": 183460,
+          "facial_skin": 4900,
+          "brow_left": 0,
+          "brow_right": 1722,
+          "eye_left": 0,
+          "eye_right": 2,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          440,
+          0,
+          1607,
+          1150
+        ]
+      },
+      {
+        "subject_id": "48703b1d4a2fa4f130c07722959748d0",
+        "image_sha256": "7fa482f23f16cdc3e9a6bbb4dcd5173b79516896ba414f9a4a1cc803e5c5a21c",
+        "annotation_sha256": "a3fa9e62be0302e9605b207396264508852191658667fec38bc6b4f47ae70a2e",
+        "seconds": 0.16987670000526123,
+        "person_alpha_05": {
+          "tp": 1029758,
+          "fp": 7302,
+          "fn": 1114
+        },
+        "person_alpha_095": {
+          "tp": 1010526,
+          "fp": 518,
+          "fn": 20346
+        },
+        "hair_05_pixels_by_semantic_class": {
+          "background": 3932,
+          "person_other": 29474,
+          "facial_skin": 220,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "contained_hair_pixels_by_semantic_class": {
+          "background": 94,
+          "person_other": 19505,
+          "facial_skin": 220,
+          "brow_left": 0,
+          "brow_right": 0,
+          "eye_left": 0,
+          "eye_right": 0,
+          "lips": 0,
+          "teeth": 0
+        },
+        "detail_region": [
+          0,
+          260,
+          710,
+          908
+        ]
+      }
+    ],
+    "detail_regions_found": 32,
+    "training_performed": false,
+    "independent_test_performed": false,
+    "test_split_read": false,
+    "hair_ground_truth_available": false,
+    "alpha_ground_truth_available": false,
+    "stray_hair_detection": false,
+    "rgb_processing_performed": false,
+    "production_enabled": false,
+    "limitations": "Reused EasyPortrait validation set supplies semantic person/face labels, not alpha or hair strands. Hair overlap counts are semantic discrepancies, not measured hair precision. Outside-person pixels may include strands omitted by coarse annotation. No retouch-quality claim."
+  },
+  "runtime": {
+    "protocol": "hair-runtime-v1",
+    "modnet_sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9",
+    "hair_sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+    "cases": [
+      {
+        "source_sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+        "source_size": [
+          512,
+          512
+        ],
+        "tensor_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "cpu_auto_max_absolute_error": 3.504753112792969e-05,
+        "cpu_auto_mean_absolute_error": 8.910536308803785e-08,
+        "threshold_05_differing_pixels": 0,
+        "hair_image_mode_stateless_exact": true,
+        "source_file_unchanged": true
+      },
+      {
+        "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+        "source_size": [
+          6253,
+          3909
+        ],
+        "tensor_shape": [
+          1,
+          3,
+          512,
+          800
+        ],
+        "cpu_auto_max_absolute_error": 5.7220458984375e-06,
+        "cpu_auto_mean_absolute_error": 5.100683964087693e-08,
+        "threshold_05_differing_pixels": 0,
+        "hair_image_mode_stateless_exact": true,
+        "source_file_unchanged": true
+      }
+    ],
+    "profile_node_events_by_provider": {
+      "DmlExecutionProvider": 466,
+      "CPUExecutionProvider": 12
+    },
+    "fallback": "passed: simulated GPU execution failure recovered exact CPU output",
+    "pytorch_onnx_parity_verified": false,
+    "model_source": "Pinned published Xenova MODNet ONNX conversion.",
+    "rgb_processing_performed": false,
+    "professional_quality_evaluated": false,
+    "production_enabled": false
+  },
+  "high_resolution_cases": [
+    {
+      "protocol": "hair-matting-review-v1",
+      "source_sha256": "c42450e412924ce9f76e9d423ec15a11f5810b2d1eea76ea39404e815f31bee1",
+      "native_shape": [
+        3909,
+        6253,
+        3
+      ],
+      "native_dtype": "uint16",
+      "modnet_sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9",
+      "hair_sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+      "matte_analysis_shape": [
+        1,
+        3,
+        512,
+        800
+      ],
+      "hair_analysis_shape": [
+        640,
+        1024
+      ],
+      "matte_providers": [
+        "DmlExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "matte_fallback": null,
+      "hair_provider": "MediaPipe CPU/XNNPACK",
+      "seconds": 3.959317499997269,
+      "detail": {
+        "bounds": [
+          1599,
+          0,
+          3976,
+          2364
+        ],
+        "native_shape": [
+          2364,
+          2377,
+          3
+        ],
+        "matte_analysis_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "hair_analysis_shape": [
+          1018,
+          1024
+        ],
+        "selection": "Largest connected hair >=0.5 / person alpha >=0.95 intersection plus context. One detail region only; not a stray-hair mask."
+      },
+      "source_file_unchanged": true,
+      "rgb_processing_performed": false,
+      "training_performed": false,
+      "stray_hair_detection": false,
+      "hair_removal": false,
+      "professional_quality_evaluated": false,
+      "production_enabled": false,
+      "limitations": "Hair probability is not a flyaway classifier; person alpha is not a hair-only mask. Full-size mask exports interpolate lower-resolution analysis and cannot create unseen strand detail. Detail-crop predictions are shown separately, not silently merged into a retouched photograph."
+    },
+    {
+      "protocol": "hair-matting-review-v1",
+      "source_sha256": "3ef9c6d88c1dd085b97f4f13cbca0cd81901e1a0502d568eb3d155c52dd3e29d",
+      "native_shape": [
+        3909,
+        6253,
+        3
+      ],
+      "native_dtype": "uint8",
+      "modnet_sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9",
+      "hair_sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+      "matte_analysis_shape": [
+        1,
+        3,
+        512,
+        800
+      ],
+      "hair_analysis_shape": [
+        640,
+        1024
+      ],
+      "matte_providers": [
+        "DmlExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "matte_fallback": null,
+      "hair_provider": "MediaPipe CPU/XNNPACK",
+      "seconds": 2.958532800003013,
+      "detail": {
+        "bounds": [
+          1599,
+          0,
+          3976,
+          2364
+        ],
+        "native_shape": [
+          2364,
+          2377,
+          3
+        ],
+        "matte_analysis_shape": [
+          1,
+          3,
+          512,
+          512
+        ],
+        "hair_analysis_shape": [
+          1018,
+          1024
+        ],
+        "selection": "Largest connected hair >=0.5 / person alpha >=0.95 intersection plus context. One detail region only; not a stray-hair mask."
+      },
+      "source_file_unchanged": true,
+      "rgb_processing_performed": false,
+      "training_performed": false,
+      "stray_hair_detection": false,
+      "hair_removal": false,
+      "professional_quality_evaluated": false,
+      "production_enabled": false,
+      "limitations": "Hair probability is not a flyaway classifier; person alpha is not a hair-only mask. Full-size mask exports interpolate lower-resolution analysis and cannot create unseen strand detail. Detail-crop predictions are shown separately, not silently merged into a retouched photograph."
+    },
+    {
+      "protocol": "hair-matting-review-v1",
+      "source_sha256": "c9e2bbf1493f32fec679101ec4fddaefc30e991e8ab33bcc8999bcdc7191c7e7",
+      "native_shape": [
+        4021,
+        6434,
+        3
+      ],
+      "native_dtype": "uint8",
+      "modnet_sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9",
+      "hair_sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+      "matte_analysis_shape": [
+        1,
+        3,
+        512,
+        800
+      ],
+      "hair_analysis_shape": [
+        640,
+        1024
+      ],
+      "matte_providers": [
+        "DmlExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "matte_fallback": null,
+      "hair_provider": "MediaPipe CPU/XNNPACK",
+      "seconds": 2.890403999997943,
+      "detail": {
+        "bounds": [
+          1847,
+          0,
+          3588,
+          1923
+        ],
+        "native_shape": [
+          1923,
+          1741,
+          3
+        ],
+        "matte_analysis_shape": [
+          1,
+          3,
+          544,
+          512
+        ],
+        "hair_analysis_shape": [
+          1024,
+          927
+        ],
+        "selection": "Largest connected hair >=0.5 / person alpha >=0.95 intersection plus context. One detail region only; not a stray-hair mask."
+      },
+      "source_file_unchanged": true,
+      "rgb_processing_performed": false,
+      "training_performed": false,
+      "stray_hair_detection": false,
+      "hair_removal": false,
+      "professional_quality_evaluated": false,
+      "production_enabled": false,
+      "limitations": "Hair probability is not a flyaway classifier; person alpha is not a hair-only mask. Full-size mask exports interpolate lower-resolution analysis and cannot create unseen strand detail. Detail-crop predictions are shown separately, not silently merged into a retouched photograph."
+    }
+  ],
+  "rgb8_rgb16_parity": [
+    {
+      "region": "full",
+      "person_alpha_exact": true,
+      "hair_probability_exact": true
+    },
+    {
+      "region": "detail",
+      "person_alpha_exact": true,
+      "hair_probability_exact": true
+    }
+  ],
+  "rgb16_fixture_note": "NASA RGB8 photograph with constructed low bits; not a new RAW photograph or independent portrait.",
+  "training_performed": false,
+  "stray_hair_detection": false,
+  "hair_removal": false,
+  "hair_or_alpha_ground_truth_available": false,
+  "professional_quality_evaluated": false,
+  "production_enabled": false,
+  "finding": "Published neural hair probability and portrait alpha run locally, including mixed DirectML/CPU. Alpha gating helps select a head detail crop but does not classify removable strands. Hair predictions overlap background and facial-skin annotations; these are not hair-specific ground truth. Specialized stray-hair detection, background restoration, and independent quality validation remain incomplete."
+}

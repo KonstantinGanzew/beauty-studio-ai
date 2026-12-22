@@ -1,0 +1,51 @@
+{
+  "protocol": "native-multihead-localization-v1",
+  "parent_plan_sha256": "e4c32e6051cf6e0e720aa98e85f06ce878e231ee8843dfc671ad0992cdf60d28",
+  "source_masks_report_sha256": "42d2df1f0f4a048b7d0943f353372a4825d4f51fbb0896a69aed34dd6f833bcf",
+  "catalog_sha256": "5242d571837a349e42e0c1b22f2708405399fe053b6ec90252df88670d4d1ea8",
+  "context_sizes": [
+    512,
+    1024
+  ],
+  "mask_variants": [
+    "unrestricted",
+    "face",
+    "both"
+  ],
+  "head_threshold": 0.5,
+  "application_modes": [
+    "endpoint",
+    "localized"
+  ],
+  "device": "dml",
+  "localization_heads": [
+    "combined",
+    "acne",
+    "spot"
+  ],
+  "selection_head": "combined",
+  "localization_gates": {
+    "candidate_center_changed_fraction_min": 0.7,
+    "retained_changed_fraction_max": 0.02,
+    "each_crop_retained_changed_fraction_max": 0.05,
+    "outside_support_max_rgb8": 0
+  },
+  "code_sha256": {
+    "scripts/evaluate_multihead.py": "aee59ac4a54ab9606c21d5667a8b68e9a053298bd2ec5e0c14059282228034cd",
+    "training/multihead_candidate.py": "1124866374f169be60c2102b7443106e703ab141ee47c30bfdb84088d2c55ec3",
+    "training/multihead_metrics.py": "37130c8da7de498c3acc87eaac73c74cf30128af9518dc6c9637626ba7b4dfe4"
+  },
+  "localization_note": "All three learned masks scored at fixed 0.5. Sparse candidate draft is a mixed cosmetic class; subtype-specific scores are descriptive, not subtype ground truth.",
+  "application_note": "Endpoint is already trained/gated RGB; localized additionally applies it only where combined learned mask >=0.5. No second soft-mask multiplication.",
+  "limitations": [
+    "Edit activity is not proof of correct lesion restoration or pore preservation.",
+    "Labels are sparse nonexpert drafts; unknown excluded from candidate/retain denominators.",
+    "Clinical/redacted/partial views differ from full-head Beauty portraits and model training ROI.",
+    "Reused development cases, not independent identities or unseen holdout.",
+    "No current training or threshold tuning; body results do not qualify a face model for body retouch.",
+    "Sequential follow-up after the RGB-only model failed. Not an independent confirmatory test.",
+    "Threshold 0.5 is fixed, not calibrated; an edit or selected center does not prove correct restoration."
+  ],
+  "production_enabled": false,
+  "expert_verified": false
+}

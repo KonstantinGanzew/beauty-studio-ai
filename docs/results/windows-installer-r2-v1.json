@@ -1,0 +1,76 @@
+{
+  "completed": true,
+  "build": {
+    "version": "0.43.0",
+    "revision": 2,
+    "installer": "dist/BeautyStudioAI-0.43.0-Setup-r2.exe",
+    "installer_sha256": "1708a5d9dff4501e1308af6c89ea5cb5113dc4c93c4e3e99752ff91224ab5f92",
+    "bytes": 549912218,
+    "payload_files": 19059,
+    "payload_bytes": 976300363,
+    "payload_manifest_sha256": "557a926809f96687cb9632fda146edb609ee8de4fbdced31729bfbb94feaf648",
+    "source_sha256": "c17f8082958dff92dc21b4bf7cfe0c874add632d5281a8240d92aa736d8dd02c",
+    "compiler_archive_sha256": "ba63dffc4410ee89193e1cb5a41989991bd77c61068da17e3156d136b7b0b3d8",
+    "compiler_version": "3.13",
+    "digitally_signed": false,
+    "research_data_included": false,
+    "optional_research_models_included": false
+  },
+  "reproduced_r1_failure": {
+    "first_uninstall_failed": true,
+    "helper_remains": false,
+    "manifest_remains": true,
+    "owner_remains": true,
+    "locked_payload_remains": true,
+    "retry_after_unlock_exit_code": 4294770688,
+    "retry_after_unlock_succeeded": false
+  },
+  "actual_r2_lifecycle": {
+    "installer_sha256": "1708a5d9dff4501e1308af6c89ea5cb5113dc4c93c4e3e99752ff91224ab5f92",
+    "panel_selected": false,
+    "before_panel": {
+      "index.html": "5aae94ba32ff196edebe57e9e10b388abe7571b8705ea74b9a6bb216e155b0c3",
+      "installed-config.json": "feda47c1898842baafdfe4acac7e8ed367e0fbaa65fb85561f3bace02ecc6b8e",
+      "css/panel.css": "9df59b2b08d1a595ce5addfb26eefe600667f22f76094746658212ce6747549a",
+      "CSXS/manifest.xml": "378dc20cf7ff135bc8f63274bbcf76ccc98eaef564471a680a8b2f56081fd5ed",
+      "js/bridge.js": "9e5711efa9085bf18475690461150423cdf3dd030522b0a6e2332c38cc91ad3b",
+      "js/panel.js": "bd40a335989a9c41d19f664312e248a0096abe8e6d6416cb629090baced3306b",
+      "jsx/host.jsx": "136d609d7bf37291fbf8c95220750a397dfe2bba00f5b5e682c19557780c4d73"
+    },
+    "mode": "Actual NSIS EXE, /S /NOPANEL; uninstaller _?= preserves observable process exit.",
+    "installed_files_verified": 19059,
+    "install_seconds": 72.4380000000092,
+    "uninstaller_sha256": "9ddeda53dfa5f41e064cd5ff9cb70f9a4a499e1d092bdbfa22baf7513c9f3cca",
+    "locked_payload_failure": {
+      "exit_code": 1,
+      "installed_helper_removed": true,
+      "uninstaller_and_metadata_retained": true
+    },
+    "partial_metadata_failure": {
+      "exit_code": 1,
+      "manifest_removed": true,
+      "owner_and_recovery_record_retained": true
+    },
+    "retry_after_both_failures_passed": true,
+    "final_exit_code": 0,
+    "user_file_preserved": true,
+    "modified_installed_file_preserved": true,
+    "metadata_removed": true,
+    "uninstall_registration_removed": true,
+    "existing_panel_unchanged": true,
+    "existing_service_connection_unchanged": true,
+    "completed": true,
+    "photoshop_2021_runtime_verified": false,
+    "fresh_vm_tested": false,
+    "installer_gui_visually_reviewed": false,
+    "model_inference_repeated": false
+  },
+  "new_and_existing_installer_tests_passed": 12,
+  "tests_xml_sha256": "7e6ed40272b9dd432e374dca85e8eee0f418ba158f66443fd060e0042a1f57a1",
+  "core_processing_changed": false,
+  "model_quality_claim_added": false,
+  "fresh_os_tested": false,
+  "photoshop_2021_tested": false,
+  "power_failure_atomicity_claimed": false,
+  "panel_restore_fault_injection_tested": false
+}

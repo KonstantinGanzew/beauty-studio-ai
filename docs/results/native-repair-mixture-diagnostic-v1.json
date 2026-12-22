@@ -1,0 +1,460 @@
+{
+  "completed": true,
+  "plan_sha256": "4ec8a0ffd84b601ae8c48c2975b888135238fc0f7674dfd63ead51386433fb38",
+  "report_sha256": "4cbf2d55bd15ac9667e1cf1622347b2430864dbdee4ce853c34bcb662f0ca712",
+  "reconstructed_metrics": 1920,
+  "saved_images_verified": 768,
+  "recorded_components_reconstructed": 2304,
+  "variants": [
+    {
+      "context": "global512",
+      "mode": "fixed-0.25",
+      "uses_hidden_targets": false,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.9394755747126435,
+          "gradient_error_rgb8": 2.8889678030303028,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 2.4510732323232327,
+          "gradient_energy_ratio": 1.4408861379829552,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.8470509082753981,
+          "gradient_error_ratio_to_lama": 0.8262763508328442,
+          "passed": false
+        },
+        "6": {
+          "missing_mae_rgb8": 2.4834070796460175,
+          "gradient_error_rgb8": 2.1946006944444445,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.4692881944444445,
+          "gradient_energy_ratio": 0.7766098813247457,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9212356092556706,
+          "gradient_error_ratio_to_lama": 0.9112528835063438,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.9428185626102294,
+          "gradient_error_rgb8": 2.281627687633547,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.491859892494658,
+          "gradient_energy_ratio": 0.7724590167884597,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9331020726087109,
+          "gradient_error_ratio_to_lama": 0.905847840818903,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 0,
+      "infeasible_components": 0,
+      "selected_components_outside_texture_constraint": 0
+    },
+    {
+      "context": "global512",
+      "mode": "fixed-0.5",
+      "uses_hidden_targets": false,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.671216475095785,
+          "gradient_error_rgb8": 2.392400568181818,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.745699179292929,
+          "gradient_energy_ratio": 1.0262397633183404,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.769748305070126,
+          "gradient_error_ratio_to_lama": 0.6842526971516273,
+          "passed": true
+        },
+        "6": {
+          "missing_mae_rgb8": 2.5483806538839726,
+          "gradient_error_rgb8": 2.0509635416666665,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.1240364583333333,
+          "gradient_energy_ratio": 0.6024334607248023,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9453379687678103,
+          "gradient_error_ratio_to_lama": 0.8516111591695501,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 3.0343206727135295,
+          "gradient_error_rgb8": 2.1099029280181627,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.1230489616720085,
+          "gradient_energy_ratio": 0.5902842220382374,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9621153490880221,
+          "gradient_error_ratio_to_lama": 0.8376699765880913,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 0,
+      "infeasible_components": 0,
+      "selected_components_outside_texture_constraint": 0
+    },
+    {
+      "context": "global512",
+      "mode": "fixed-0.75",
+      "uses_hidden_targets": false,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.7062978927203067,
+          "gradient_error_rgb8": 2.055910669191919,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.1693892045454546,
+          "gradient_energy_ratio": 0.6945317683452497,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.7798575051322305,
+          "gradient_error_ratio_to_lama": 0.5880129102153208,
+          "passed": false
+        },
+        "6": {
+          "missing_mae_rgb8": 2.8756913716814156,
+          "gradient_error_rgb8": 1.988689236111111,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 0.9180642361111111,
+          "gradient_energy_ratio": 0.5125000444348345,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 1.0667559557733954,
+          "gradient_error_ratio_to_lama": 0.8257533160322953,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 3.388022801713278,
+          "gradient_error_rgb8": 2.017398671207265,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 0.8700045072115385,
+          "gradient_energy_ratio": 0.47796536560643166,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 1.074266398374268,
+          "gradient_error_ratio_to_lama": 0.8009440980615998,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 0,
+      "infeasible_components": 0,
+      "selected_components_outside_texture_constraint": 0
+    },
+    {
+      "context": "global512",
+      "mode": "minimum-rgb-error",
+      "uses_hidden_targets": true,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.3784722222222223,
+          "gradient_error_rgb8": 2.1492266414141414,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.4472064393939394,
+          "gradient_energy_ratio": 0.8631172010863943,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.6853899632549555,
+          "gradient_error_ratio_to_lama": 0.6147022976572022,
+          "passed": true
+        },
+        "6": {
+          "missing_mae_rgb8": 2.3562254178957716,
+          "gradient_error_rgb8": 2.0927604166666667,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.2764756944444444,
+          "gradient_energy_ratio": 0.7131757995817696,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.8740567650746607,
+          "gradient_error_ratio_to_lama": 0.8689662629757786,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.7934972600151173,
+          "gradient_error_rgb8": 2.1845932658920937,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.2822829026442308,
+          "gradient_energy_ratio": 0.7033287047533743,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.8857556209088322,
+          "gradient_error_ratio_to_lama": 0.8673234041213573,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 576,
+      "infeasible_components": 81,
+      "selected_components_outside_texture_constraint": 436
+    },
+    {
+      "context": "global512",
+      "mode": "texture-constrained",
+      "uses_hidden_targets": true,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.5645354406130267,
+          "gradient_error_rgb8": 2.287839330808081,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.720841224747475,
+          "gradient_energy_ratio": 0.959882879882354,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.7390066762123277,
+          "gradient_error_ratio_to_lama": 0.6543470410328173,
+          "passed": true
+        },
+        "6": {
+          "missing_mae_rgb8": 2.4717459439528024,
+          "gradient_error_rgb8": 2.2276736111111113,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.5307465277777779,
+          "gradient_energy_ratio": 0.8115404458098335,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9169098369998859,
+          "gradient_error_ratio_to_lama": 0.9249855824682816,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.9397951310153694,
+          "gradient_error_rgb8": 2.358170990251068,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.6142265124198718,
+          "gradient_energy_ratio": 0.8443418138468004,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9321434099431294,
+          "gradient_error_ratio_to_lama": 0.93623692917939,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 576,
+      "infeasible_components": 81,
+      "selected_components_outside_texture_constraint": 81
+    },
+    {
+      "context": "local128",
+      "mode": "fixed-0.25",
+      "uses_hidden_targets": false,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.977191091954023,
+          "gradient_error_rgb8": 2.891414141414142,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 2.4504419191919196,
+          "gradient_energy_ratio": 1.4404938007407213,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.8579191609018925,
+          "gradient_error_ratio_to_lama": 0.8269760303344921,
+          "passed": false
+        },
+        "6": {
+          "missing_mae_rgb8": 2.463633849557522,
+          "gradient_error_rgb8": 2.1908854166666667,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.4649131944444445,
+          "gradient_energy_ratio": 0.7738199832874397,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9139006041262965,
+          "gradient_error_ratio_to_lama": 0.9097102076124568,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.902569129503653,
+          "gradient_error_rgb8": 2.2798686231303416,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.489829560630342,
+          "gradient_energy_ratio": 0.770853022587374,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9203398758731568,
+          "gradient_error_ratio_to_lama": 0.9051494601011697,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 0,
+      "infeasible_components": 0,
+      "selected_components_outside_texture_constraint": 0
+    },
+    {
+      "context": "local128",
+      "mode": "fixed-0.5",
+      "uses_hidden_targets": false,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.7246767241379306,
+          "gradient_error_rgb8": 2.3899542297979797,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.7299952651515151,
+          "gradient_energy_ratio": 1.0190737869494817,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.7851536218883157,
+          "gradient_error_ratio_to_lama": 0.6835530176499797,
+          "passed": true
+        },
+        "6": {
+          "missing_mae_rgb8": 2.5287764257620453,
+          "gradient_error_rgb8": 2.0414322916666667,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.1075954861111112,
+          "gradient_energy_ratio": 0.5938504976920377,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9380656559899692,
+          "gradient_error_ratio_to_lama": 0.8476535467128028,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.9271384479717817,
+          "gradient_error_rgb8": 2.100193643162393,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.1135233039529915,
+          "gradient_energy_ratio": 0.5835137503719467,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.928130258289686,
+          "gradient_error_ratio_to_lama": 0.8338152132670795,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 0,
+      "infeasible_components": 0,
+      "selected_components_outside_texture_constraint": 0
+    },
+    {
+      "context": "local128",
+      "mode": "fixed-0.75",
+      "uses_hidden_targets": false,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.7465876436781613,
+          "gradient_error_rgb8": 2.043521148989899,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.127170138888889,
+          "gradient_energy_ratio": 0.6721429528314504,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.7914675591284698,
+          "gradient_error_ratio_to_lama": 0.584469372094073,
+          "passed": false
+        },
+        "6": {
+          "missing_mae_rgb8": 2.864598697148476,
+          "gradient_error_rgb8": 1.9687934027777778,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 0.8732031250000001,
+          "gradient_energy_ratio": 0.48695744119564555,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 1.0626410577909493,
+          "gradient_error_ratio_to_lama": 0.8174920703575549,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 3.2091443058704963,
+          "gradient_error_rgb8": 1.9972080328525643,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 0.8411291399572649,
+          "gradient_energy_ratio": 0.45959455738141564,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 1.0175480205113865,
+          "gradient_error_ratio_to_lama": 0.7929280460749015,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 0,
+      "infeasible_components": 0,
+      "selected_components_outside_texture_constraint": 0
+    },
+    {
+      "context": "local128",
+      "mode": "minimum-rgb-error",
+      "uses_hidden_targets": true,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.4088840996168583,
+          "gradient_error_rgb8": 2.158459595959596,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.4396306818181819,
+          "gradient_energy_ratio": 0.8539203828342135,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.6941535701347319,
+          "gradient_error_ratio_to_lama": 0.6173430235182594,
+          "passed": true
+        },
+        "6": {
+          "missing_mae_rgb8": 2.330660029498525,
+          "gradient_error_rgb8": 2.0834375,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.2495659722222223,
+          "gradient_energy_ratio": 0.6900953898711262,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.8645731220791062,
+          "gradient_error_ratio_to_lama": 0.8650951557093426,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.7454451688082644,
+          "gradient_error_rgb8": 2.142073150373932,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.2084585336538463,
+          "gradient_energy_ratio": 0.6597920585245582,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.8705193754712177,
+          "gradient_error_ratio_to_lama": 0.8504421420985222,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 576,
+      "infeasible_components": 79,
+      "selected_components_outside_texture_constraint": 450
+    },
+    {
+      "context": "local128",
+      "mode": "texture-constrained",
+      "uses_hidden_targets": true,
+      "radii": {
+        "3": {
+          "missing_mae_rgb8": 2.6287116858237547,
+          "gradient_error_rgb8": 2.292337436868687,
+          "target_gradient_rgb8": 1.908380681818182,
+          "result_gradient_rgb8": 1.713028724747475,
+          "gradient_energy_ratio": 0.9515491484915214,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.7574999568720134,
+          "gradient_error_ratio_to_lama": 0.6556335485035887,
+          "passed": true
+        },
+        "6": {
+          "missing_mae_rgb8": 2.457396140609636,
+          "gradient_error_rgb8": 2.2304947916666666,
+          "target_gradient_rgb8": 1.9619618055555557,
+          "result_gradient_rgb8": 1.526501736111111,
+          "gradient_energy_ratio": 0.8073773141197327,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9115866864242561,
+          "gradient_error_ratio_to_lama": 0.9261570069204152,
+          "passed": false
+        },
+        "12": {
+          "missing_mae_rgb8": 2.913773148148148,
+          "gradient_error_rgb8": 2.3455132378472223,
+          "target_gradient_rgb8": 1.9765917134081197,
+          "result_gradient_rgb8": 1.5937437399839745,
+          "gradient_energy_ratio": 0.8316500557477402,
+          "outside_max_rgb8": 0,
+          "mae_ratio_to_lama": 0.9238924200739966,
+          "gradient_error_ratio_to_lama": 0.9312115704204699,
+          "passed": false
+        }
+      },
+      "all_radius_gates_passed": false,
+      "components": 576,
+      "infeasible_components": 79,
+      "selected_components_outside_texture_constraint": 79
+    }
+  ],
+  "production_enabled": false,
+  "professional_quality_verified": false,
+  "oracle_results_use_hidden_targets": true,
+  "limitations": [
+    "Oracles read the original hidden target and cannot be deployed or used as inference results.",
+    "Finite coefficient grid is not a continuous/spatial mixture bound.",
+    "Prior development subjects, checkpoint and contexts already inspected; exploratory only.",
+    "Original hidden pixels are not professional blemish-removal targets; texture energy is not perceptual naturalness."
+  ],
+  "code_sha256": "23abc2918cc1986a4301599b9f4e27c052518157adb384717f96250b6a94e41c"
+}

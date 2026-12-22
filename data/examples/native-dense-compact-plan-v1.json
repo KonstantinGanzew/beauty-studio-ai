@@ -1,0 +1,16 @@
+{
+  "protocol": "native-dense-compact-v1",
+  "source_plan_sha256": "df8d5c192c90596e6238e1fec7906053c74b870a46cef059eda62981181a7741",
+  "source_manifest_sha256": "1ae1b14433fd558d63d3f8ce21c4b9233db36bfdf06af1f2c5d4d94012843bb8",
+  "source_inputs_sha256": "938eb5d29201ff3aa7ce12ed0cbcb72e3a0be905f2bd7426193e79cc8c661239",
+  "format": "One uint8 9x48x48 base per group; donor RGB only inside support; donor-known mask packed losslessly at one bit per pixel. All other repeated features restored from the group base.",
+  "verification": "Hash all original inputs in original order while reading; encode/decode every candidate and require exact equality of every uint8 channel. Verify global reader indexing and one matched 16-group sample batch.",
+  "labels": "Existing cost and texture labels remain in the original cache, unchanged.",
+  "code_sha256": {
+    "scripts/prepare_compact_donors.py": "5f45eb694af7dbdfe052afaa229848b57a1933e49d551e403ecbf5dc675e8766",
+    "training/compact_donors.py": "2a5daa458fb344eb3df1d2e4a79b1071272b700592e48f43e6bea63c34c3d272"
+  },
+  "quality_change": false,
+  "new_model": false,
+  "reserved_test_images_opened": false
+}

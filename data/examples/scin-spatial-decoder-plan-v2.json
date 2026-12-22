@@ -1,0 +1,31 @@
+{
+  "protocol": "scin-spatial-decoder-v1",
+  "manifest": "data/local/scin-partial-training-v2/manifest.json",
+  "manifest_sha256": "e508a007253c0c7827b1206efa2e2e7ebfd9c6fa99b226797db1da6889aa4354",
+  "model_source": "runs/modelscope-blemish/source",
+  "architecture": "Published DetectionUNet, adapt dc_images_2 (3x3 convolution plus BatchNorm affine) and dc_images_1 (1x1 classifier). All other weights and ALL BatchNorm buffers frozen; model stays eval.",
+  "input": "Native 384x384 RGB8 /127.5 -1; no resizing or augmentation",
+  "trainable_parameters": 110788,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "steps": 2000,
+  "evaluate_every": 100,
+  "seed": 42,
+  "loss": "Full-batch class-balanced BCE over known training pixels; all seventeen native training crops each step. Unknown pixels excluded.",
+  "selection": "Minimum development-validation balanced BCE at steps 0,50,...,400; baseline eligible; ties keep earlier. No threshold tuning.",
+  "threshold": 0.5,
+  "gates": {
+    "validation_candidate_recall_min": 0.7,
+    "validation_retained_false_positive_rate_max": 0.02,
+    "each_validation_crop_retained_false_positive_rate_max": 0.05,
+    "validation_recall_gain_over_baseline_min": 0.05
+  },
+  "limitations": "Nonexpert sparse cosmetic choices, clinical domain, reused development-validation set, case-only grouping. No independent-person test or professional Beauty quality claim. Passing these pilot gates alone does not permit automatic Heal.",
+  "expert_verified": false,
+  "independent_test": false,
+  "production_enabled": false,
+  "previous_plan_sha256": "fed9a4abdba881694eb2c5598ba373b5c75ac670cafd18e46246f32d9435f52e",
+  "previous_report_sha256": "c7deba3d5c7014fcfd99d16cf2a7a6f94f876947d61957bcb3770b2e497e351f",
+  "purpose": "Optimization extension after train recall 28.69% and still-decreasing loss at step 400. Restart from the same published weights; only LR, training duration and evaluation interval change. Reused development validation, not an independent experiment."
+}
